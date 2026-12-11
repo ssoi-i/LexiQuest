@@ -1,0 +1,119 @@
+[
+  {
+    "id": "grammar-0",
+    "skill": "grammar",
+    "difficulty": "easy",
+    "question": "She ___ to school every day.",
+    "options": [
+      "walk",
+      "walks",
+      "walking"
+    ],
+    "answer": 1,
+    "hint": "She 是第三人稱單數。"
+  },
+  {
+    "id": "grammar-1",
+    "skill": "grammar",
+    "difficulty": "medium",
+    "question": "My brother ___ breakfast at seven.",
+    "options": [
+      "eat",
+      "eats",
+      "eating"
+    ],
+    "answer": 1,
+    "hint": "單數主詞搭配動詞加 s。"
+  },
+  {
+    "id": "grammar-2",
+    "skill": "grammar",
+    "difficulty": "hard",
+    "question": "Neither sentence is a question. Which is correct?",
+    "options": [
+      "Tom play soccer.",
+      "Tom plays soccer.",
+      "Tom playing soccer."
+    ],
+    "answer": 1,
+    "hint": "Tom 是單數主詞。"
+  },
+  {
+    "id": "vocabulary-0",
+    "skill": "vocabulary",
+    "difficulty": "easy",
+    "question": "Which animal says meow?",
+    "options": [
+      "Cat",
+      "Dog",
+      "Bird"
+    ],
+    "answer": 0,
+    "hint": "想想哪種動物會喵喵叫。"
+  },
+  {
+    "id": "vocabulary-1",
+    "skill": "vocabulary",
+    "difficulty": "medium",
+    "question": "Which word means a place with many trees?",
+    "options": [
+      "River",
+      "Forest",
+      "Kitchen"
+    ],
+    "answer": 1,
+    "hint": "想想樹木聚集的地方。"
+  },
+  {
+    "id": "vocabulary-2",
+    "skill": "vocabulary",
+    "difficulty": "hard",
+    "question": "The path is narrow. What does narrow mean?",
+    "options": [
+      "Not wide",
+      "Very bright",
+      "Very long"
+    ],
+    "answer": 0,
+    "hint": "想想道路的寬度。"
+  },
+  {
+    "id": "reading-0",
+    "skill": "reading",
+    "difficulty": "easy",
+    "question": "Amy has a red bag. What color is it?",
+    "options": [
+      "Blue",
+      "Red",
+      "Green"
+    ],
+    "answer": 1,
+    "hint": "找出 bag 前面的顏色。"
+  },
+  {
+    "id": "reading-1",
+    "skill": "reading",
+    "difficulty": "medium",
+    "question": "Ben reads every night before bed. When does he read?",
+    "options": [
+      "Morning",
+      "Afternoon",
+      "Night"
+    ],
+    "answer": 2,
+    "hint": "找出時間詞。"
+  },
+  {
+    "id": "reading-2",
+    "skill": "reading",
+    "difficulty": "hard",
+    "question": "It is raining. Mia takes an umbrella before leaving. Why?",
+    "options": [
+      "To stay dry",
+      "To read",
+      "To cook"
+    ],
+    "answer": 0,
+    "hint": "想想雨傘的用途。"
+  }
+]
