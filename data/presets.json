@@ -1,0 +1,68 @@
+[
+  {
+    "id": "a",
+    "label": "銀髮典雅",
+    "skin": "#f4c7a6",
+    "hair": "long",
+    "color": "#dddce4",
+    "eyes": "#538b9d",
+    "face": "soft",
+    "outfit": "#53734e",
+    "body": "slender"
+  },
+  {
+    "id": "b",
+    "label": "黑髮健壯",
+    "skin": "#c48c63",
+    "hair": "short",
+    "color": "#34313c",
+    "eyes": "#855a43",
+    "face": "sharp",
+    "outfit": "#934e4c",
+    "body": "athletic"
+  },
+  {
+    "id": "c",
+    "label": "金髮學者",
+    "skin": "#f4c7a6",
+    "hair": "bob",
+    "color": "#e5ce86",
+    "eyes": "#638052",
+    "face": "soft",
+    "outfit": "#71618f",
+    "body": "neutral"
+  },
+  {
+    "id": "d",
+    "label": "棕髮騎士",
+    "skin": "#c48c63",
+    "hair": "short",
+    "color": "#694634",
+    "eyes": "#855a43",
+    "face": "sharp",
+    "outfit": "#53734e",
+    "body": "athletic"
+  },
+  {
+    "id": "e",
+    "label": "陽光冒險者",
+    "skin": "#85553f",
+    "hair": "short",
+    "color": "#e5ce86",
+    "eyes": "#538b9d",
+    "face": "soft",
+    "outfit": "#934e4c",
+    "body": "broad"
+  },
+  {
+    "id": "f",
+    "label": "黑髮清秀",
+    "skin": "#f4c7a6",
+    "hair": "long",
+    "color": "#34313c",
+    "eyes": "#638052",
+    "face": "soft",
+    "outfit": "#71618f",
+    "body": "slender"
+  }
+]

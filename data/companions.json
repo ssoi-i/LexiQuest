@@ -1,0 +1,122 @@
+[
+  {
+    "id": "dwarf",
+    "name": "矮人",
+    "personality": "務實、嘴硬",
+    "theme": "鍛造",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "elf",
+    "name": "精靈",
+    "personality": "博學、優雅",
+    "theme": "古代魔法",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "fox",
+    "name": "靈狐",
+    "personality": "機敏、幽默",
+    "theme": "探索",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "emberbird",
+    "name": "曦羽鳥",
+    "personality": "高傲、堅毅",
+    "theme": "勇氣",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "cat",
+    "name": "魔法貓",
+    "personality": "冷淡、俏皮",
+    "theme": "觀察",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "dog",
+    "name": "守護犬",
+    "personality": "熱情、忠誠",
+    "theme": "守護",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "rabbit",
+    "name": "月兔",
+    "personality": "溫和、細心",
+    "theme": "線索",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "snake",
+    "name": "翠鱗蛇",
+    "personality": "理性、精準",
+    "theme": "分析",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "slime",
+    "name": "史萊姆",
+    "personality": "天真、好奇",
+    "theme": "適應",
+    "initial": true,
+    "unlock": null,
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "dragon",
+    "name": "幼龍",
+    "personality": "好奇、勇敢",
+    "theme": "龍族",
+    "initial": false,
+    "unlock": "TBD",
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "star",
+    "name": "星靈",
+    "personality": "夢幻、博學",
+    "theme": "天文",
+    "initial": false,
+    "unlock": "TBD",
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  },
+  {
+    "id": "shadow",
+    "name": "影靈",
+    "personality": "神秘、冷靜",
+    "theme": "遺跡",
+    "initial": false,
+    "unlock": "TBD",
+    "asset": null,
+    "learning_policy": "同等學習提示品質；幽默針對行為，不羞辱玩家或能力"
+  }
+]
