@@ -46,7 +46,7 @@ class AIEngine:
             if choice == q['answer']:
                 return base
             # Model may choose only from reviewed alternatives; never controls correctness.
-            candidates = [x for x in load_bank() if x['point']==q['point'] and x['id']!=question_id]
+            candidates = [x for x in load_bank() if x['point']==q['point'] and x['subskill']==q['subskill'] and x['id']!=question_id]
             unseen = [x for x in candidates if x['id'] not in seen]
             candidates = unseen or candidates
             if not candidates:

@@ -1,28 +1,32 @@
 from flask import Flask, render_template, request, jsonify
 from pathlib import Path
-import json, math
-from bkt import BKT
-app = Flask(__name__)
-model = BKT()
+import json
+from trial_engine import select_question, grade, lookup
+app=Flask(__name__)
 def load(name):
-    return json.loads((Path(__file__).parent / 'data' / (name+'.json')).read_text(encoding='utf-8'))
+    return json.loads((Path(__file__).parent/'data'/(name+'.json')).read_text(encoding='utf-8'))
 @app.get('/')
 def home():
-    return render_template('index.html', config_data={k:load(k) for k in ('companions','presets')})
+    return render_template('index.html',config_data={k:load(k) for k in ('companions','presets','knowledge_points','dialogues')})
+def data():
+    d=request.get_json(silent=True)
+    if not isinstance(d,dict): raise ValueError('Invalid request')
+    return d
+def seen(d):
+    s=d.get('seen',[])
+    if not isinstance(s,list) or len(s)>1000 or not all(isinstance(x,str) for x in s): raise ValueError('Invalid history')
+    return s
+@app.errorhandler(ValueError)
+def invalid(e): return jsonify(error='Invalid request'),400
 @app.post('/api/question')
 def question():
-    d=request.get_json(); skill=d.get('skill'); mastery=d.get('mastery',.3)
-    if type(mastery) not in (int,float) or not 0<=mastery<=1: return jsonify(error='Invalid mastery'),400
-    rows=[q for q in load('questions') if q['skill']==skill]
-    if not rows: return jsonify(error='Invalid skill'),400
-    q=next(q for q in rows if q['difficulty']==model.difficulty(mastery))
-    return jsonify({k:v for k,v in q.items() if k!='answer'})
+    d=data(); return jsonify(select_question(d.get('skill'),d.get('mastery',{}),seen(d)))
+@app.post('/api/hint')
+def hint():
+    d=data(); q=lookup(d.get('id')); level=d.get('level')
+    if not q or type(level) is not int or not 0<=level<=2: raise ValueError('Invalid hint')
+    return jsonify(hint=q['hints'][level])
 @app.post('/api/answer')
 def answer():
-    d=request.get_json(); q=next((q for q in load('questions') if q['id']==d.get('id')),None)
-    m=d.get('mastery'); choice=d.get('choice'); assisted=d.get('assisted',False)
-    if not q or type(m) not in (int,float) or not 0<=m<=1 or type(choice) is not int or not 0<=choice<len(q['options']) or type(assisted) is not bool: return jsonify(error='Invalid answer'),400
-    correct=choice==q['answer']; new=model.update(m,correct,assisted)
-    return jsonify(correct=correct,mastery=new,answer=q['options'][q['answer']],difficulty=model.difficulty(new))
-if __name__ == '__main__':
-    app.run(host='127.0.0.1', debug=False)
+    d=data(); return jsonify(grade(d.get('id'),d.get('choice'),d.get('mastery'),d.get('assisted',False),seen(d),d.get('failures',0),d.get('requested',False)))
+if __name__=='__main__': app.run(host='127.0.0.1',debug=False)

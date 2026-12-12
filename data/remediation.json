@@ -22,7 +22,8 @@
       "walk 不符合這題的線索；正確答案是 walks。現在簡單式第三人稱單數動詞通常加 s 或 es。",
       "walks 是正確答案。現在簡單式第三人稱單數動詞通常加 s 或 es。",
       "walking 不符合這題的線索；正確答案是 walks。現在簡單式第三人稱單數動詞通常加 s 或 es。"
-    ]
+    ],
+    "subskill": "verb_s"
   },
   {
     "id": "grammar-1",
@@ -47,7 +48,8 @@
       "eat 不符合這題的線索；正確答案是 eats。現在簡單式第三人稱單數動詞通常加 s 或 es。",
       "eats 是正確答案。現在簡單式第三人稱單數動詞通常加 s 或 es。",
       "eating 不符合這題的線索；正確答案是 eats。現在簡單式第三人稱單數動詞通常加 s 或 es。"
-    ]
+    ],
+    "subskill": "verb_s"
   },
   {
     "id": "grammar-2",
@@ -72,7 +74,8 @@
       "Tom play soccer. 不符合這題的線索；正確答案是 Tom plays soccer.。現在簡單式第三人稱單數動詞通常加 s 或 es。",
       "Tom plays soccer. 是正確答案。現在簡單式第三人稱單數動詞通常加 s 或 es。",
       "Tom playing soccer. 不符合這題的線索；正確答案是 Tom plays soccer.。現在簡單式第三人稱單數動詞通常加 s 或 es。"
-    ]
+    ],
+    "subskill": "verb_s"
   },
   {
     "id": "vocabulary-0",
@@ -97,7 +100,8 @@
       "Cat 是正確答案。依動物的特徵辨認英文名稱。",
       "Dog 不符合這題的線索；正確答案是 Cat。依動物的特徵辨認英文名稱。",
       "Bird 不符合這題的線索；正確答案是 Cat。依動物的特徵辨認英文名稱。"
-    ]
+    ],
+    "subskill": "animal_sound"
   },
   {
     "id": "vocabulary-1",
@@ -122,13 +126,14 @@
       "River 不符合這題的線索；正確答案是 Forest。依場所的用途或特徵辨認單字。",
       "Forest 是正確答案。依場所的用途或特徵辨認單字。",
       "Kitchen 不符合這題的線索；正確答案是 Forest。依場所的用途或特徵辨認單字。"
-    ]
+    ],
+    "subskill": "place_definition"
   },
   {
     "id": "vocabulary-2",
     "skill": "vocabulary",
     "difficulty": "hard",
-    "question": "The path is narrow. What does narrow mean?",
+    "question": "The path is narrow. Only one person can walk on it at a time. What does narrow mean?",
     "options": [
       "Not wide",
       "Very bright",
@@ -147,7 +152,8 @@
       "Not wide 是正確答案。利用句子線索辨認詞義。",
       "Very bright 不符合這題的線索；正確答案是 Not wide。利用句子線索辨認詞義。",
       "Very long 不符合這題的線索；正確答案是 Not wide。利用句子線索辨認詞義。"
-    ]
+    ],
+    "subskill": "context_synonym"
   },
   {
     "id": "reading-0",
@@ -172,7 +178,8 @@
       "Blue 不符合這題的線索；正確答案是 Red。從原文尋找與問題相符的資訊。",
       "Red 是正確答案。從原文尋找與問題相符的資訊。",
       "Green 不符合這題的線索；正確答案是 Red。從原文尋找與問題相符的資訊。"
-    ]
+    ],
+    "subskill": "detail_color"
   },
   {
     "id": "reading-1",
@@ -197,7 +204,8 @@
       "Morning 不符合這題的線索；正確答案是 Night。從原文尋找與問題相符的資訊。",
       "Afternoon 不符合這題的線索；正確答案是 Night。從原文尋找與問題相符的資訊。",
       "Night 是正確答案。從原文尋找與問題相符的資訊。"
-    ]
+    ],
+    "subskill": "detail_daypart"
   },
   {
     "id": "reading-2",
@@ -222,7 +230,8 @@
       "To stay dry 是正確答案。結合原文線索與生活常識推論。",
       "To read 不符合這題的線索；正確答案是 To stay dry。結合原文線索與生活常識推論。",
       "To cook 不符合這題的線索；正確答案是 To stay dry。結合原文線索與生活常識推論。"
-    ]
+    ],
+    "subskill": "inference_purpose"
   },
   {
     "id": "remedial-0",
@@ -247,7 +256,8 @@
       "carry 不符合題意。carries 是 carry 的第三人稱單數形式。",
       "carries 正確。carries 是 carry 的第三人稱單數形式。",
       "carrying 不符合題意。carries 是 carry 的第三人稱單數形式。"
-    ]
+    ],
+    "subskill": "verb_ies"
   },
   {
     "id": "remedial-1",
@@ -272,7 +282,8 @@
       "reads 正確。reads 是正確的動詞形式。",
       "read 不符合題意。reads 是正確的動詞形式。",
       "reading 不符合題意。reads 是正確的動詞形式。"
-    ]
+    ],
+    "subskill": "verb_s"
   },
   {
     "id": "remedial-2",
@@ -297,7 +308,8 @@
       "Cat 不符合題意。Dog 是狗。",
       "Dog 正確。Dog 是狗。",
       "Fish 不符合題意。Dog 是狗。"
-    ]
+    ],
+    "subskill": "animal_sound"
   },
   {
     "id": "remedial-3",
@@ -322,7 +334,8 @@
       "Forest 不符合題意。Library 是圖書館。",
       "Library 正確。Library 是圖書館。",
       "River 不符合題意。Library 是圖書館。"
-    ]
+    ],
+    "subskill": "place_definition"
   },
   {
     "id": "remedial-4",
@@ -330,7 +343,7 @@
     "skill": "vocabulary",
     "level": 0,
     "difficulty": "easy",
-    "question": "The box is huge. What does huge mean?",
+    "question": "The box is huge. It is too big to fit through the door. What does huge mean?",
     "options": [
       "Very small",
       "Very big",
@@ -347,7 +360,8 @@
       "Very small 不符合題意。Very big 與 huge 意思相近。",
       "Very big 正確。Very big 與 huge 意思相近。",
       "Very cold 不符合題意。Very big 與 huge 意思相近。"
-    ]
+    ],
+    "subskill": "context_synonym"
   },
   {
     "id": "remedial-5",
@@ -372,7 +386,8 @@
       "Red 不符合題意。原文說 blue hat。",
       "Blue 正確。原文說 blue hat。",
       "Black 不符合題意。原文說 blue hat。"
-    ]
+    ],
+    "subskill": "detail_color"
   },
   {
     "id": "remedial-6",
@@ -397,7 +412,8 @@
       "Monday 正確。原文說 on Monday。",
       "Friday 不符合題意。原文說 on Monday。",
       "Sunday 不符合題意。原文說 on Monday。"
-    ]
+    ],
+    "subskill": "detail_weekday"
   },
   {
     "id": "remedial-7",
@@ -422,6 +438,293 @@
       "To stay warm 正確。穿外套能保暖。",
       "To swim 不符合題意。穿外套能保暖。",
       "To eat 不符合題意。穿外套能保暖。"
+    ],
+    "subskill": "inference_purpose"
+  },
+  {
+    "id": "fine-17",
+    "point": "animal_words",
+    "skill": "vocabulary",
+    "subskill": "animal_sound",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Which animal says moo?",
+    "options": [
+      "Duck",
+      "Cow",
+      "Cat"
+    ],
+    "answer": 1,
+    "hint": "想想哞哞叫的動物。",
+    "hints": [
+      "想想哞哞叫的動物。",
+      "moo 是牛的叫聲。",
+      "moo 是牛的叫聲。 本題答案是 Cow。"
+    ],
+    "feedback": [
+      "Duck 不符合題意。moo 是牛的叫聲。 本題答案是 Cow。",
+      "正確。moo 是牛的叫聲。 本題答案是 Cow。",
+      "Cat 不符合題意。moo 是牛的叫聲。 本題答案是 Cow。"
+    ]
+  },
+  {
+    "id": "fine-18",
+    "point": "place_words",
+    "skill": "vocabulary",
+    "subskill": "place_definition",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Where can you buy bread?",
+    "options": [
+      "Bakery",
+      "River",
+      "Forest"
+    ],
+    "answer": 0,
+    "hint": "想想買麵包的地方。",
+    "hints": [
+      "想想買麵包的地方。",
+      "bakery 是麵包店。",
+      "bakery 是麵包店。 本題答案是 Bakery。"
+    ],
+    "feedback": [
+      "正確。bakery 是麵包店。 本題答案是 Bakery。",
+      "River 不符合題意。bakery 是麵包店。 本題答案是 Bakery。",
+      "Forest 不符合題意。bakery 是麵包店。 本題答案是 Bakery。"
+    ]
+  },
+  {
+    "id": "fine-19",
+    "point": "context_words",
+    "skill": "vocabulary",
+    "subskill": "context_synonym",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The room is silent. Nobody makes a sound. What does silent mean?",
+    "options": [
+      "Hot",
+      "Quiet",
+      "Small"
+    ],
+    "answer": 1,
+    "hint": "注意 Nobody makes a sound。",
+    "hints": [
+      "注意 Nobody makes a sound。",
+      "沒有聲音表示安靜，silent 意思接近 quiet。",
+      "沒有聲音表示安靜，silent 意思接近 quiet。 本題答案是 Quiet。"
+    ],
+    "feedback": [
+      "Hot 不符合題意。沒有聲音表示安靜，silent 意思接近 quiet。 本題答案是 Quiet。",
+      "正確。沒有聲音表示安靜，silent 意思接近 quiet。 本題答案是 Quiet。",
+      "Small 不符合題意。沒有聲音表示安靜，silent 意思接近 quiet。 本題答案是 Quiet。"
+    ]
+  },
+  {
+    "id": "fine-20",
+    "point": "reading_detail",
+    "skill": "reading",
+    "subskill": "detail_color",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Max has a green coat. What color is it?",
+    "options": [
+      "Yellow",
+      "Black",
+      "Green"
+    ],
+    "answer": 2,
+    "hint": "找出 coat 前的顏色。",
+    "hints": [
+      "找出 coat 前的顏色。",
+      "What color 詢問顏色；green 是綠色。",
+      "What color 詢問顏色；green 是綠色。 本題答案是 Green。"
+    ],
+    "feedback": [
+      "Yellow 不符合題意。What color 詢問顏色；green 是綠色。 本題答案是 Green。",
+      "Black 不符合題意。What color 詢問顏色；green 是綠色。 本題答案是 Green。",
+      "正確。What color 詢問顏色；green 是綠色。 本題答案是 Green。"
+    ]
+  },
+  {
+    "id": "fine-21",
+    "point": "reading_detail",
+    "skill": "reading",
+    "subskill": "detail_daypart",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Mia reads in the morning. When does she read?",
+    "options": [
+      "Morning",
+      "Night",
+      "Afternoon"
+    ],
+    "answer": 0,
+    "hint": "找出 in the 後的時間。",
+    "hints": [
+      "找出 in the 後的時間。",
+      "When 詢問時間；morning 是早上。",
+      "When 詢問時間；morning 是早上。 本題答案是 Morning。"
+    ],
+    "feedback": [
+      "正確。When 詢問時間；morning 是早上。 本題答案是 Morning。",
+      "Night 不符合題意。When 詢問時間；morning 是早上。 本題答案是 Morning。",
+      "Afternoon 不符合題意。When 詢問時間；morning 是早上。 本題答案是 Morning。"
+    ]
+  },
+  {
+    "id": "fine-22",
+    "point": "reading_detail",
+    "skill": "reading",
+    "subskill": "detail_daypart",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Leo plays in the afternoon. When does he play?",
+    "options": [
+      "Night",
+      "Afternoon",
+      "Morning"
+    ],
+    "answer": 1,
+    "hint": "找出句中的時間。",
+    "hints": [
+      "找出句中的時間。",
+      "When 詢問時間；afternoon 是下午。",
+      "When 詢問時間；afternoon 是下午。 本題答案是 Afternoon。"
+    ],
+    "feedback": [
+      "Night 不符合題意。When 詢問時間；afternoon 是下午。 本題答案是 Afternoon。",
+      "正確。When 詢問時間；afternoon 是下午。 本題答案是 Afternoon。",
+      "Morning 不符合題意。When 詢問時間；afternoon 是下午。 本題答案是 Afternoon。"
+    ]
+  },
+  {
+    "id": "fine-23",
+    "point": "reading_detail",
+    "skill": "reading",
+    "subskill": "detail_weekday",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Lucy visits the market on Friday. When?",
+    "options": [
+      "Tuesday",
+      "Friday",
+      "Sunday"
+    ],
+    "answer": 1,
+    "hint": "找出 on 後面的星期。",
+    "hints": [
+      "找出 on 後面的星期。",
+      "When 詢問時間；Friday 是星期五。",
+      "When 詢問時間；Friday 是星期五。 本題答案是 Friday。"
+    ],
+    "feedback": [
+      "Tuesday 不符合題意。When 詢問時間；Friday 是星期五。 本題答案是 Friday。",
+      "正確。When 詢問時間；Friday 是星期五。 本題答案是 Friday。",
+      "Sunday 不符合題意。When 詢問時間；Friday 是星期五。 本題答案是 Friday。"
+    ]
+  },
+  {
+    "id": "fine-24",
+    "point": "reading_detail",
+    "skill": "reading",
+    "subskill": "detail_weekday",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Ben goes to the park on Tuesday. When?",
+    "options": [
+      "Monday",
+      "Sunday",
+      "Tuesday"
+    ],
+    "answer": 2,
+    "hint": "找出 on 後面的星期。",
+    "hints": [
+      "找出 on 後面的星期。",
+      "When 詢問時間；Tuesday 是星期二。",
+      "When 詢問時間；Tuesday 是星期二。 本題答案是 Tuesday。"
+    ],
+    "feedback": [
+      "Monday 不符合題意。When 詢問時間；Tuesday 是星期二。 本題答案是 Tuesday。",
+      "Sunday 不符合題意。When 詢問時間；Tuesday 是星期二。 本題答案是 Tuesday。",
+      "正確。When 詢問時間；Tuesday 是星期二。 本題答案是 Tuesday。"
+    ]
+  },
+  {
+    "id": "fine-25",
+    "point": "third_person",
+    "skill": "grammar",
+    "subskill": "verb_ies",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The bird ___ over the lake.",
+    "options": [
+      "flies",
+      "fly",
+      "flying"
+    ],
+    "answer": 0,
+    "hint": "主詞是單數，fly 以子音加 y 結尾。",
+    "hints": [
+      "主詞是單數，fly 以子音加 y 結尾。",
+      "第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。",
+      "第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 flies。"
+    ],
+    "feedback": [
+      "正確。第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 flies。",
+      "fly 不符合題意。第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 flies。",
+      "flying 不符合題意。第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 flies。"
+    ]
+  },
+  {
+    "id": "fine-26",
+    "point": "third_person",
+    "skill": "grammar",
+    "subskill": "verb_ies",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "She ___ English every day.",
+    "options": [
+      "study",
+      "studying",
+      "studies"
+    ],
+    "answer": 2,
+    "hint": "study 以子音加 y 結尾。",
+    "hints": [
+      "study 以子音加 y 結尾。",
+      "第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。",
+      "第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 studies。"
+    ],
+    "feedback": [
+      "study 不符合題意。第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 studies。",
+      "studying 不符合題意。第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 studies。",
+      "正確。第三人稱單數：子音加 y 結尾的動詞去 y 加 ies。 本題答案是 studies。"
+    ]
+  },
+  {
+    "id": "fine-27",
+    "point": "reading_inference",
+    "skill": "reading",
+    "subskill": "inference_purpose",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "It is dark. Kim turns on a lamp. Why?",
+    "options": [
+      "To sleep",
+      "To see better",
+      "To swim"
+    ],
+    "answer": 1,
+    "hint": "想想燈的用途。",
+    "hints": [
+      "想想燈的用途。",
+      "根據情境推論行為目的：開燈能看得更清楚。",
+      "根據情境推論行為目的：開燈能看得更清楚。 本題答案是 To see better。"
+    ],
+    "feedback": [
+      "To sleep 不符合題意。根據情境推論行為目的：開燈能看得更清楚。 本題答案是 To see better。",
+      "正確。根據情境推論行為目的：開燈能看得更清楚。 本題答案是 To see better。",
+      "To swim 不符合題意。根據情境推論行為目的：開燈能看得更清楚。 本題答案是 To see better。"
     ]
   }
 ]

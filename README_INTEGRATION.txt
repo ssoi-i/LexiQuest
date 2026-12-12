@@ -1,0 +1,2 @@
+v0.0.4c — integration patch for v0.0.4b hotfix.
+Keep .env and AI_MODE=OFFLINE. Old category mastery remains in save but six new points start at .3; no unsupported conversion. Practice answers count as assisted. AI still selects reviewed questions, not free generation. No new artwork or full story. Run unittest then app.py and test each location, hints, wrong answer, remediation, save/reload. Flask/browser integration must be checked locally.
