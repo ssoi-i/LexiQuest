@@ -189,3 +189,8 @@ __pycache__/
 instance/
 saves/
 *.sqlite3
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
