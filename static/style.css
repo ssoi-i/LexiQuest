@@ -1,3 +1,36 @@
 *{box-sizing:border-box}body{margin:0;background:#182820;color:#e8d9b5;font:16px Georgia,'Microsoft JhengHei',serif}header{padding:18px 5%;border-bottom:1px solid #806c48;letter-spacing:3px}small{font-size:12px;letter-spacing:0;color:#a6b9a0}main{max-width:1100px;margin:35px auto;padding:0 18px}.panel{background:#22332a;border:1px solid #9b845b;border-radius:8px;padding:24px;box-shadow:0 8px 25px #101a16}.hero{text-align:center;padding:70px 20px}h1{font-size:clamp(40px,8vw,76px);letter-spacing:5px;margin:0}h2{font-weight:normal}button{background:#354b37;color:#f0dfb7;border:1px solid #b49a72;padding:12px 18px;border-radius:4px;cursor:pointer;margin:5px}button:hover{background:#50654a}#create,#game{display:grid;grid-template-columns:1fr 1fr;gap:18px}#game{grid-template-columns:320px 1fr}[hidden]{display:none!important}label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}input,select{width:58%;background:#182820;color:#e8d9b5;border:1px solid #806c48;padding:8px}svg{width:100%;height:auto;max-height:350px}.portraits{display:flex;align-items:center;gap:8px}.portraits svg:first-child{width:55%}.portraits svg:last-child{width:45%}.muted,small{color:#a6b9a0}.stat{margin:8px 0}.track{height:7px;background:#101e18;border-radius:4px}.fill{height:100%;background:#b49a72}.scene{background:linear-gradient(#647e76,#344c37);padding:65px 5px;text-align:center;font-size:32px;border:1px solid #806c48}blockquote{margin:15px 0;padding:15px;border-left:3px solid #b49a72;background:#302d24}#choices button{display:block;width:100%;text-align:left;margin:8px 0}@media(max-width:700px){#create,#game{grid-template-columns:1fr}}
 
 @media(min-width:701px){body:has(#game:not([hidden])) main{margin:12px auto}#game{height:calc(100dvh - 100px);min-height:0;align-items:stretch}#game>aside,#game>article{overflow-y:auto;min-height:0}#game .portraits svg{max-height:210px}}#answers button{display:block;width:100%;text-align:left}#mastery{font-size:13px;line-height:1.7}#trial{border-top:1px solid #806c48;margin-top:18px}button:disabled{opacity:.55;cursor:default}
+.scene[data-place="旅館"]{background:linear-gradient(#8c6c46,#4b3327)}.scene[data-place="村莊"]{background:linear-gradient(#788d83,#746344)}.scene[data-place="圖書館"]{background:linear-gradient(#796447,#342b24)}#clock,#resources,#quest{font-size:14px;color:#d6c29a}#status{white-space:pre-wrap;line-height:1.7}
+#atlasPanel{position:relative;height:340px;background:#e8d9b5;border:2px solid #9b8050;border-radius:12px;margin:12px 0;background-image:linear-gradient(90deg,transparent 49%,#aa9064 49%,#aa9064 51%,transparent 51%),linear-gradient(0deg,transparent 49%,#aa9064 49%,#aa9064 51%,transparent 51%);}
+#atlasPanel[hidden]{display:none}.map-node{position:absolute;transform:translate(-50%,-50%);max-width:30%;font-size:12px;white-space:normal}#thought{font-style:italic;border-left:2px solid #b89a60;padding-left:8px;font-size:.9rem}
+
+.trait{border:1px solid #9b845b;padding:8px;margin:6px 0;border-radius:4px}.trait.positive{color:#b5d7a5}.trait.negative{color:#f0a6a0}.trait.mixed{color:#e8cb83}#traitList{white-space:pre-line;font-size:13px;line-height:1.6}
+
+.sprite-art image{image-rendering:pixelated}.sprite-art svg{overflow:hidden}
+/* Character creator: compact parchment controls, sticky live preview. */
+#create{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}#create>.panel{background:#eee1c6;color:#493a2b;border-color:#b99b64}#create h2,#create h3{color:#64482e}#create .muted{color:#796449}#create input,#create select{background:#f9efd9;color:#493a2b;border-color:#ad9369}#create button{background:#765b3e;color:#fff0d4;border-color:#a98a59}#create button:hover{background:#8b6c49}#create .native-appearance{display:none}.appearance-control{width:58%;display:flex;align-items:center;justify-content:space-between;gap:4px}.appearance-control button{margin:0;padding:4px 12px;font-size:22px;line-height:1.2}.appearance-count{font-variant-numeric:tabular-nums;text-align:center;min-width:48px}.appearance-control .swatch{width:28px;height:28px;padding:0;border:2px solid #b59a72;border-radius:5px}.appearance-control .swatch[aria-pressed=true]{outline:2px solid #674a30;outline-offset:2px}#create .trait.positive{color:#365b36}#create .trait.negative{color:#983e36}#create .trait.mixed{color:#795b20}.companion-card{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid #a58b60;border-radius:6px}.companion-card p{font-size:13px;margin:5px 0}.companion-art{width:90px;height:100px;object-fit:contain;image-rendering:pixelated}.companion-placeholder{display:grid;place-items:center;width:90px;height:100px;font-size:42px;background:#b49a7220;border-radius:6px}.companion-section{margin:12px 0}.companion-section summary{cursor:pointer;margin-bottom:8px}@media(min-width:701px){.creator-preview{position:sticky;top:16px}}@media(max-width:700px){#create{grid-template-columns:1fr}.creator-preview{grid-row:1}}
+
+.art-gallery{margin:12px 0}.art-gallery summary{cursor:pointer;font-weight:bold}.art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.art-grid a{display:block;background:#d9c8a7;border:1px solid #ad9369;border-radius:6px;padding:4px}.art-grid img{display:block;width:100%;height:170px;object-fit:contain}
+
+.live-art image{image-rendering:auto}
+
+.companion-card [hidden]{display:none!important}#create .companion-art{width:160px;height:180px;flex-shrink:0}#game .companion-art{width:112px;height:128px;flex-shrink:0}@media(max-width:450px){#create .companion-art{width:105px;height:125px}}
+
+#npcPortrait{display:block;max-width:100%;width:220px;height:290px;object-fit:contain;margin:12px auto}#npcPortrait[hidden]{display:none}
+
+/* Scene art: independent backgrounds, no baked-in NPCs. */
+.scene{padding:0;aspect-ratio:3/2;position:relative;overflow:hidden;border-radius:8px;background-size:cover!important;background-position:center!important;box-shadow:0 4px 14px #0004}
+.scene[data-place="旅館"]{background-image:url('assets/backgrounds/inn.webp')}
+.scene[data-place="村莊"]{background-image:url('assets/backgrounds/plaza.webp')}
+.scene[data-place="森林"]{background-image:url('assets/backgrounds/forest.webp')}
+.scene[data-place="圖書館"]{background-image:url('assets/backgrounds/library.webp')}
+.scene::after{content:"";position:absolute;inset:0;pointer-events:none;transition:background .5s}
+.scene[data-light="dusk"]::after{background:rgba(122,64,29,.16)}
+.scene[data-light="night"]::after{background:rgba(14,25,70,.42)}
+.scene[data-place="旅館"][data-light="night"]::after,.scene[data-place="圖書館"][data-light="night"]::after{background:rgba(14,25,70,.16)}
+
+.scene[data-place="森林深處"]{background-image:linear-gradient(#10251d55,#10251d88),url("assets/backgrounds/forest.webp")}
+.scene[data-place="訓練場"]{background-image:url("assets/backgrounds/plaza.webp")}
+
+.local-group:not(:empty){border-top:1px solid #a28b61;padding:12px 0;margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}.local-group:not(:empty)::before{content:attr(aria-label);display:block;flex-basis:100%;font-weight:bold}.local-group:empty{display:none}

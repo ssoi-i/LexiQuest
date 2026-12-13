@@ -1,0 +1,2 @@
+const assert=require('assert'),fs=require('fs'),S=require('../static/sprite');const presets=require('../data/presets.json');for(const p of presets){for(const outfit of ['#53734e','#71618f','#934e4c','#344b69','#a58b54']){const q={...p,outfit};const path=S.live(q);assert(path);assert(fs.existsSync('.'+path));assert(S.render(q).includes(path));}assert.equal(S.live({...p,presetId:p.id,face:'custom'}),S.live(p));}console.log('60 live combinations OK');
+assert.equal(S.normalize({sex:'male',face:'round'}).presetId,'male5');

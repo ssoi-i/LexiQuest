@@ -1,0 +1,1 @@
+0.0.6e-live: 12 AI-generated pixel portraits, 5 color variants each. Exact preset appearance uses live art in creator and game; custom features use previous modular sprites. Outfits are recolors, not different cuts. No save schema changes. Generated with OpenAI image generation.

@@ -1,0 +1,1 @@
+v0.0.5a: apply after v0.0.4c.1. Keep .env OFFLINE. Run Python unit tests and app.py. Optional Node test: node tests/test_world.js. New games start at inn; existing saves retain location. Prototype scenes and fixed dialogue; no new AI calls, no timed challenges. Test quest reward once, clock rollover, sleep, save/load, forest and library trials.
