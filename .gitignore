@@ -189,6 +189,8 @@ __pycache__/
 instance/
 saves/
 *.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
 .env
 .env.*
 !.env.example

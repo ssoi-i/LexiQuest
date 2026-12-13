@@ -1,0 +1,11 @@
+const Growth={
+ init(s){s.bond=Math.max(0,Math.min(100,s.bond||0));s.growth??={xp:0,day:-1,counts:{},seen:{},levels:1,mastered:{}};const g=s.growth;if(g.day!==s.world.day){g.day=s.world.day;g.counts={};}return g;},
+ addBond(s,n){s.bond=Math.min(100,(s.bond||0)+Math.round(n*(typeof Books!=='undefined'&&Books.has(s,'bond')?1.2:1)));},
+ once(s,k,max=1){const g=this.init(s);if((g.counts[k]||0)>=max)return false;g.counts[k]=(g.counts[k]||0)+1;return true;},
+ stage(s){return ['初識','熟悉','信任','可靠夥伴','心有靈犀','命運同行'][Math.min(5,Math.floor(s.bond/20))];},
+ bonus(s){return s.bond>=80?.2:s.bond>=40?.1:.05;},
+ xp(s,n){const g=this.init(s);n=Math.ceil(n*(1+(typeof Books!=='undefined'&&Books.has(s,'focus')?.05:0)+(typeof Books!=='undefined'&&Books.has(s,'wisdom')?.2:0)));g.xp+=n;const thresholds=[0,100,250,450,700,1000], rewards=[0,10,15,15,20,20];while(g.levels<6&&g.xp>=thresholds[g.levels]){s.world.gold+=rewards[g.levels];g.levels++;}return n;},
+ answer(s,q,r,assisted,practice){const g=this.init(s);if(!r.correct)return 0;const times=g.seen[q.id]||0;g.seen[q.id]=times+1;let n=practice?5:assisted?6:10;n=Math.max(1,Math.floor(n/Math.pow(2,Math.min(times,4))));if(s.p.pet==='魔法貓')n=Math.ceil(n*(1+this.bonus(s)));if(!assisted&&!g.mastered[q.point]&&r.mastery>=.75){g.mastered[q.point]=true;s.world.gold+=10;}return this.xp(s,n);},
+ round(s,e){if(e.rewarded||e.count<e.limit||!['study','review'].includes(e.kind))return '';e.rewarded=true;let gold=0;if(this.once(s,'firstStudy'))gold+=5;if(this.once(s,e.kind,3)){gold+=e.kind==='study'?3:1;this.xp(s,10);}if(this.once(s,'studyBond',3))this.addBond(s,2);s.world.gold+=gold;return '學習完成，金幣 +'+gold+'。';},
+ interact(s,gift=false){if(gift&&s.world.herbs<1)return false;if(!this.once(s,gift?'gift':'chat'))return false;if(gift)s.world.herbs--;this.addBond(s,gift?3:2);return true;}
+};if(typeof module!=='undefined')module.exports=Growth;
