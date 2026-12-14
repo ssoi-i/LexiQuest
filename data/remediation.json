@@ -726,5 +726,1355 @@
       "正確。根據情境推論行為目的：開燈能看得更清楚。 本題答案是 To see better。",
       "To swim 不符合題意。根據情境推論行為目的：開燈能看得更清楚。 本題答案是 To see better。"
     ]
+  },
+  {
+    "id": "offline-001",
+    "point": "third_person",
+    "subskill": "verb_s",
+    "skill": "grammar",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The guard ___ the gate every day.",
+    "options": [
+      "opens",
+      "open",
+      "opening"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "The guard 是第三人稱單數，現在簡單式動詞用 opens。",
+      "答案是 opens。The guard 是第三人稱單數，現在簡單式動詞用 opens。"
+    ],
+    "feedback": [
+      "答對了。The guard 是第三人稱單數，現在簡單式動詞用 opens。",
+      "open 不符合題意；答案是 opens。The guard 是第三人稱單數，現在簡單式動詞用 opens。",
+      "opening 不符合題意；答案是 opens。The guard 是第三人稱單數，現在簡單式動詞用 opens。"
+    ]
+  },
+  {
+    "id": "offline-002",
+    "point": "third_person",
+    "subskill": "verb_s",
+    "skill": "grammar",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Mira ___ soup every day.",
+    "options": [
+      "cooking",
+      "cooks",
+      "cook"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "Mira 是第三人稱單數，現在簡單式動詞用 cooks。",
+      "答案是 cooks。Mira 是第三人稱單數，現在簡單式動詞用 cooks。"
+    ],
+    "feedback": [
+      "cooking 不符合題意；答案是 cooks。Mira 是第三人稱單數，現在簡單式動詞用 cooks。",
+      "答對了。Mira 是第三人稱單數，現在簡單式動詞用 cooks。",
+      "cook 不符合題意；答案是 cooks。Mira 是第三人稱單數，現在簡單式動詞用 cooks。"
+    ]
+  },
+  {
+    "id": "offline-003",
+    "point": "third_person",
+    "subskill": "verb_s",
+    "skill": "grammar",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Finn ___ travelers every day.",
+    "options": [
+      "help",
+      "helping",
+      "helps"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "Finn 是第三人稱單數，現在簡單式動詞用 helps。",
+      "答案是 helps。Finn 是第三人稱單數，現在簡單式動詞用 helps。"
+    ],
+    "feedback": [
+      "help 不符合題意；答案是 helps。Finn 是第三人稱單數，現在簡單式動詞用 helps。",
+      "helping 不符合題意；答案是 helps。Finn 是第三人稱單數，現在簡單式動詞用 helps。",
+      "答對了。Finn 是第三人稱單數，現在簡單式動詞用 helps。"
+    ]
+  },
+  {
+    "id": "offline-004",
+    "point": "third_person",
+    "subskill": "verb_s",
+    "skill": "grammar",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The cat ___ by the fire every day.",
+    "options": [
+      "sleeps",
+      "sleep",
+      "sleeping"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "The cat 是第三人稱單數，現在簡單式動詞用 sleeps。",
+      "答案是 sleeps。The cat 是第三人稱單數，現在簡單式動詞用 sleeps。"
+    ],
+    "feedback": [
+      "答對了。The cat 是第三人稱單數，現在簡單式動詞用 sleeps。",
+      "sleep 不符合題意；答案是 sleeps。The cat 是第三人稱單數，現在簡單式動詞用 sleeps。",
+      "sleeping 不符合題意；答案是 sleeps。The cat 是第三人稱單數，現在簡單式動詞用 sleeps。"
+    ]
+  },
+  {
+    "id": "offline-005",
+    "point": "third_person",
+    "subskill": "verb_s",
+    "skill": "grammar",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Rowan ___ every morning.",
+    "options": [
+      "training",
+      "trains",
+      "train"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "Rowan 是第三人稱單數，現在簡單式動詞用 trains。",
+      "答案是 trains。Rowan 是第三人稱單數，現在簡單式動詞用 trains。"
+    ],
+    "feedback": [
+      "training 不符合題意；答案是 trains。Rowan 是第三人稱單數，現在簡單式動詞用 trains。",
+      "答對了。Rowan 是第三人稱單數，現在簡單式動詞用 trains。",
+      "train 不符合題意；答案是 trains。Rowan 是第三人稱單數，現在簡單式動詞用 trains。"
+    ]
+  },
+  {
+    "id": "offline-006",
+    "point": "third_person",
+    "subskill": "verb_s",
+    "skill": "grammar",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Lucien ___ old books every day.",
+    "options": [
+      "read",
+      "reading",
+      "reads"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "Lucien 是第三人稱單數，現在簡單式動詞用 reads。",
+      "答案是 reads。Lucien 是第三人稱單數，現在簡單式動詞用 reads。"
+    ],
+    "feedback": [
+      "read 不符合題意；答案是 reads。Lucien 是第三人稱單數，現在簡單式動詞用 reads。",
+      "reading 不符合題意；答案是 reads。Lucien 是第三人稱單數，現在簡單式動詞用 reads。",
+      "答對了。Lucien 是第三人稱單數，現在簡單式動詞用 reads。"
+    ]
+  },
+  {
+    "id": "offline-007",
+    "point": "third_person",
+    "subskill": "verb_ies",
+    "skill": "grammar",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The bird ___ over the lake every day.",
+    "options": [
+      "flies",
+      "fly",
+      "flys"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答案是 flies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ],
+    "feedback": [
+      "答對了。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "fly 不符合題意；答案是 flies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "flys 不符合題意；答案是 flies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ]
+  },
+  {
+    "id": "offline-008",
+    "point": "third_person",
+    "subskill": "verb_ies",
+    "skill": "grammar",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Elias ___ letters every day.",
+    "options": [
+      "carrys",
+      "carries",
+      "carry"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答案是 carries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ],
+    "feedback": [
+      "carrys 不符合題意；答案是 carries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答對了。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "carry 不符合題意；答案是 carries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ]
+  },
+  {
+    "id": "offline-009",
+    "point": "third_person",
+    "subskill": "verb_ies",
+    "skill": "grammar",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "She ___ English every day.",
+    "options": [
+      "study",
+      "studys",
+      "studies"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答案是 studies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ],
+    "feedback": [
+      "study 不符合題意；答案是 studies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "studys 不符合題意；答案是 studies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答對了。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ]
+  },
+  {
+    "id": "offline-010",
+    "point": "third_person",
+    "subskill": "verb_ies",
+    "skill": "grammar",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The baby ___ at night every day.",
+    "options": [
+      "cries",
+      "cry",
+      "crys"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答案是 cries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ],
+    "feedback": [
+      "答對了。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "cry 不符合題意；答案是 cries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "crys 不符合題意；答案是 cries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ]
+  },
+  {
+    "id": "offline-011",
+    "point": "third_person",
+    "subskill": "verb_ies",
+    "skill": "grammar",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "He ___ again every day.",
+    "options": [
+      "trys",
+      "tries",
+      "try"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答案是 tries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ],
+    "feedback": [
+      "trys 不符合題意；答案是 tries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答對了。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "try 不符合題意；答案是 tries。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ]
+  },
+  {
+    "id": "offline-012",
+    "point": "third_person",
+    "subskill": "verb_ies",
+    "skill": "grammar",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Mira ___ the room every day.",
+    "options": [
+      "tidy",
+      "tidys",
+      "tidies"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答案是 tidies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ],
+    "feedback": [
+      "tidy 不符合題意；答案是 tidies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "tidys 不符合題意；答案是 tidies。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。",
+      "答對了。子音加 y 結尾的動詞，第三人稱單數去 y 加 ies。"
+    ]
+  },
+  {
+    "id": "offline-013",
+    "point": "animal_words",
+    "subskill": "animal_sound",
+    "skill": "vocabulary",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Which animal barks?",
+    "options": [
+      "dog",
+      "cat",
+      "duck"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "dog 的叫聲可用 barks 表示。",
+      "答案是 dog。dog 的叫聲可用 barks 表示。"
+    ],
+    "feedback": [
+      "答對了。dog 的叫聲可用 barks 表示。",
+      "cat 不符合題意；答案是 dog。dog 的叫聲可用 barks 表示。",
+      "duck 不符合題意；答案是 dog。dog 的叫聲可用 barks 表示。"
+    ]
+  },
+  {
+    "id": "offline-014",
+    "point": "animal_words",
+    "subskill": "animal_sound",
+    "skill": "vocabulary",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Which animal quacks?",
+    "options": [
+      "cow",
+      "duck",
+      "dog"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "duck 的叫聲可用 quacks 表示。",
+      "答案是 duck。duck 的叫聲可用 quacks 表示。"
+    ],
+    "feedback": [
+      "cow 不符合題意；答案是 duck。duck 的叫聲可用 quacks 表示。",
+      "答對了。duck 的叫聲可用 quacks 表示。",
+      "dog 不符合題意；答案是 duck。duck 的叫聲可用 quacks 表示。"
+    ]
+  },
+  {
+    "id": "offline-015",
+    "point": "animal_words",
+    "subskill": "animal_sound",
+    "skill": "vocabulary",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Which animal moos?",
+    "options": [
+      "cat",
+      "bird",
+      "cow"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "cow 的叫聲可用 moos 表示。",
+      "答案是 cow。cow 的叫聲可用 moos 表示。"
+    ],
+    "feedback": [
+      "cat 不符合題意；答案是 cow。cow 的叫聲可用 moos 表示。",
+      "bird 不符合題意；答案是 cow。cow 的叫聲可用 moos 表示。",
+      "答對了。cow 的叫聲可用 moos 表示。"
+    ]
+  },
+  {
+    "id": "offline-016",
+    "point": "animal_words",
+    "subskill": "animal_sound",
+    "skill": "vocabulary",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Which animal neighs?",
+    "options": [
+      "horse",
+      "duck",
+      "cat"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "horse 的叫聲可用 neighs 表示。",
+      "答案是 horse。horse 的叫聲可用 neighs 表示。"
+    ],
+    "feedback": [
+      "答對了。horse 的叫聲可用 neighs 表示。",
+      "duck 不符合題意；答案是 horse。horse 的叫聲可用 neighs 表示。",
+      "cat 不符合題意；答案是 horse。horse 的叫聲可用 neighs 表示。"
+    ]
+  },
+  {
+    "id": "offline-017",
+    "point": "animal_words",
+    "subskill": "animal_sound",
+    "skill": "vocabulary",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Which animal oinks?",
+    "options": [
+      "dog",
+      "pig",
+      "cow"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "pig 的叫聲可用 oinks 表示。",
+      "答案是 pig。pig 的叫聲可用 oinks 表示。"
+    ],
+    "feedback": [
+      "dog 不符合題意；答案是 pig。pig 的叫聲可用 oinks 表示。",
+      "答對了。pig 的叫聲可用 oinks 表示。",
+      "cow 不符合題意；答案是 pig。pig 的叫聲可用 oinks 表示。"
+    ]
+  },
+  {
+    "id": "offline-018",
+    "point": "animal_words",
+    "subskill": "animal_sound",
+    "skill": "vocabulary",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Which animal bleats?",
+    "options": [
+      "cat",
+      "duck",
+      "sheep"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "sheep 的叫聲可用 bleats 表示。",
+      "答案是 sheep。sheep 的叫聲可用 bleats 表示。"
+    ],
+    "feedback": [
+      "cat 不符合題意；答案是 sheep。sheep 的叫聲可用 bleats 表示。",
+      "duck 不符合題意；答案是 sheep。sheep 的叫聲可用 bleats 表示。",
+      "答對了。sheep 的叫聲可用 bleats 表示。"
+    ]
+  },
+  {
+    "id": "offline-019",
+    "point": "place_words",
+    "subskill": "place_definition",
+    "skill": "vocabulary",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Where can you borrow books?",
+    "options": [
+      "library",
+      "market",
+      "forest"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "library 是可以 borrow books 的場所。",
+      "答案是 library。library 是可以 borrow books 的場所。"
+    ],
+    "feedback": [
+      "答對了。library 是可以 borrow books 的場所。",
+      "market 不符合題意；答案是 library。library 是可以 borrow books 的場所。",
+      "forest 不符合題意；答案是 library。library 是可以 borrow books 的場所。"
+    ]
+  },
+  {
+    "id": "offline-020",
+    "point": "place_words",
+    "subskill": "place_definition",
+    "skill": "vocabulary",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Where can you buy bread?",
+    "options": [
+      "school",
+      "bakery",
+      "river"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "bakery 是可以 buy bread 的場所。",
+      "答案是 bakery。bakery 是可以 buy bread 的場所。"
+    ],
+    "feedback": [
+      "school 不符合題意；答案是 bakery。bakery 是可以 buy bread 的場所。",
+      "答對了。bakery 是可以 buy bread 的場所。",
+      "river 不符合題意；答案是 bakery。bakery 是可以 buy bread 的場所。"
+    ]
+  },
+  {
+    "id": "offline-021",
+    "point": "place_words",
+    "subskill": "place_definition",
+    "skill": "vocabulary",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Where can you see a doctor?",
+    "options": [
+      "library",
+      "park",
+      "hospital"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "hospital 是可以 see a doctor 的場所。",
+      "答案是 hospital。hospital 是可以 see a doctor 的場所。"
+    ],
+    "feedback": [
+      "library 不符合題意；答案是 hospital。hospital 是可以 see a doctor 的場所。",
+      "park 不符合題意；答案是 hospital。hospital 是可以 see a doctor 的場所。",
+      "答對了。hospital 是可以 see a doctor 的場所。"
+    ]
+  },
+  {
+    "id": "offline-022",
+    "point": "place_words",
+    "subskill": "place_definition",
+    "skill": "vocabulary",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Where can you catch a train?",
+    "options": [
+      "station",
+      "kitchen",
+      "forest"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "station 是可以 catch a train 的場所。",
+      "答案是 station。station 是可以 catch a train 的場所。"
+    ],
+    "feedback": [
+      "答對了。station 是可以 catch a train 的場所。",
+      "kitchen 不符合題意；答案是 station。station 是可以 catch a train 的場所。",
+      "forest 不符合題意；答案是 station。station 是可以 catch a train 的場所。"
+    ]
+  },
+  {
+    "id": "offline-023",
+    "point": "place_words",
+    "subskill": "place_definition",
+    "skill": "vocabulary",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Where can you sleep while traveling?",
+    "options": [
+      "market",
+      "inn",
+      "bridge"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "inn 是可以 sleep while traveling 的場所。",
+      "答案是 inn。inn 是可以 sleep while traveling 的場所。"
+    ],
+    "feedback": [
+      "market 不符合題意；答案是 inn。inn 是可以 sleep while traveling 的場所。",
+      "答對了。inn 是可以 sleep while traveling 的場所。",
+      "bridge 不符合題意；答案是 inn。inn 是可以 sleep while traveling 的場所。"
+    ]
+  },
+  {
+    "id": "offline-024",
+    "point": "place_words",
+    "subskill": "place_definition",
+    "skill": "vocabulary",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Where can you buy fresh vegetables?",
+    "options": [
+      "tower",
+      "river",
+      "market"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "market 是可以 buy fresh vegetables 的場所。",
+      "答案是 market。market 是可以 buy fresh vegetables 的場所。"
+    ],
+    "feedback": [
+      "tower 不符合題意；答案是 market。market 是可以 buy fresh vegetables 的場所。",
+      "river 不符合題意；答案是 market。market 是可以 buy fresh vegetables 的場所。",
+      "答對了。market 是可以 buy fresh vegetables 的場所。"
+    ]
+  },
+  {
+    "id": "offline-025",
+    "point": "context_words",
+    "subskill": "context_synonym",
+    "skill": "vocabulary",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The bag is empty. There is ___ inside.",
+    "options": [
+      "nothing",
+      "water",
+      "food"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "empty 表示空的。",
+      "答案是 nothing。empty 表示空的。"
+    ],
+    "feedback": [
+      "答對了。empty 表示空的。",
+      "water 不符合題意；答案是 nothing。empty 表示空的。",
+      "food 不符合題意；答案是 nothing。empty 表示空的。"
+    ]
+  },
+  {
+    "id": "offline-026",
+    "point": "context_words",
+    "subskill": "context_synonym",
+    "skill": "vocabulary",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "The road is narrow. It is not ___.",
+    "options": [
+      "dark",
+      "wide",
+      "short"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "narrow 與 wide 意義相反。",
+      "答案是 wide。narrow 與 wide 意義相反。"
+    ],
+    "feedback": [
+      "dark 不符合題意；答案是 wide。narrow 與 wide 意義相反。",
+      "答對了。narrow 與 wide 意義相反。",
+      "short 不符合題意；答案是 wide。narrow 與 wide 意義相反。"
+    ]
+  },
+  {
+    "id": "offline-027",
+    "point": "context_words",
+    "subskill": "context_synonym",
+    "skill": "vocabulary",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "The soup is hot. Wait until it is ___.",
+    "options": [
+      "heavy",
+      "loud",
+      "cool"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "hot 表示熱，cool 表示涼。",
+      "答案是 cool。hot 表示熱，cool 表示涼。"
+    ],
+    "feedback": [
+      "heavy 不符合題意；答案是 cool。hot 表示熱，cool 表示涼。",
+      "loud 不符合題意；答案是 cool。hot 表示熱，cool 表示涼。",
+      "答對了。hot 表示熱，cool 表示涼。"
+    ]
+  },
+  {
+    "id": "offline-028",
+    "point": "context_words",
+    "subskill": "context_synonym",
+    "skill": "vocabulary",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The box is tiny. It is very ___.",
+    "options": [
+      "small",
+      "large",
+      "long"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "tiny 表示非常小。",
+      "答案是 small。tiny 表示非常小。"
+    ],
+    "feedback": [
+      "答對了。tiny 表示非常小。",
+      "large 不符合題意；答案是 small。tiny 表示非常小。",
+      "long 不符合題意；答案是 small。tiny 表示非常小。"
+    ]
+  },
+  {
+    "id": "offline-029",
+    "point": "context_words",
+    "subskill": "context_synonym",
+    "skill": "vocabulary",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "The room is silent. It is very ___.",
+    "options": [
+      "busy",
+      "quiet",
+      "bright"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "silent 表示安靜。",
+      "答案是 quiet。silent 表示安靜。"
+    ],
+    "feedback": [
+      "busy 不符合題意；答案是 quiet。silent 表示安靜。",
+      "答對了。silent 表示安靜。",
+      "bright 不符合題意；答案是 quiet。silent 表示安靜。"
+    ]
+  },
+  {
+    "id": "offline-030",
+    "point": "context_words",
+    "subskill": "context_synonym",
+    "skill": "vocabulary",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "The task is simple. It is ___.",
+    "options": [
+      "hard",
+      "late",
+      "easy"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "simple 表示簡單。",
+      "答案是 easy。simple 表示簡單。"
+    ],
+    "feedback": [
+      "hard 不符合題意；答案是 easy。simple 表示簡單。",
+      "late 不符合題意；答案是 easy。simple 表示簡單。",
+      "答對了。simple 表示簡單。"
+    ]
+  },
+  {
+    "id": "offline-031",
+    "point": "reading_detail",
+    "subskill": "detail_color",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Mira has a red bag and a blue hat. What color is the bag?",
+    "options": [
+      "red",
+      "blue",
+      "orange"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文的 red bag 直接說明袋子的顏色。",
+      "答案是 red。原文的 red bag 直接說明袋子的顏色。"
+    ],
+    "feedback": [
+      "答對了。原文的 red bag 直接說明袋子的顏色。",
+      "blue 不符合題意；答案是 red。原文的 red bag 直接說明袋子的顏色。",
+      "orange 不符合題意；答案是 red。原文的 red bag 直接說明袋子的顏色。"
+    ]
+  },
+  {
+    "id": "offline-032",
+    "point": "reading_detail",
+    "subskill": "detail_color",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Finn has a green bag and a yellow hat. What color is the bag?",
+    "options": [
+      "orange",
+      "green",
+      "yellow"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文的 green bag 直接說明袋子的顏色。",
+      "答案是 green。原文的 green bag 直接說明袋子的顏色。"
+    ],
+    "feedback": [
+      "orange 不符合題意；答案是 green。原文的 green bag 直接說明袋子的顏色。",
+      "答對了。原文的 green bag 直接說明袋子的顏色。",
+      "yellow 不符合題意；答案是 green。原文的 green bag 直接說明袋子的顏色。"
+    ]
+  },
+  {
+    "id": "offline-033",
+    "point": "reading_detail",
+    "subskill": "detail_color",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Elias has a blue bag and a red hat. What color is the bag?",
+    "options": [
+      "red",
+      "orange",
+      "blue"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文的 blue bag 直接說明袋子的顏色。",
+      "答案是 blue。原文的 blue bag 直接說明袋子的顏色。"
+    ],
+    "feedback": [
+      "red 不符合題意；答案是 blue。原文的 blue bag 直接說明袋子的顏色。",
+      "orange 不符合題意；答案是 blue。原文的 blue bag 直接說明袋子的顏色。",
+      "答對了。原文的 blue bag 直接說明袋子的顏色。"
+    ]
+  },
+  {
+    "id": "offline-034",
+    "point": "reading_detail",
+    "subskill": "detail_color",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Rowan has a black bag and a white hat. What color is the bag?",
+    "options": [
+      "black",
+      "white",
+      "orange"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文的 black bag 直接說明袋子的顏色。",
+      "答案是 black。原文的 black bag 直接說明袋子的顏色。"
+    ],
+    "feedback": [
+      "答對了。原文的 black bag 直接說明袋子的顏色。",
+      "white 不符合題意；答案是 black。原文的 black bag 直接說明袋子的顏色。",
+      "orange 不符合題意；答案是 black。原文的 black bag 直接說明袋子的顏色。"
+    ]
+  },
+  {
+    "id": "offline-035",
+    "point": "reading_detail",
+    "subskill": "detail_color",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Lucien has a white bag and a green hat. What color is the bag?",
+    "options": [
+      "orange",
+      "white",
+      "green"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文的 white bag 直接說明袋子的顏色。",
+      "答案是 white。原文的 white bag 直接說明袋子的顏色。"
+    ],
+    "feedback": [
+      "orange 不符合題意；答案是 white。原文的 white bag 直接說明袋子的顏色。",
+      "答對了。原文的 white bag 直接說明袋子的顏色。",
+      "green 不符合題意；答案是 white。原文的 white bag 直接說明袋子的顏色。"
+    ]
+  },
+  {
+    "id": "offline-036",
+    "point": "reading_detail",
+    "subskill": "detail_color",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Selene has a purple bag and a black hat. What color is the bag?",
+    "options": [
+      "black",
+      "orange",
+      "purple"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文的 purple bag 直接說明袋子的顏色。",
+      "答案是 purple。原文的 purple bag 直接說明袋子的顏色。"
+    ],
+    "feedback": [
+      "black 不符合題意；答案是 purple。原文的 purple bag 直接說明袋子的顏色。",
+      "orange 不符合題意；答案是 purple。原文的 purple bag 直接說明袋子的顏色。",
+      "答對了。原文的 purple bag 直接說明袋子的顏色。"
+    ]
+  },
+  {
+    "id": "offline-037",
+    "point": "reading_detail",
+    "subskill": "detail_daypart",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Mira reads in the morning and cooks in the evening. When does Mira read?",
+    "options": [
+      "morning",
+      "evening",
+      "afternoon"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文 reads in the morning 說明閱讀時間。",
+      "答案是 morning。原文 reads in the morning 說明閱讀時間。"
+    ],
+    "feedback": [
+      "答對了。原文 reads in the morning 說明閱讀時間。",
+      "evening 不符合題意；答案是 morning。原文 reads in the morning 說明閱讀時間。",
+      "afternoon 不符合題意；答案是 morning。原文 reads in the morning 說明閱讀時間。"
+    ]
+  },
+  {
+    "id": "offline-038",
+    "point": "reading_detail",
+    "subskill": "detail_daypart",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Finn reads in the afternoon and cooks in the morning. When does Finn read?",
+    "options": [
+      "evening",
+      "afternoon",
+      "morning"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文 reads in the afternoon 說明閱讀時間。",
+      "答案是 afternoon。原文 reads in the afternoon 說明閱讀時間。"
+    ],
+    "feedback": [
+      "evening 不符合題意；答案是 afternoon。原文 reads in the afternoon 說明閱讀時間。",
+      "答對了。原文 reads in the afternoon 說明閱讀時間。",
+      "morning 不符合題意；答案是 afternoon。原文 reads in the afternoon 說明閱讀時間。"
+    ]
+  },
+  {
+    "id": "offline-039",
+    "point": "reading_detail",
+    "subskill": "detail_daypart",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Elias reads in the evening and cooks in the afternoon. When does Elias read?",
+    "options": [
+      "afternoon",
+      "morning",
+      "evening"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文 reads in the evening 說明閱讀時間。",
+      "答案是 evening。原文 reads in the evening 說明閱讀時間。"
+    ],
+    "feedback": [
+      "afternoon 不符合題意；答案是 evening。原文 reads in the evening 說明閱讀時間。",
+      "morning 不符合題意；答案是 evening。原文 reads in the evening 說明閱讀時間。",
+      "答對了。原文 reads in the evening 說明閱讀時間。"
+    ]
+  },
+  {
+    "id": "offline-040",
+    "point": "reading_detail",
+    "subskill": "detail_daypart",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Rowan reads in the morning and cooks in the afternoon. When does Rowan read?",
+    "options": [
+      "morning",
+      "afternoon",
+      "evening"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文 reads in the morning 說明閱讀時間。",
+      "答案是 morning。原文 reads in the morning 說明閱讀時間。"
+    ],
+    "feedback": [
+      "答對了。原文 reads in the morning 說明閱讀時間。",
+      "afternoon 不符合題意；答案是 morning。原文 reads in the morning 說明閱讀時間。",
+      "evening 不符合題意；答案是 morning。原文 reads in the morning 說明閱讀時間。"
+    ]
+  },
+  {
+    "id": "offline-041",
+    "point": "reading_detail",
+    "subskill": "detail_daypart",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Lucien reads in the evening and cooks in the morning. When does Lucien read?",
+    "options": [
+      "afternoon",
+      "evening",
+      "morning"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文 reads in the evening 說明閱讀時間。",
+      "答案是 evening。原文 reads in the evening 說明閱讀時間。"
+    ],
+    "feedback": [
+      "afternoon 不符合題意；答案是 evening。原文 reads in the evening 說明閱讀時間。",
+      "答對了。原文 reads in the evening 說明閱讀時間。",
+      "morning 不符合題意；答案是 evening。原文 reads in the evening 說明閱讀時間。"
+    ]
+  },
+  {
+    "id": "offline-042",
+    "point": "reading_detail",
+    "subskill": "detail_daypart",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Selene reads in the afternoon and cooks in the evening. When does Selene read?",
+    "options": [
+      "evening",
+      "morning",
+      "afternoon"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "原文 reads in the afternoon 說明閱讀時間。",
+      "答案是 afternoon。原文 reads in the afternoon 說明閱讀時間。"
+    ],
+    "feedback": [
+      "evening 不符合題意；答案是 afternoon。原文 reads in the afternoon 說明閱讀時間。",
+      "morning 不符合題意；答案是 afternoon。原文 reads in the afternoon 說明閱讀時間。",
+      "答對了。原文 reads in the afternoon 說明閱讀時間。"
+    ]
+  },
+  {
+    "id": "offline-043",
+    "point": "reading_detail",
+    "subskill": "detail_weekday",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The library has a reading club on Monday. The art club meets on Friday. When is the reading club?",
+    "options": [
+      "Monday",
+      "Friday",
+      "Sunday"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "reading club on Monday 是直接線索。",
+      "答案是 Monday。reading club on Monday 是直接線索。"
+    ],
+    "feedback": [
+      "答對了。reading club on Monday 是直接線索。",
+      "Friday 不符合題意；答案是 Monday。reading club on Monday 是直接線索。",
+      "Sunday 不符合題意；答案是 Monday。reading club on Monday 是直接線索。"
+    ]
+  },
+  {
+    "id": "offline-044",
+    "point": "reading_detail",
+    "subskill": "detail_weekday",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "The library has a reading club on Tuesday. The art club meets on Saturday. When is the reading club?",
+    "options": [
+      "Sunday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "reading club on Tuesday 是直接線索。",
+      "答案是 Tuesday。reading club on Tuesday 是直接線索。"
+    ],
+    "feedback": [
+      "Sunday 不符合題意；答案是 Tuesday。reading club on Tuesday 是直接線索。",
+      "答對了。reading club on Tuesday 是直接線索。",
+      "Saturday 不符合題意；答案是 Tuesday。reading club on Tuesday 是直接線索。"
+    ]
+  },
+  {
+    "id": "offline-045",
+    "point": "reading_detail",
+    "subskill": "detail_weekday",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "The library has a reading club on Wednesday. The art club meets on Sunday. When is the reading club?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "reading club on Wednesday 是直接線索。",
+      "答案是 Wednesday。reading club on Wednesday 是直接線索。"
+    ],
+    "feedback": [
+      "Sunday 不符合題意；答案是 Wednesday。reading club on Wednesday 是直接線索。",
+      "Monday 不符合題意；答案是 Wednesday。reading club on Wednesday 是直接線索。",
+      "答對了。reading club on Wednesday 是直接線索。"
+    ]
+  },
+  {
+    "id": "offline-046",
+    "point": "reading_detail",
+    "subskill": "detail_weekday",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "The library has a reading club on Thursday. The art club meets on Monday. When is the reading club?",
+    "options": [
+      "Thursday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "reading club on Thursday 是直接線索。",
+      "答案是 Thursday。reading club on Thursday 是直接線索。"
+    ],
+    "feedback": [
+      "答對了。reading club on Thursday 是直接線索。",
+      "Monday 不符合題意；答案是 Thursday。reading club on Thursday 是直接線索。",
+      "Sunday 不符合題意；答案是 Thursday。reading club on Thursday 是直接線索。"
+    ]
+  },
+  {
+    "id": "offline-047",
+    "point": "reading_detail",
+    "subskill": "detail_weekday",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "The library has a reading club on Friday. The art club meets on Tuesday. When is the reading club?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Tuesday"
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "reading club on Friday 是直接線索。",
+      "答案是 Friday。reading club on Friday 是直接線索。"
+    ],
+    "feedback": [
+      "Sunday 不符合題意；答案是 Friday。reading club on Friday 是直接線索。",
+      "答對了。reading club on Friday 是直接線索。",
+      "Tuesday 不符合題意；答案是 Friday。reading club on Friday 是直接線索。"
+    ]
+  },
+  {
+    "id": "offline-048",
+    "point": "reading_detail",
+    "subskill": "detail_weekday",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "The library has a reading club on Saturday. The art club meets on Wednesday. When is the reading club?",
+    "options": [
+      "Wednesday",
+      "Sunday",
+      "Saturday"
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "reading club on Saturday 是直接線索。",
+      "答案是 Saturday。reading club on Saturday 是直接線索。"
+    ],
+    "feedback": [
+      "Wednesday 不符合題意；答案是 Saturday。reading club on Saturday 是直接線索。",
+      "Sunday 不符合題意；答案是 Saturday。reading club on Saturday 是直接線索。",
+      "答對了。reading club on Saturday 是直接線索。"
+    ]
+  },
+  {
+    "id": "offline-049",
+    "point": "reading_inference",
+    "subskill": "inference_purpose",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Finn takes an umbrella before leaving. Dark clouds fill the sky. Why?",
+    "options": [
+      "It may rain.",
+      "He wants to swim.",
+      "He is hungry."
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "烏雲和雨傘暗示可能下雨。",
+      "答案是 It may rain.。烏雲和雨傘暗示可能下雨。"
+    ],
+    "feedback": [
+      "答對了。烏雲和雨傘暗示可能下雨。",
+      "He wants to swim. 不符合題意；答案是 It may rain.。烏雲和雨傘暗示可能下雨。",
+      "He is hungry. 不符合題意；答案是 It may rain.。烏雲和雨傘暗示可能下雨。"
+    ]
+  },
+  {
+    "id": "offline-050",
+    "point": "reading_inference",
+    "subskill": "inference_purpose",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Mira puts a blanket on a sleeping child. Why?",
+    "options": [
+      "To wash the blanket.",
+      "To keep the child warm.",
+      "To wake the child."
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "毯子的用途是保暖。",
+      "答案是 To keep the child warm.。毯子的用途是保暖。"
+    ],
+    "feedback": [
+      "To wash the blanket. 不符合題意；答案是 To keep the child warm.。毯子的用途是保暖。",
+      "答對了。毯子的用途是保暖。",
+      "To wake the child. 不符合題意；答案是 To keep the child warm.。毯子的用途是保暖。"
+    ]
+  },
+  {
+    "id": "offline-051",
+    "point": "reading_inference",
+    "subskill": "inference_purpose",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Elias writes a name on a gift before sending it. Why?",
+    "options": [
+      "To make it heavier.",
+      "To hide the gift.",
+      "To show who should receive it."
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "禮物上的名字可辨識收件人。",
+      "答案是 To show who should receive it.。禮物上的名字可辨識收件人。"
+    ],
+    "feedback": [
+      "To make it heavier. 不符合題意；答案是 To show who should receive it.。禮物上的名字可辨識收件人。",
+      "To hide the gift. 不符合題意；答案是 To show who should receive it.。禮物上的名字可辨識收件人。",
+      "答對了。禮物上的名字可辨識收件人。"
+    ]
+  },
+  {
+    "id": "offline-052",
+    "point": "reading_inference",
+    "subskill": "inference_purpose",
+    "skill": "reading",
+    "level": 0,
+    "difficulty": "easy",
+    "question": "Rowan checks the gate and locks it before bed. Why?",
+    "options": [
+      "To keep the town safe.",
+      "To open a shop.",
+      "To cook dinner."
+    ],
+    "answer": 0,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "睡前鎖門是為了安全。",
+      "答案是 To keep the town safe.。睡前鎖門是為了安全。"
+    ],
+    "feedback": [
+      "答對了。睡前鎖門是為了安全。",
+      "To open a shop. 不符合題意；答案是 To keep the town safe.。睡前鎖門是為了安全。",
+      "To cook dinner. 不符合題意；答案是 To keep the town safe.。睡前鎖門是為了安全。"
+    ]
+  },
+  {
+    "id": "offline-053",
+    "point": "reading_inference",
+    "subskill": "inference_purpose",
+    "skill": "reading",
+    "level": 1,
+    "difficulty": "medium",
+    "question": "Lucien brings a lamp into a dark room. Why?",
+    "options": [
+      "To carry water.",
+      "To see better.",
+      "To make the room colder."
+    ],
+    "answer": 1,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "黑暗與燈暗示需要照明。",
+      "答案是 To see better.。黑暗與燈暗示需要照明。"
+    ],
+    "feedback": [
+      "To carry water. 不符合題意；答案是 To see better.。黑暗與燈暗示需要照明。",
+      "答對了。黑暗與燈暗示需要照明。",
+      "To make the room colder. 不符合題意；答案是 To see better.。黑暗與燈暗示需要照明。"
+    ]
+  },
+  {
+    "id": "offline-054",
+    "point": "reading_inference",
+    "subskill": "inference_purpose",
+    "skill": "reading",
+    "level": 2,
+    "difficulty": "hard",
+    "question": "Selene puts water beside a dry plant. Why?",
+    "options": [
+      "To paint the leaves.",
+      "To close the window.",
+      "To help the plant grow."
+    ],
+    "answer": 2,
+    "hints": [
+      "找出題目中的關鍵線索。",
+      "乾燥植物需要水分。",
+      "答案是 To help the plant grow.。乾燥植物需要水分。"
+    ],
+    "feedback": [
+      "To paint the leaves. 不符合題意；答案是 To help the plant grow.。乾燥植物需要水分。",
+      "To close the window. 不符合題意；答案是 To help the plant grow.。乾燥植物需要水分。",
+      "答對了。乾燥植物需要水分。"
+    ]
   }
 ]

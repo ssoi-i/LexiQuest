@@ -1,0 +1,1 @@
+Install over v0.0.9b.1. Stop Flask, extract to project root, restart port 5001. 58 PNG portraits. Noctis and four Elias extras are lower-resolution crops from a concept sheet; enlarged to 256px. Other portraits are new interpretations, not exact matches to original art. Browser testing pending. Generated art.

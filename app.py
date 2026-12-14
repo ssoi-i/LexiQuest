@@ -5,6 +5,10 @@ from trial_engine import select_question, grade, lookup
 app=Flask(__name__)
 def load(name):
     return json.loads((Path(__file__).parent/'data'/(name+'.json')).read_text(encoding='utf-8'))
+@app.after_request
+def no_cache(response):
+    response.headers['Cache-Control'] = 'no-store'
+    return response
 @app.get('/')
 def home():
     return render_template('index.html',config_data={k:load(k) for k in ('companions','presets','knowledge_points','dialogues')})
@@ -21,6 +25,12 @@ def invalid(e): return jsonify(error='Invalid request'),400
 @app.post('/api/question')
 def question():
     d=data(); return jsonify(select_question(d.get('skill'),d.get('mastery',{}),seen(d)))
+@app.post('/api/review')
+def review():
+    from trial_engine import public
+    d=data(); q=lookup(d.get('id'))
+    if not q: raise ValueError('Invalid question')
+    return jsonify(public(q))
 @app.post('/api/hint')
 def hint():
     d=data(); q=lookup(d.get('id')); level=d.get('level')
@@ -29,4 +39,11 @@ def hint():
 @app.post('/api/answer')
 def answer():
     d=data(); return jsonify(grade(d.get('id'),d.get('choice'),d.get('mastery'),d.get('assisted',False),seen(d),d.get('failures',0),d.get('requested',False)))
+@app.post('/api/cast')
+def cast():
+    from trial_engine import model, valid_mastery
+    d=data(); q=lookup(d.get('id')); c=d.get('choice'); m=d.get('mastery')
+    if not q or type(c) is not int or not 0<=c<len(q['options']) or not valid_mastery(m): raise ValueError('Invalid cast')
+    correct=c==q['answer']
+    return jsonify(correct=correct, mastery=model.update(m,correct,False))
 if __name__=='__main__': app.run(host='127.0.0.1',debug=False)
