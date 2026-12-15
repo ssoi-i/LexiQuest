@@ -19,13 +19,13 @@ function render(){ for(const id of ['jobs','atlas','mail','relations','bag','com
  const chat=()=>{};
  const action=(label,minutes,fn,cost=0)=>addChoice(label,()=>{if(cost&&!World.spend(w,cost,minutes)){ $('status').textContent='行動力不足或時間太晚。';return;}if(!cost)World.advance(w,minutes);const msg=fn()+(cost?' '+Books.drop(state):'');render();$('status').textContent=msg;});
  if(state.place==='旅館'){
- if(w.quest==='new'&&Schedule.present(state,'Aldric'))addChoice('向 Aldric 接取送信委託（5 分鐘）',()=>questOffer('Aldric','letter'));
+ if(w.quest==='new'&&Schedule.present(state,'Aldric'))addChoice('向 Aldric 接取送信委託',()=>questOffer('Aldric','letter'));
  chat('Mira');
- if(w.main?.archive&&!w.main.tower)action('向 Mira 詢問石室記錄（5 分鐘）',5,()=>{Story.advance(state,'tower');return 'Mira：那座塔……我以為早就封起來了。你若一定要去，請從遺跡後方走。沉默高塔已解鎖。';});
+ if(w.main?.archive&&!w.main.tower)action('向 Mira 詢問石室記錄',5,()=>{Story.advance(state,'tower');return 'Mira：那座塔……我以為早就封起來了。你若一定要去，請從遺跡後方走。沉默高塔已解鎖。';});
  addChoice(Onboarding.booksKnown()?'研讀技能書':'???',bookPanel).disabled=!Onboarding.booksKnown();
  addChoice('查看信箱',()=>mailPanel());
  addChoice('打開衣櫥',()=>shopPanel('wardrobe'));
- action('整理儀容（5 分鐘）',5,()=> '你整理好衣服與頭髮。');
+ action('整理儀容',5,()=> '你整理好衣服與頭髮。');
  addChoice('睡到隔天早上',()=>{World.sleep(w);render();$('status').textContent='你睡了一個好覺。';});
  }else if(state.place==='村莊'){
  chat('Aldric');chat('Rowan');chat('Bram');
@@ -34,31 +34,31 @@ function render(){ for(const id of ['jobs','atlas','mail','relations','bag','com
  chat('Elias');
  }else if(state.place==='森林'){
  chat('Finn');
- if(Schedule.present(state,'Finn')&&Story.ready(w)&&!Story.init(w).reported)action('向 Finn 回報文字異象（5 分鐘）',5,()=>{Story.report(w);return 'Finn：石碑和古書同時失去文字？跟我來。森林深處與訓練場已解鎖。';});
- addChoice('採集藥草（1 點行動力，90分鐘；剩餘 '+World.remaining(w)+'/5 次）',()=>{const before=w.ap;let msg=World.harvest(w,Math.random,jobHarvest());if(w.ap<before)msg+=' '+Books.drop(state);if(w.ap<before&&Growth.once(state,'explore',3))Growth.addBond(state,1);render();$('status').textContent=msg;});
- action('觀察史萊姆（5 分鐘）',5,()=> {let msg='戴著歪王冠的史萊姆驕傲地彈跳了兩下。';if(Traits.has(state,'animal')&&w.animalTraitDay!==w.day){w.animalTraitDay=w.day;Growth.addBond(state,2);msg+=' 旅伴默契 +2。';}return msg;});
+ if(Schedule.present(state,'Finn')&&Story.ready(w)&&!Story.init(w).reported)action('向 Finn 回報文字異象',5,()=>{Story.report(w);return 'Finn：石碑和古書同時失去文字？跟我來。森林深處與訓練場已解鎖。';});
+ addChoice('採集藥草（1 點行動力；剩餘 '+World.remaining(w)+'/5 次）',()=>{const before=w.ap;let msg=World.harvest(w,Math.random,jobHarvest());if(w.ap<before)msg+=' '+Books.drop(state);if(w.ap<before&&Growth.once(state,'explore',3))Growth.addBond(state,1);render();$('status').textContent=msg;});
+ action('觀察史萊姆',5,()=> {let msg='戴著歪王冠的史萊姆驕傲地彈跳了兩下。';if(Traits.has(state,'animal')&&w.animalTraitDay!==w.day){w.animalTraitDay=w.day;Growth.addBond(state,2);msg+=' 旅伴默契 +2。';}return msg;});
  addChoice('挑戰普通史萊姆（1 點行動力）',()=>beginBattle('slime'));
  if(Onboarding.stage(state)==='done')addChoice('解讀古老石碑（1 點行動力）',()=>beginTrial('vocabulary','stone',2));else addChoice('???',()=>{}).disabled=true;
  }else if(state.place==='森林深處'){
  if(Combat.eligible(state,'king'))addChoice('挑戰史萊姆之王（2 點行動力）',()=>beginBattle('king'));
  addChoice('挑戰魔化蘑菇（1 點行動力）',()=>beginBattle('mushroom'));addChoice('挑戰暗影狼（1 點行動力）',()=>beginBattle('wolf'));
- action('調查空白路標（1 點行動力，90分鐘）',90,()=>Story.investigate(w)?'路標背面刻著 The Unwritten。某種力量正在抹去文字。下一步前往訓練場。':'路標依然空白。',Story.init(w).deep?0:1);
+ action('調查空白路標（1 點行動力）',90,()=>Story.investigate(w)?'路標背面刻著 The Unwritten。某種力量正在抹去文字。下一步前往訓練場。':'路標依然空白。',Story.init(w).deep?0:1);
  }else if(state.place==='訓練場'){
- if(w.main?.deep&&state.jobs?.unlocked?.length&&!w.main.briefing)action('向 Rowan 詢問異象（5 分鐘）',5,()=>{Story.advance(state,'briefing');return 'Rowan：森林的異象可能來自古代遺跡。去圖書館查閱舊地圖，Lucien 留了一份給你。';});
+ if(w.main?.deep&&state.jobs?.unlocked?.length&&!w.main.briefing)action('向 Rowan 詢問異象',5,()=>{Story.advance(state,'briefing');return 'Rowan：森林的異象可能來自古代遺跡。去圖書館查閱舊地圖，Lucien 留了一份給你。';});
  chat('Rowan');addChoice('查看職業與技能',jobPanel);
  }else if(state.place==='古代遺跡'){
  if(Combat.eligible(state,'guardian'))addChoice('挑戰古代石像守衛（2 點行動力）',()=>beginBattle('guardian'));
- if(!w.main.archive)action('調查石室（1 點行動力，90分鐘）',90,()=>{Story.advance(state,'archive');return '石室記錄：文字可以保存記憶，也可以吞噬記憶。名冊中有一個名字被抹去，旁邊畫著白鹿旅館的標記。回旅館詢問 Mira。';},1);
+ if(!w.main.archive)action('調查石室（1 點行動力）',90,()=>{Story.advance(state,'archive');return '石室記錄：文字可以保存記憶，也可以吞噬記憶。名冊中有一個名字被抹去，旁邊畫著白鹿旅館的標記。回旅館詢問 Mira。';},1);
  else addChoice('查看石室記錄',()=>{$('status').textContent='白鹿旅館的標記仍在。守衛需要先取得史萊姆之王的文字碎片。';});
  }else if(state.place==='沉默高塔'){
  if(Combat.eligible(state,'dragon'))addChoice('挑戰記憶巨龍（2 點行動力）',()=>beginBattle('dragon'));
  if(w.dragonWon&&!w.ending)addChoice('調查記憶之心',()=>endingPanel());
  if(w.ending)addChoice('回顧結局',()=>endingPanel());
  if(Combat.eligible(state,'wizard'))addChoice('挑戰黑暗魔法師（2 點行動力）',()=>beginBattle('wizard'));
- if(!w.main.seal)action('調查高塔封印（1 點行動力，90分鐘）',90,()=>{Story.advance(state,'seal');return '封印旁躺著一封沒有寄件人的信：吾乃永恆之主！……記得留一個布丁給我。字跡熟悉得令人不安。取得前兩枚文字碎片後可挑戰黑暗魔法師。';},1);
+ if(!w.main.seal)action('調查高塔封印（1 點行動力）',90,()=>{Story.advance(state,'seal');return '封印旁躺著一封沒有寄件人的信：吾乃永恆之主！……記得留一個布丁給我。字跡熟悉得令人不安。取得前兩枚文字碎片後可挑戰黑暗魔法師。';},1);
  }else if(state.place==='圖書館'){
- if(w.main?.briefing&&!w.main.ruins)action('查閱遺跡地圖（5 分鐘）',5,()=>{Story.advance(state,'ruins');return 'Lucien 留下的地圖標出了圖書館後方的古代遺跡。古代遺跡已解鎖。';});
- if(w.quest==='accepted'&&Schedule.present(state,'Lucien'))addChoice('將信交給 Lucien（5 分鐘）',()=>{World.advance(w,5);World.deliver(w);speak('Lucien',' 委託完成，獲得 10 金幣。');});
+ if(w.main?.briefing&&!w.main.ruins)action('查閱遺跡地圖',5,()=>{Story.advance(state,'ruins');return 'Lucien 留下的地圖標出了圖書館後方的古代遺跡。古代遺跡已解鎖。';});
+ if(w.quest==='accepted'&&Schedule.present(state,'Lucien'))addChoice('將信交給 Lucien',()=>{World.advance(w,5);World.deliver(w);speak('Lucien',' 委託完成，獲得 10 金幣。');});
  addChoice('探索魔法知識（學習經驗＋，0 AP）',()=>beginTrial('mixed','review',5));
  addChoice(Onboarding.booksKnown()?'研讀技能書':'???',bookPanel).disabled=!Onboarding.booksKnown();chat('Lucien');chat('Selene');if(w.clues.includes('blank'))chat('Noctis');
  if(w.quest==='done'&&Onboarding.stage(state)==='done')action('閱讀城鎮歷史（1 AP）',90,()=>{if(!w.clues.includes('blank'))w.clues.push('blank');return '古書中有一行文字莫名消失了。';},w.clues.includes('blank')?0:1);else addChoice('???',()=>{}).disabled=true;
@@ -77,12 +77,12 @@ function addButton(root,label,fn){const b=document.createElement('button');b.tex
 function addChoice(label,fn){return addButton('choices',label,fn);}
 function personPanel(n,msg=''){render();const w=World.init(state);if(!Schedule.present(state,n)){$('status').textContent=msg+' '+n+' 已離開此地。';return;}$('choices').replaceChildren();$('people').replaceChildren();$('destinations').replaceChildren();$('place').textContent=n;const activity=NPCLife.activity(w,n);$('story').textContent=n+' 正在'+activity.text.replace(/^正在/,'')+'。'+(activity.busy?' 看起來有些忙碌。':'')+' ｜好感度 '+(w.affinity[n]||0)+'/100';$('npcPortrait').src=NPC.image(w,n);$('npcPortrait').hidden=false;const introduction=NPCLife.intro(w,n);$('status').textContent=[msg,introduction].filter(Boolean).join('\n');Portraits.apply($('npcPortrait'),n,$('status').textContent);if(introduction)Guidance.show(Guidance.tips[n]);addChoice('詢問操作與下一步',()=>Guidance.show(Guidance.tips[n]+' '+Story.objective(w,state)));if(n==='Elias'&&w.eliasMemory&&w.day>w.eliasMemory.day&&!w.eliasMemory.done)addChoice('告訴 Elias 你還記得他的名字',()=>{w.eliasMemory.done=true;w.gold+=3;personPanel(n,'Elias：「……你真的記得啊。咳，本大人早就知道了！」');Guidance.show('委託完成，獲得3金幣。');});if(n==='Elias'&&!w.offers?.elias)addChoice('聽聽 Elias 的委託',()=>questOffer(n,'elias'));
 const ar=Affinity.init(w),av=w.affinity[n]||0; $('story').textContent+=' ｜'+Affinity.stage(av); if(!msg&&!introduction)$('status').textContent=n+'：「'+Affinity.greeting(n,av)+'」'; if(av>=40){const perk=Affinity.perks[n];const b=addChoice('領取友情協助：'+perk[0],()=>{const ok=Affinity.claim(state,n);personPanel(n,ok?'已獲得 '+perk[0]+'（'+perk[2]+'）。':'尚未冷卻完成。');});b.disabled=w.day-(ar.paid[n]??-99)<3;}
-PersonalStories.offer(n);addChoice('聊天（5 分鐘）',()=>{if(!Schedule.present(state,n))return render();const result=NPCLife.chat(w,n);Affinity.touch(w,n);World.advance(w,5);personPanel(n,result.line+(result.delta?' 好感 '+(result.delta>0?'+':'')+result.delta+'。':''));});
+PersonalStories.offer(n);addChoice('聊天',()=>{if(!Schedule.present(state,n))return render();const result=NPCLife.chat(w,n);Affinity.touch(w,n);World.advance(w,5);personPanel(n,result.line+(result.delta?' 好感 '+(result.delta>0?'+':'')+result.delta+'。':''));});
 const gift=addChoice(w.giftDays[n]===w.day?'今日已送禮':'送一株藥草（好感 +3）',()=>{if(!Schedule.present(state,n))return render();const ok=Mail.gift(w,n);if(ok){Affinity.touch(w,n);World.advance(w,5);}personPanel(n,ok?'送禮成功，好感 +3。':'無法送禮。');});gift.disabled=w.giftDays[n]===w.day||w.herbs<1;
-if(n==='Mira'&&w.main?.archive&&!w.main.tower)addChoice('向 Mira 詢問石室記錄（5 分鐘）',()=>{if(!Schedule.present(state,n)||!Story.advance(state,'tower'))return render();World.advance(w,5);personPanel(n,'Mira：那座塔……我以為早就封起來了。你若一定要去，請從遺跡後方走。沉默高塔已解鎖。');});
+if(n==='Mira'&&w.main?.archive&&!w.main.tower)addChoice('向 Mira 詢問石室記錄',()=>{if(!Schedule.present(state,n)||!Story.advance(state,'tower'))return render();World.advance(w,5);personPanel(n,'Mira：那座塔……我以為早就封起來了。你若一定要去，請從遺跡後方走。沉默高塔已解鎖。');});
 if(n==='Aldric'&&w.quest==='new')addChoice('接受送信委託',()=>questOffer(n,'letter'));
 if(n==='Lucien'&&w.quest==='accepted')addChoice('交付信件',()=>{World.deliver(w);const line=NPC.talk(w,n);World.advance(w,5);personPanel(n,line+' 獲得10金幣。');});
-if(n==='Finn'&&Story.ready(w)&&!Story.init(w).reported)addChoice('回報文字異象',()=>{Story.report(w);World.advance(w,5);personPanel(n,'森林深處與訓練場已解鎖。');});for(const [id,j] of Object.entries(Jobs.catalog))if(j.mentor===n){const d=Jobs.init(state);if(d.unlocked.includes(id))addChoice('轉職：'+j.name,()=>{Jobs.equip(state,id);personPanel(n,'已轉職。');});else {const b=addChoice('職業試煉：'+j.name+'（'+j.stat+' 15，三題全對）',()=>{beginTrial(j.skill,'job',3,id);});b.disabled=!Jobs.eligible(state,id);if(b.disabled)addChoice('查看'+j.name+'解鎖條件',()=>Guidance.show('目前'+j.stat+' '+state.stats[j.stat]+'/15；森林深處調查：'+(w.main?.deep?'已完成':'尚未完成')+'。'));}}for(const a of Sidequests.init(state).active){const d=Sidequests.get(a.id);if(d[2]!==n)continue;if(d[3]==='deliver'&&!a.count)addChoice('交付茶點（5 分鐘）',()=>{Sidequests.event(state,'deliver');World.advance(w,5);personPanel(n,'謝謝你的茶點。');});if(Sidequests.progress(state,a)>=d[4])addChoice('完成委託：'+d[1],()=>{const ok=Sidequests.claim(state,a.id,n);personPanel(n,ok?'委託完成！獲得 '+d[5]+' 金幣，好感 +'+d[6]+'。':'條件尚未達成。');});}addChoice('返回',render);}
+if(n==='Finn'&&Story.ready(w)&&!Story.init(w).reported)addChoice('回報文字異象',()=>{Story.report(w);World.advance(w,5);personPanel(n,'森林深處與訓練場已解鎖。');});for(const [id,j] of Object.entries(Jobs.catalog))if(j.mentor===n){const d=Jobs.init(state);if(d.unlocked.includes(id))addChoice('轉職：'+j.name,()=>{Jobs.equip(state,id);personPanel(n,'已轉職。');});else {const b=addChoice('職業試煉：'+j.name+'（'+j.stat+' 15，三題全對）',()=>{beginTrial(j.skill,'job',3,id);});b.disabled=!Jobs.eligible(state,id);if(b.disabled)addChoice('查看'+j.name+'解鎖條件',()=>Guidance.show('目前'+j.stat+' '+state.stats[j.stat]+'/15；森林深處調查：'+(w.main?.deep?'已完成':'尚未完成')+'。'));}}for(const a of Sidequests.init(state).active){const d=Sidequests.get(a.id);if(d[2]!==n)continue;if(d[3]==='deliver'&&!a.count)addChoice('交付茶點',()=>{Sidequests.event(state,'deliver');World.advance(w,5);personPanel(n,'謝謝你的茶點。');});if(Sidequests.progress(state,a)>=d[4])addChoice('完成委託：'+d[1],()=>{const ok=Sidequests.claim(state,a.id,n);personPanel(n,ok?'委託完成！獲得 '+d[5]+' 金幣，好感 +'+d[6]+'。':'條件尚未達成。');});}addChoice('返回',render);}
 
 const pointNames={third_person:'第三人稱單數',animal_words:'動物單字',place_words:'場所單字',context_words:'上下文詞義',reading_detail:'閱讀細節',reading_inference:'閱讀推論'};
 function initLearning(){state.mastery??={};for(const k of Object.keys(config.knowledge_points))state.mastery[k]??=.3;state.history??=[];state.bond??=0;state.events??=[];state.failures??={};}

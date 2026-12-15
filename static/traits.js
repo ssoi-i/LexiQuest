@@ -5,8 +5,8 @@ const Traits={
  {id:'clumsy',name:'粗心大意',tier:'common',kind:'negative',desc:'森林採集無收穫機率 +5%（直接加成）',miss:.05},
  {id:'animal',name:'動物親和',tier:'uncommon',kind:'positive',desc:'觀察史萊姆時旅伴默契 +2（每日一次）'},
  {id:'thrifty',name:'財迷',tier:'uncommon',kind:'positive',desc:'一般服裝價格 −5%（四捨五入至整數，最低1金幣）'},
- {id:'night',name:'夜行生物',tier:'rare',kind:'mixed',desc:'22:00–05:59 採集額外收穫機率 +10%（直接加成）；06:00–11:59 無收穫機率 +10%（直接加成）',thought:'夜晚的森林似乎比白天更有意思。'},
- {id:'lost',name:'方向感離家出走',tier:'rare',kind:'mixed',desc:'移動多耗5分鐘；採集額外收穫機率 +12%（直接加成）',bonus:.12,thought:'這條路……我剛才是不是走過？'},
+ {id:'night',name:'夜行生物',tier:'rare',kind:'mixed',desc:'夜晚 採集額外收穫機率 +10%（直接加成）；上午 無收穫機率 +10%（直接加成）',thought:'夜晚的森林似乎比白天更有意思。'},
+ {id:'lost',name:'方向感離家出走',tier:'rare',kind:'mixed',desc:'容易迷路；採集額外收穫機率 +12%（直接加成）',bonus:.12,thought:'這條路……我剛才是不是走過？'},
  {id:'resonance',name:'魔法共鳴',tier:'special',kind:'positive',desc:'森林採集額外收穫機率 +15%（直接加成）（暫代魔法探索效果）',bonus:.15}
  ],
  maxRerolls:5,
@@ -18,6 +18,6 @@ const Traits={
  roll(ids=[],locks=[],rng=Math.random){const locked=locks.findIndex(Boolean);const out=Array.from({length:3},(_,i)=>i===locked&&this.catalog.some(t=>t.id===ids[i])?ids[i]:null);for(let i=0;i<3;i++)if(!out[i])out[i]=this.draw(out,rng);return out;},
  init(s){s.traits??=[];return s.traits;},
  has(s,id){return this.init(s).includes(id);},
- harvest(s){let bonus=0,miss=0;for(const t of this.catalog)if(this.has(s,t.id)){bonus+=t.bonus||0;miss+=t.miss||0;}if(this.has(s,'night')){const m=s.world.minute;if(m>=1320||m<360)bonus+=.10;else if(m<720)miss+=.10;}return {bonus,miss};},
+ harvest(s){let bonus=0,miss=0;for(const t of this.catalog)if(this.has(s,t.id)){bonus+=t.bonus||0;miss+=t.miss||0;}if(this.has(s,'night')){const m=s.world.minute;if(m>=1140||m<360)bonus+=.10;else if(m<720)miss+=.10;}return {bonus,miss};},
  price(s,p){return this.has(s,'thrifty')?Math.max(1,Math.round(p*.95)):p;}
 };if(typeof module!=='undefined')module.exports=Traits;
