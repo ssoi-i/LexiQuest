@@ -1,0 +1,17 @@
+(()=>{
+const cap=(s,k)=>{const old=s.stats[k]||0;s.stats[k]=Math.min(100,old+1);return s.stats[k]>old;};
+function badge(){if(!state?.world)return;const unread=Books.init(state).owned.length>0;$('bag').classList.toggle('lm-books',unread);for(const b of $('choices').querySelectorAll('button'))b.classList.toggle('lm-books',unread&&b.textContent.includes('技能書與研讀'));}
+function fly(){if($('game').hidden)return;const f=document.createElement('span');f.className='loot-fly';f.textContent='📖';const top=[...document.querySelectorAll('dialog[open]')].at(-1);(top||document.body).append(f);const r=$('bag').getBoundingClientRect();f.style.setProperty('--tx',`${r.left+r.width/2-innerWidth/2}px`);f.style.setProperty('--ty',`${r.top+r.height/2-innerHeight/2}px`);setTimeout(()=>f.remove(),700);}
+const grant=Books.grant;Books.grant=function(s,id){const r=grant.call(this,s,id);if(r){badge();fly();}return r;};
+const learn=Books.learn;Books.learn=function(s,id){const r=learn.call(this,s,id);s.world.lastBookWisdom=!!r&&Math.random()<.35&&cap(s,'智慧');badge();return r;};
+const chat=NPCLife.chat;NPCLife.chat=function(w,n){const r=chat.call(this,w,n);if(r.delta>0&&w.lmSocialDay!==w.day&&Math.random()<.25&&cap(state,'親和')){w.lmSocialDay=w.day;r.line+=' ｜親和 +1';}return r;};
+const finish=finishBattleTurn;finishBattleTurn=function(msg){const b=battle;if(b?.done&&b.hp===0&&!b.lmGrowth){b.lmGrowth=true;if(Math.random()<.3&&cap(state,'勇氣'))msg+=' ｜勇氣 +1';}return finish(msg);};
+let lastState,lastDay,lastDefeat;function wake(lost){if(document.querySelector('.lm-wake')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const d=document.createElement('div');d.className='lm-wake';d.innerHTML='<span></span>';d.firstChild.textContent=lost?'意識逐漸恢復……':'第 '+state.world.day+' 日 · 清晨';const top=[...document.querySelectorAll('dialog[open]')].at(-1);(top||document.body).append(d);setTimeout(()=>d.remove(),1600);}
+function clean(){if(!state?.world||$('game').hidden)return;const w=state.world,root=$('choices'),n=$('place').textContent;if(NPC.catalog[n]){const buttons=[...root.querySelectorAll('button')],id=Object.keys(Jobs.catalog).find(k=>Jobs.catalog[k].mentor===n);for(const b of buttons)if(b.textContent.trim()==='詢問操作與下一步')b.remove();if(id){const current=Jobs.init(state).current,visited=w.mentorVisited?.[id],wanted=visited?/^查看.*解鎖條件/:/^詢問職業與成長方向/;let keep=false;for(const b of [...root.querySelectorAll('button')])if(/^(職業試煉：|查看.*解鎖條件|轉職：|詢問職業與成長方向)/.test(b.textContent)){if(!current&&!keep&&wanted.test(b.textContent)){keep=true;}else b.remove();}}const back=[...root.querySelectorAll('button')].find(b=>b.textContent.trim()==='返回');if(back&&back!==root.lastElementChild)root.append(back);}badge();if(lastState===state&&lastDay!==undefined&&w.day>lastDay){if(!(w.finnApology&&!lastDefeat&&w.day===2))wake((w.defeats||0)>lastDefeat);}lastState=state;lastDay=w.day;lastDefeat=w.defeats||0;}
+const old=render;render=function(...a){const r=old.apply(this,a);clean();return r;};
+const person=personPanel;personPanel=function(...a){const r=person.apply(this,a);clean();return r;};
+const bp=bookPanel;bookPanel=function(msg){const r=bp(typeof msg==='string'?msg:'');badge();return r;};
+const bag=$('bag').onclick;$('bag').onclick=function(...a){const r=bag.apply(this,a);badge();return r;};
+// Asynchronous story callbacks may rebuild the menu after the outer wrapper returns.
+let queued=false;new MutationObserver(()=>{if(!queued){queued=true;queueMicrotask(()=>{queued=false;clean();});}}).observe($('choices'),{childList:true});
+})();

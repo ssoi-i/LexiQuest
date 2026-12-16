@@ -1,0 +1,1 @@
+.bag-tabs6{display:flex;gap:8px;grid-column:1/-1}.bag-tabs6 button{flex:1}.bag-tabs6 .selected{background:#735638;color:#fff0ce}.bag-pane6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;grid-column:1/-1}.bag-pane6 p{grid-column:1/-1}.sp-help{font-size:.9em;line-height:1.6}#guideClose{display:none!important}

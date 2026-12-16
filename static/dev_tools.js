@@ -19,6 +19,30 @@ function open(){
  const heal=add('label','');const cb=document.createElement('input');cb.type='checkbox';cb.checked=true;heal.append(cb,document.createTextNode(' 套用時補滿 HP / MP'));
  const msg=add('p','');const act=(t,fn)=>{const b=add('button',t);b.type='button';b.onclick=fn;return b;};
  act('套用修改',()=>{if(fields.some(({x,min,max})=>x.value===''||!Number.isInteger(Number(x.value))||Number(x.value)<min||Number(x.value)>max)){msg.textContent='請確認所有數值均為範圍內整數。';return;}backup=JSON.stringify(state);for(const {x,fn} of fields)fn(Number(x.value));if(cb.checked){const p=Combat.sync(state);w.hp=p.hp;w.mp=p.mp;}state.devModified=true;d.close();render();});
+ act('一鍵滿足當前任務條件',()=>{
+ const row=document.querySelector('#roadGuide .g11-item:not(.g11-done)');
+ const label=row?.querySelector('summary span:last-child')?.textContent||row?.querySelector('summary')?.textContent||'';
+ if(!label){msg.textContent='目前沒有可辨識的未完成主線。';return;}
+ backup=JSON.stringify(state);
+ const changes=[];const floor=(o,k,v)=>{if((Number(o[k])||0)<v){o[k]=v;changes.push(k+' → '+v);}};
+ const level=v=>{floor(g,'xp',[0,100,250,450,700,1000][Math.min(6,v)-1]);g.levels=Math.max(g.levels||1,v);};
+ const date=v=>{if(w.day<v){w.day=v;delete w.dayStart;delete w.nightDay;delete w.nightUsed;changes.push('日期 → '+v);}};
+ const job=j.current||w.preferredJob,sec={knight:'毅力',ranger:'勇氣',arcanist:'毅力',elementalist:'探索'};
+ const ev=Threads.events.find(e=>label.includes(e[2]+'・'+e[6]));
+ if(ev){date(ev[1]);floor(w.affinity??={},ev[2],ev[4]);floor(state.stats,'智慧',ev[5]);if(ev[0]===34&&!state.storySeen?.recognition){date(30);floor(w.affinity,'Mira',40);}}
+ else if(/購買基礎裝備/.test(label))floor(w,'gold',16);
+ else if(/學習至 Lv.2/.test(label))level(2);
+ else if(/職業試煉/.test(label)&&job&&Jobs.catalog[job]){floor(state.stats,Jobs.catalog[job].stat,35);floor(state.stats,sec[job],15);level(2);}
+ else if(/相認|Mira 的故事|旅館故事/.test(label)){date(30);floor(w.affinity??={},'Mira',40);}
+ else if(/相認後經過日數/.test(label)&&state.storySeen?.recognition)date((w.recognitionDay||w.day)+2);
+ else if(/完整職業裝備|導師信物/.test(label))floor(w,'gold',250);
+ else {const match=label.match(/(勇氣|智慧|親和|探索|毅力|學習等級)\s*\d+\s*\/\s*(\d+)/);if(match){if(match[1]==='學習等級')level(+match[2]);else floor(state.stats,match[1],+match[2]);}}
+ if(j.current&&/史萊姆之王|遺跡守護者|記憶巨龍|核心對峙|挑戰/.test(label)){const id=!w.bossWins?.king?'king':!w.bossWins?.guardian?'guardian':!w.dragonWon?'dragon':'elias';for(const [n,v,m] of Progression.requirements(state,id)){if(n==='學習等級')level(m);else if(['勇氣','智慧','親和','探索','毅力'].includes(n))floor(state.stats,n,m);}if(id==='dragon'){date(Math.max(35,(w.recognitionDay||0)+2));floor(w.affinity??={},'Mira',40);floor(w,'gold',250);}}
+ w.ap=3;w.apDay=w.day;w.minute=480;
+ if(ev){for(const minute of [480,780,1140]){w.minute=minute;if(Schedule.present(state,ev[2]))break;}if(!Schedule.present(state,ev[2]))w.minute=480;}
+ const p=Combat.sync(state);w.hp=p.hp;w.mp=p.mp;state.devModified=true;
+ d.close();render();alert('已準備：'+label+'\n'+(changes.join('、')||'無額外數值門檻')+'\n已補滿 AP、HP、MP。仍須親自完成劇情、購買、答題或戰鬥；未完成的前置事件不會被跳過。');
+ });
  act('填入 Lv.6 經驗',()=>xp.value=1000);act('填滿行動力',()=>ap.value=3);act('還原上次修改前狀態',()=>{if(!backup){msg.textContent='本次頁面尚無修改備份。';return;}if(!confirm('還原後，修改以來的遊戲進度也會消失。確定？'))return;state=JSON.parse(backup);backup=null;d.close();render();});act('取消',()=>d.close());d.addEventListener('close',()=>d.remove(),{once:true});document.body.append(d);d.showModal();
 }
 button.onclick=open;
