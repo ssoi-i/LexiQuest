@@ -1,0 +1,24 @@
+# Local runtime, credentials, private save exports; never commit.
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+instance/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+private/
+saves/
+save_exports/
+*.save
+*.zip

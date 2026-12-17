@@ -27,5 +27,5 @@ function inventory(){
 for(const id of ['atlas','mail','bag','jobs','sideOpen']){const b=$(id),original=b.onclick;b.onclick=()=>{if(!state||busy||battle||!$('trial').hidden||d.open)return;if(id==='mail'&&state.place!=='旅館'){ $('status').textContent='請回旅館查看信箱。';return;}mode=id;for(const k of ids){const n=$(k),a=document.createComment(k);n.before(a);anchors.push([n,a]);body.append(n);}d.showModal();try{original();if(id==='bag')inventory();}catch(e){finish();throw e;}};}
 const oldSide=sidePanel;sidePanel=function(board=false){if(!d.open){mode='sideOpen';for(const k of ids){const n=$(k),a=document.createComment(k);n.before(a);anchors.push([n,a]);body.append(n);}d.showModal();}return oldSide(board);};
 body.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.textContent.trim()==='返回'||b.classList.contains('map-node')){if(d.open)finish();}});
-$('loadGame').onclick=()=>{if(busy||battle||!$('trial').hidden)return;if(!localStorage.getItem(key)){$('status').textContent='尚無存檔。';return;}if(confirm('讀取存檔？未儲存的進度將遺失。'))$('resume').click();};
+$('loadGame').onclick=()=>SaveSlots.open(false);
 })();

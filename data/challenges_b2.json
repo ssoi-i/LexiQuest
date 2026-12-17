@@ -9,7 +9,7 @@
     "difficulty": "easy",
     "family_id": "job:knight-place-basic",
     "type": "single",
-    "question": "Guard training: Which place is used to watch the road?",
+    "question": "Climb the stairs and ring the bell if anyone approaches on the road. Where are you posted?",
     "options": [
       "infirmary",
       "watchtower",
@@ -20,16 +20,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：watchtower。依場所用途辨認。"
+      "從高處監視道路，發現來人就敲鐘。",
+      "答案：watchtower。從高處監視道路，發現來人就敲鐘。"
     ],
     "feedback": [
-      "答案：watchtower。依場所用途辨認。",
-      "答案：watchtower。依場所用途辨認。",
-      "答案：watchtower。依場所用途辨認。",
-      "答案：watchtower。依場所用途辨認。"
+      "答案：watchtower。從高處監視道路，發現來人就敲鐘。",
+      "答案：watchtower。從高處監視道路，發現來人就敲鐘。",
+      "答案：watchtower。從高處監視道路，發現來人就敲鐘。",
+      "答案：watchtower。從高處監視道路，發現來人就敲鐘。"
     ],
-    "explanation": "答案：watchtower。依場所用途辨認。"
+    "explanation": "答案：watchtower。從高處監視道路，發現來人就敲鐘。"
   },
   {
     "id": "B2-job-knight-0-1",
@@ -105,7 +105,7 @@
     "difficulty": "easy",
     "family_id": "job:knight-place-basic",
     "type": "single",
-    "question": "Guard training: Which place is used to store weapons?",
+    "question": "Bram needs a spare sword. Which room holds the village weapons?",
     "options": [
       "infirmary",
       "courtyard",
@@ -116,16 +116,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：armory。依場所用途辨認。"
+      "spare sword 是備用劍，應去存放武器的地方。",
+      "答案：armory。spare sword 是備用劍，應去存放武器的地方。"
     ],
     "feedback": [
-      "答案：armory。依場所用途辨認。",
-      "答案：armory。依場所用途辨認。",
-      "答案：armory。依場所用途辨認。",
-      "答案：armory。依場所用途辨認。"
+      "答案：armory。spare sword 是備用劍，應去存放武器的地方。",
+      "答案：armory。spare sword 是備用劍，應去存放武器的地方。",
+      "答案：armory。spare sword 是備用劍，應去存放武器的地方。",
+      "答案：armory。spare sword 是備用劍，應去存放武器的地方。"
     ],
-    "explanation": "答案：armory。依場所用途辨認。"
+    "explanation": "答案：armory。spare sword 是備用劍，應去存放武器的地方。"
   },
   {
     "id": "B2-job-knight-0-4",
@@ -1970,7 +1970,7 @@
     "difficulty": "easy",
     "family_id": "job:ranger-place-basic",
     "type": "single",
-    "question": "Ranger trial: Which place is used to look for water?",
+    "question": "Finn finds wet paw prints where the land meets flowing water. Where is he?",
     "options": [
       "lookout",
       "trailhead",
@@ -1981,16 +1981,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。"
+      "水在流動，腳印留在水邊的泥地上。",
+      "答案：riverbank。水在流動，腳印留在水邊的泥地上。"
     ],
     "feedback": [
-      "答案：riverbank。依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。"
+      "答案：riverbank。水在流動，腳印留在水邊的泥地上。",
+      "答案：riverbank。水在流動，腳印留在水邊的泥地上。",
+      "答案：riverbank。水在流動，腳印留在水邊的泥地上。",
+      "答案：riverbank。水在流動，腳印留在水邊的泥地上。"
     ],
-    "explanation": "答案：riverbank。依場所用途辨認。"
+    "explanation": "答案：riverbank。水在流動，腳印留在水邊的泥地上。"
   },
   {
     "id": "B2-job-ranger-0-59",
@@ -2066,7 +2066,7 @@
     "difficulty": "easy",
     "family_id": "job:ranger-place-basic",
     "type": "single",
-    "question": "Ranger trial: Which place is used to watch the valley?",
+    "question": "We need a high point with a clear view of the valley. Where should we stop?",
     "options": [
       "shelter",
       "trailhead",
@@ -2077,16 +2077,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。"
+      "a clear view 指視野沒有遮擋，適合瞭望。",
+      "答案：lookout。a clear view 指視野沒有遮擋，適合瞭望。"
     ],
     "feedback": [
-      "答案：lookout。依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。"
+      "答案：lookout。a clear view 指視野沒有遮擋，適合瞭望。",
+      "答案：lookout。a clear view 指視野沒有遮擋，適合瞭望。",
+      "答案：lookout。a clear view 指視野沒有遮擋，適合瞭望。",
+      "答案：lookout。a clear view 指視野沒有遮擋，適合瞭望。"
     ],
-    "explanation": "答案：lookout。依場所用途辨認。"
+    "explanation": "答案：lookout。a clear view 指視野沒有遮擋，適合瞭望。"
   },
   {
     "id": "B2-job-ranger-0-62",
@@ -3931,7 +3931,7 @@
     "difficulty": "easy",
     "family_id": "job:arcanist-place-basic",
     "type": "single",
-    "question": "Archive trial: Which place is used to keep old records?",
+    "question": "Lucien wants the original village records from a century ago. Where are they kept?",
     "options": [
       "archive",
       "workshop",
@@ -3942,16 +3942,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "original records 是原始紀錄，需查歷史檔案。",
+      "答案：archive。original records 是原始紀錄，需查歷史檔案。"
     ],
     "feedback": [
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "答案：archive。original records 是原始紀錄，需查歷史檔案。",
+      "答案：archive。original records 是原始紀錄，需查歷史檔案。",
+      "答案：archive。original records 是原始紀錄，需查歷史檔案。",
+      "答案：archive。original records 是原始紀錄，需查歷史檔案。"
     ],
-    "explanation": "答案：archive。依場所用途辨認。"
+    "explanation": "答案：archive。original records 是原始紀錄，需查歷史檔案。"
   },
   {
     "id": "B2-job-arcanist-0-117",
@@ -4027,7 +4027,7 @@
     "difficulty": "easy",
     "family_id": "job:arcanist-place-basic",
     "type": "single",
-    "question": "Archive trial: Which place is used to read quietly?",
+    "question": "I shut the door of my private room and sit at my desk to read. Which room is this?",
     "options": [
       "workshop",
       "hall",
@@ -4038,16 +4038,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：study。依場所用途辨認。"
+      "家中用來閱讀和辦公的私人房間叫書房。",
+      "答案：study。家中用來閱讀和辦公的私人房間叫書房。"
     ],
     "feedback": [
-      "答案：study。依場所用途辨認。",
-      "答案：study。依場所用途辨認。",
-      "答案：study。依場所用途辨認。",
-      "答案：study。依場所用途辨認。"
+      "答案：study。家中用來閱讀和辦公的私人房間叫書房。",
+      "答案：study。家中用來閱讀和辦公的私人房間叫書房。",
+      "答案：study。家中用來閱讀和辦公的私人房間叫書房。",
+      "答案：study。家中用來閱讀和辦公的私人房間叫書房。"
     ],
-    "explanation": "答案：study。依場所用途辨認。"
+    "explanation": "答案：study。家中用來閱讀和辦公的私人房間叫書房。"
   },
   {
     "id": "B2-job-arcanist-0-120",
@@ -5892,7 +5892,7 @@
     "difficulty": "easy",
     "family_id": "job:elementalist-place-basic",
     "type": "single",
-    "question": "Element trial: Which place is used to test materials?",
+    "question": "Selene puts on goggles before mixing two unknown liquids. Where should she work?",
     "options": [
       "greenhouse",
       "storeroom",
@@ -5903,16 +5903,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。"
+      "goggles 是護目鏡，混合未知液體要在能安全實驗的場所。",
+      "答案：laboratory。goggles 是護目鏡，混合未知液體要在能安全實驗的場所。"
     ],
     "feedback": [
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。"
+      "答案：laboratory。goggles 是護目鏡，混合未知液體要在能安全實驗的場所。",
+      "答案：laboratory。goggles 是護目鏡，混合未知液體要在能安全實驗的場所。",
+      "答案：laboratory。goggles 是護目鏡，混合未知液體要在能安全實驗的場所。",
+      "答案：laboratory。goggles 是護目鏡，混合未知液體要在能安全實驗的場所。"
     ],
-    "explanation": "答案：laboratory。依場所用途辨認。"
+    "explanation": "答案：laboratory。goggles 是護目鏡，混合未知液體要在能安全實驗的場所。"
   },
   {
     "id": "B2-job-elementalist-0-175",
@@ -5988,7 +5988,7 @@
     "difficulty": "easy",
     "family_id": "job:elementalist-place-basic",
     "type": "single",
-    "question": "Element trial: Which place is used to grow plants?",
+    "question": "Snow covers the glass roof, but the plants inside are warm. Where are they?",
     "options": [
       "laboratory",
       "storeroom",
@@ -5999,16 +5999,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。"
+      "能透光又能在冬天保持溫暖的是溫室。",
+      "答案：greenhouse。能透光又能在冬天保持溫暖的是溫室。"
     ],
     "feedback": [
-      "答案：greenhouse。依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。"
+      "答案：greenhouse。能透光又能在冬天保持溫暖的是溫室。",
+      "答案：greenhouse。能透光又能在冬天保持溫暖的是溫室。",
+      "答案：greenhouse。能透光又能在冬天保持溫暖的是溫室。",
+      "答案：greenhouse。能透光又能在冬天保持溫暖的是溫室。"
     ],
-    "explanation": "答案：greenhouse。依場所用途辨認。"
+    "explanation": "答案：greenhouse。能透光又能在冬天保持溫暖的是溫室。"
   },
   {
     "id": "B2-job-elementalist-0-178",
@@ -7853,7 +7853,7 @@
     "difficulty": "easy",
     "family_id": "skill:knight-place-basic",
     "type": "single",
-    "question": "Shield practice: Which place is used to store armor?",
+    "question": "Return your shield to the room where the guards store their gear. Where do you go?",
     "options": [
       "armory",
       "gatehouse",
@@ -7864,16 +7864,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：armory。依場所用途辨認。"
+      "gear 在這裡指裝備，盾牌要歸還武庫。",
+      "答案：armory。gear 在這裡指裝備，盾牌要歸還武庫。"
     ],
     "feedback": [
-      "答案：armory。依場所用途辨認。",
-      "答案：armory。依場所用途辨認。",
-      "答案：armory。依場所用途辨認。",
-      "答案：armory。依場所用途辨認。"
+      "答案：armory。gear 在這裡指裝備，盾牌要歸還武庫。",
+      "答案：armory。gear 在這裡指裝備，盾牌要歸還武庫。",
+      "答案：armory。gear 在這裡指裝備，盾牌要歸還武庫。",
+      "答案：armory。gear 在這裡指裝備，盾牌要歸還武庫。"
     ],
-    "explanation": "答案：armory。依場所用途辨認。"
+    "explanation": "答案：armory。gear 在這裡指裝備，盾牌要歸還武庫。"
   },
   {
     "id": "B2-skill-knight-0-233",
@@ -7949,7 +7949,7 @@
     "difficulty": "easy",
     "family_id": "skill:knight-place-basic",
     "type": "single",
-    "question": "Shield practice: Which place is used to guard the entrance?",
+    "question": "Visitors must show their passes in the small building at the castle gates. What is it called?",
     "options": [
       "infirmary",
       "tower",
@@ -7960,16 +7960,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：gatehouse。依場所用途辨認。"
+      "passes 指通行證，查驗地點在城門旁的警衛室。",
+      "答案：gatehouse。passes 指通行證，查驗地點在城門旁的警衛室。"
     ],
     "feedback": [
-      "答案：gatehouse。依場所用途辨認。",
-      "答案：gatehouse。依場所用途辨認。",
-      "答案：gatehouse。依場所用途辨認。",
-      "答案：gatehouse。依場所用途辨認。"
+      "答案：gatehouse。passes 指通行證，查驗地點在城門旁的警衛室。",
+      "答案：gatehouse。passes 指通行證，查驗地點在城門旁的警衛室。",
+      "答案：gatehouse。passes 指通行證，查驗地點在城門旁的警衛室。",
+      "答案：gatehouse。passes 指通行證，查驗地點在城門旁的警衛室。"
     ],
-    "explanation": "答案：gatehouse。依場所用途辨認。"
+    "explanation": "答案：gatehouse。passes 指通行證，查驗地點在城門旁的警衛室。"
   },
   {
     "id": "B2-skill-knight-0-236",
@@ -9814,7 +9814,7 @@
     "difficulty": "easy",
     "family_id": "skill:ranger-place-basic",
     "type": "single",
-    "question": "Trail practice: Which place is used to collect water?",
+    "question": "Leave the bridge and kneel on the muddy land beside the river. Where are you now?",
     "options": [
       "camp",
       "lookout",
@@ -9825,16 +9825,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。"
+      "已經離開橋面，現在跪在河邊的泥地。",
+      "答案：riverbank。已經離開橋面，現在跪在河邊的泥地。"
     ],
     "feedback": [
-      "答案：riverbank。依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。",
-      "答案：riverbank。依場所用途辨認。"
+      "答案：riverbank。已經離開橋面，現在跪在河邊的泥地。",
+      "答案：riverbank。已經離開橋面，現在跪在河邊的泥地。",
+      "答案：riverbank。已經離開橋面，現在跪在河邊的泥地。",
+      "答案：riverbank。已經離開橋面，現在跪在河邊的泥地。"
     ],
-    "explanation": "答案：riverbank。依場所用途辨認。"
+    "explanation": "答案：riverbank。已經離開橋面，現在跪在河邊的泥地。"
   },
   {
     "id": "B2-skill-ranger-0-291",
@@ -9910,7 +9910,7 @@
     "difficulty": "easy",
     "family_id": "skill:ranger-place-basic",
     "type": "single",
-    "question": "Trail practice: Which place is used to watch the valley?",
+    "question": "From this high observation point, Finn can see every path below. Where is he?",
     "options": [
       "lookout",
       "camp",
@@ -9921,16 +9921,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。"
+      "observation point 是用來觀察四周的瞭望點。",
+      "答案：lookout。observation point 是用來觀察四周的瞭望點。"
     ],
     "feedback": [
-      "答案：lookout。依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。",
-      "答案：lookout。依場所用途辨認。"
+      "答案：lookout。observation point 是用來觀察四周的瞭望點。",
+      "答案：lookout。observation point 是用來觀察四周的瞭望點。",
+      "答案：lookout。observation point 是用來觀察四周的瞭望點。",
+      "答案：lookout。observation point 是用來觀察四周的瞭望點。"
     ],
-    "explanation": "答案：lookout。依場所用途辨認。"
+    "explanation": "答案：lookout。observation point 是用來觀察四周的瞭望點。"
   },
   {
     "id": "B2-skill-ranger-0-294",
@@ -11775,7 +11775,7 @@
     "difficulty": "easy",
     "family_id": "skill:arcanist-place-basic",
     "type": "single",
-    "question": "Rune practice: Which place is used to keep records?",
+    "question": "The town keeps its signed treaties here. You may inspect them, but you cannot borrow them. Where are you?",
     "options": [
       "library",
       "hall",
@@ -11786,16 +11786,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "signed treaties 是簽署過的條約，原件由檔案館保存。",
+      "答案：archive。signed treaties 是簽署過的條約，原件由檔案館保存。"
     ],
     "feedback": [
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "答案：archive。signed treaties 是簽署過的條約，原件由檔案館保存。",
+      "答案：archive。signed treaties 是簽署過的條約，原件由檔案館保存。",
+      "答案：archive。signed treaties 是簽署過的條約，原件由檔案館保存。",
+      "答案：archive。signed treaties 是簽署過的條約，原件由檔案館保存。"
     ],
-    "explanation": "答案：archive。依場所用途辨認。"
+    "explanation": "答案：archive。signed treaties 是簽署過的條約，原件由檔案館保存。"
   },
   {
     "id": "B2-skill-arcanist-0-349",
@@ -11871,7 +11871,7 @@
     "difficulty": "easy",
     "family_id": "skill:arcanist-place-basic",
     "type": "single",
-    "question": "Rune practice: Which place is used to borrow books?",
+    "question": "My book is due tomorrow. Where can I renew the loan?",
     "options": [
       "library",
       "laboratory",
@@ -11882,16 +11882,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：library。依場所用途辨認。"
+      "due 指到期，renew the loan 是續借圖書。",
+      "答案：library。due 指到期，renew the loan 是續借圖書。"
     ],
     "feedback": [
-      "答案：library。依場所用途辨認。",
-      "答案：library。依場所用途辨認。",
-      "答案：library。依場所用途辨認。",
-      "答案：library。依場所用途辨認。"
+      "答案：library。due 指到期，renew the loan 是續借圖書。",
+      "答案：library。due 指到期，renew the loan 是續借圖書。",
+      "答案：library。due 指到期，renew the loan 是續借圖書。",
+      "答案：library。due 指到期，renew the loan 是續借圖書。"
     ],
-    "explanation": "答案：library。依場所用途辨認。"
+    "explanation": "答案：library。due 指到期，renew the loan 是續借圖書。"
   },
   {
     "id": "B2-skill-arcanist-0-352",
@@ -13736,7 +13736,7 @@
     "difficulty": "easy",
     "family_id": "skill:elementalist-place-basic",
     "type": "single",
-    "question": "Element practice: Which place is used to test potions?",
+    "question": "The potion turned blue. Which room has the equipment to test its contents?",
     "options": [
       "storeroom",
       "greenhouse",
@@ -13747,16 +13747,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。"
+      "要分析藥水成分，需要實驗設備。",
+      "答案：laboratory。要分析藥水成分，需要實驗設備。"
     ],
     "feedback": [
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。"
+      "答案：laboratory。要分析藥水成分，需要實驗設備。",
+      "答案：laboratory。要分析藥水成分，需要實驗設備。",
+      "答案：laboratory。要分析藥水成分，需要實驗設備。",
+      "答案：laboratory。要分析藥水成分，需要實驗設備。"
     ],
-    "explanation": "答案：laboratory。依場所用途辨認。"
+    "explanation": "答案：laboratory。要分析藥水成分，需要實驗設備。"
   },
   {
     "id": "B2-skill-elementalist-0-407",
@@ -13832,7 +13832,7 @@
     "difficulty": "easy",
     "family_id": "skill:elementalist-place-basic",
     "type": "single",
-    "question": "Element practice: Which place is used to grow herbs?",
+    "question": "Find the herbs in the warm glass building behind the shop. Where should you look?",
     "options": [
       "greenhouse",
       "storeroom",
@@ -13843,16 +13843,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。"
+      "玻璃建築能讓藥草在暖和的環境下生長。",
+      "答案：greenhouse。玻璃建築能讓藥草在暖和的環境下生長。"
     ],
     "feedback": [
-      "答案：greenhouse。依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。",
-      "答案：greenhouse。依場所用途辨認。"
+      "答案：greenhouse。玻璃建築能讓藥草在暖和的環境下生長。",
+      "答案：greenhouse。玻璃建築能讓藥草在暖和的環境下生長。",
+      "答案：greenhouse。玻璃建築能讓藥草在暖和的環境下生長。",
+      "答案：greenhouse。玻璃建築能讓藥草在暖和的環境下生長。"
     ],
-    "explanation": "答案：greenhouse。依場所用途辨認。"
+    "explanation": "答案：greenhouse。玻璃建築能讓藥草在暖和的環境下生長。"
   },
   {
     "id": "B2-skill-elementalist-0-410",
@@ -15697,7 +15697,7 @@
     "difficulty": "easy",
     "family_id": "magic-place-basic",
     "type": "single",
-    "question": "Magic research: Which place is used to test samples?",
+    "question": "Which room has the microscopes we need to examine these samples?",
     "options": [
       "workshop",
       "greenhouse",
@@ -15708,16 +15708,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。"
+      "microscopes 是顯微鏡，用來檢驗樣本。",
+      "答案：laboratory。microscopes 是顯微鏡，用來檢驗樣本。"
     ],
     "feedback": [
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。",
-      "答案：laboratory。依場所用途辨認。"
+      "答案：laboratory。microscopes 是顯微鏡，用來檢驗樣本。",
+      "答案：laboratory。microscopes 是顯微鏡，用來檢驗樣本。",
+      "答案：laboratory。microscopes 是顯微鏡，用來檢驗樣本。",
+      "答案：laboratory。microscopes 是顯微鏡，用來檢驗樣本。"
     ],
-    "explanation": "答案：laboratory。依場所用途辨認。"
+    "explanation": "答案：laboratory。microscopes 是顯微鏡，用來檢驗樣本。"
   },
   {
     "id": "B2-magic-0-465",
@@ -15793,7 +15793,7 @@
     "difficulty": "easy",
     "family_id": "magic-place-basic",
     "type": "single",
-    "question": "Magic research: Which place is used to keep notes?",
+    "question": "The experiment ended fifty years ago. Where should I request the original research logs?",
     "options": [
       "greenhouse",
       "archive",
@@ -15804,16 +15804,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "實驗已結束多年，要找的是當年的研究紀錄。",
+      "答案：archive。實驗已結束多年，要找的是當年的研究紀錄。"
     ],
     "feedback": [
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "答案：archive。實驗已結束多年，要找的是當年的研究紀錄。",
+      "答案：archive。實驗已結束多年，要找的是當年的研究紀錄。",
+      "答案：archive。實驗已結束多年，要找的是當年的研究紀錄。",
+      "答案：archive。實驗已結束多年，要找的是當年的研究紀錄。"
     ],
-    "explanation": "答案：archive。依場所用途辨認。"
+    "explanation": "答案：archive。實驗已結束多年，要找的是當年的研究紀錄。"
   },
   {
     "id": "B2-magic-0-468",
@@ -17658,7 +17658,7 @@
     "difficulty": "easy",
     "family_id": "ruins-place-basic",
     "type": "single",
-    "question": "Ancient ruins: Which place is used to enter the ruins?",
+    "question": "Meet me at the opening in the outer wall. Stay outside until I arrive. Where will you wait?",
     "options": [
       "archive",
       "bridge",
@@ -17669,16 +17669,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：entrance。依場所用途辨認。"
+      "在外牆開口等候，還沒進到內室。",
+      "答案：entrance。在外牆開口等候，還沒進到內室。"
     ],
     "feedback": [
-      "答案：entrance。依場所用途辨認。",
-      "答案：entrance。依場所用途辨認。",
-      "答案：entrance。依場所用途辨認。",
-      "答案：entrance。依場所用途辨認。"
+      "答案：entrance。在外牆開口等候，還沒進到內室。",
+      "答案：entrance。在外牆開口等候，還沒進到內室。",
+      "答案：entrance。在外牆開口等候，還沒進到內室。",
+      "答案：entrance。在外牆開口等候，還沒進到內室。"
     ],
-    "explanation": "答案：entrance。依場所用途辨認。"
+    "explanation": "答案：entrance。在外牆開口等候，還沒進到內室。"
   },
   {
     "id": "B2-ruins-0-523",
@@ -17754,7 +17754,7 @@
     "difficulty": "easy",
     "family_id": "ruins-place-basic",
     "type": "single",
-    "question": "Ancient ruins: Which place is used to keep records?",
+    "question": "Past the first chamber, we find shelves of royal decrees sorted by year. What have we found?",
     "options": [
       "bridge",
       "entrance",
@@ -17765,16 +17765,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "royal decrees 是王室法令，按年分類保存的是檔案。",
+      "答案：archive。royal decrees 是王室法令，按年分類保存的是檔案。"
     ],
     "feedback": [
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "答案：archive。royal decrees 是王室法令，按年分類保存的是檔案。",
+      "答案：archive。royal decrees 是王室法令，按年分類保存的是檔案。",
+      "答案：archive。royal decrees 是王室法令，按年分類保存的是檔案。",
+      "答案：archive。royal decrees 是王室法令，按年分類保存的是檔案。"
     ],
-    "explanation": "答案：archive。依場所用途辨認。"
+    "explanation": "答案：archive。royal decrees 是王室法令，按年分類保存的是檔案。"
   },
   {
     "id": "B2-ruins-0-526",
@@ -19619,7 +19619,7 @@
     "difficulty": "easy",
     "family_id": "boss:king-place-basic",
     "type": "single",
-    "question": "Slime King: Which place is used to find water?",
+    "question": "The slime sinks beneath the still water. Reeds grow all around this small body of water. What is it?",
     "options": [
       "cave",
       "pond",
@@ -19630,16 +19630,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：pond。依場所用途辨認。"
+      "still 表示水面平靜，四周長著蘆葦的小水域是池塘。",
+      "答案：pond。still 表示水面平靜，四周長著蘆葦的小水域是池塘。"
     ],
     "feedback": [
-      "答案：pond。依場所用途辨認。",
-      "答案：pond。依場所用途辨認。",
-      "答案：pond。依場所用途辨認。",
-      "答案：pond。依場所用途辨認。"
+      "答案：pond。still 表示水面平靜，四周長著蘆葦的小水域是池塘。",
+      "答案：pond。still 表示水面平靜，四周長著蘆葦的小水域是池塘。",
+      "答案：pond。still 表示水面平靜，四周長著蘆葦的小水域是池塘。",
+      "答案：pond。still 表示水面平靜，四周長著蘆葦的小水域是池塘。"
     ],
-    "explanation": "答案：pond。依場所用途辨認。"
+    "explanation": "答案：pond。still 表示水面平靜，四周長著蘆葦的小水域是池塘。"
   },
   {
     "id": "B2-boss-king-0-581",
@@ -19715,7 +19715,7 @@
     "difficulty": "easy",
     "family_id": "boss:king-place-basic",
     "type": "single",
-    "question": "Slime King: Which place is used to hide from sunlight?",
+    "question": "Sunlight hurts the slime. It slips through a crack into a hollow space inside the hill. Where is it?",
     "options": [
       "bridge",
       "pond",
@@ -19726,16 +19726,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：cave。依場所用途辨認。"
+      "hollow space 是中空處，位置在山體內。",
+      "答案：cave。hollow space 是中空處，位置在山體內。"
     ],
     "feedback": [
-      "答案：cave。依場所用途辨認。",
-      "答案：cave。依場所用途辨認。",
-      "答案：cave。依場所用途辨認。",
-      "答案：cave。依場所用途辨認。"
+      "答案：cave。hollow space 是中空處，位置在山體內。",
+      "答案：cave。hollow space 是中空處，位置在山體內。",
+      "答案：cave。hollow space 是中空處，位置在山體內。",
+      "答案：cave。hollow space 是中空處，位置在山體內。"
     ],
-    "explanation": "答案：cave。依場所用途辨認。"
+    "explanation": "答案：cave。hollow space 是中空處，位置在山體內。"
   },
   {
     "id": "B2-boss-king-0-584",
@@ -21580,7 +21580,7 @@
     "difficulty": "easy",
     "family_id": "boss:guardian-place-basic",
     "type": "single",
-    "question": "Stone Guardian: Which place is used to hold the guardian?",
+    "question": "Stone Guardian: Which word means a room inside the ruins?",
     "options": [
       "bridge",
       "chamber",
@@ -21676,7 +21676,7 @@
     "difficulty": "easy",
     "family_id": "boss:guardian-place-basic",
     "type": "single",
-    "question": "Stone Guardian: Which place is used to keep the rules?",
+    "question": "Stone Guardian: Where are old documents kept for future reference?",
     "options": [
       "bridge",
       "archive",
@@ -21964,7 +21964,7 @@
     "difficulty": "medium",
     "family_id": "boss:guardian-place-plan",
     "type": "single",
-    "question": "Rowan must hold the guardian before meeting the guards at the archive. Where should the first task take place?",
+    "question": "The guardian stands in a sealed room deep inside the ruins. Rowan must inspect it before meeting the guards at the archive. Where should Rowan go first?",
     "options": [
       "chamber",
       "bridge",
@@ -22060,7 +22060,7 @@
     "difficulty": "medium",
     "family_id": "boss:guardian-place-plan",
     "type": "single",
-    "question": "Rowan must keep the rules before meeting the guards at the bridge. Where should the first task take place?",
+    "question": "Rowan needs to check the original rules in a collection of old records before meeting the guards at the bridge. Where should Rowan go first?",
     "options": [
       "entrance",
       "bridge",
@@ -22348,7 +22348,7 @@
     "difficulty": "hard",
     "family_id": "boss:guardian-place-compare",
     "type": "single",
-    "question": "Guide: chamber — hold the guardian; archive — keep the rules; bridge — cross the gap; entrance — enter the ruins. The archive is closed. Your group has already finished this task: hold the guardian. The remaining request is to cross the gap. Which open place should you visit next?",
+    "question": "Guide: chamber — inspect the guardian; archive — check the old records; bridge — cross the gap; entrance — enter the ruins. The archive is closed. Your group has already finished this task: inspect the guardian. The remaining request is to cross the gap. Which open place should you visit next?",
     "options": [
       "chamber",
       "entrance",
@@ -22360,15 +22360,15 @@
     "hints": [
       "區分已完成、尚未完成及關閉的地點。",
       "找出尚未完成的任務，再比對地點用途。",
-      "正確答案：bridge。已完成 hold the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。"
+      "正確答案：bridge。已完成 inspect the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。"
     ],
     "feedback": [
-      "已完成 hold the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。",
-      "已完成 hold the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。",
-      "已完成 hold the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。",
-      "已完成 hold the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。"
+      "已完成 inspect the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。",
+      "已完成 inspect the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。",
+      "已完成 inspect the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。",
+      "已完成 inspect the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。"
     ],
-    "explanation": "已完成 hold the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。"
+    "explanation": "已完成 inspect the guardian，尚需 cross the gap；依圖鑑應前往 bridge。已關閉的 archive 不可選。"
   },
   {
     "id": "B2-boss-guardian-2-663",
@@ -22450,7 +22450,7 @@
     "difficulty": "hard",
     "family_id": "boss:guardian-place-compare",
     "type": "single",
-    "question": "Guide: archive — keep the rules; bridge — cross the gap; entrance — enter the ruins; chamber — hold the guardian. The bridge is closed. Your group has already finished this task: keep the rules. The remaining request is to enter the ruins. Which open place should you visit next?",
+    "question": "Guide: archive — check the old records; bridge — cross the gap; entrance — enter the ruins; chamber — inspect the guardian. The bridge is closed. Your group has already finished this task: check the old records. The remaining request is to enter the ruins. Which open place should you visit next?",
     "options": [
       "bridge",
       "archive",
@@ -22462,15 +22462,15 @@
     "hints": [
       "區分已完成、尚未完成及關閉的地點。",
       "找出尚未完成的任務，再比對地點用途。",
-      "正確答案：entrance。已完成 keep the rules，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。"
+      "正確答案：entrance。已完成 check the old records，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。"
     ],
     "feedback": [
-      "已完成 keep the rules，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。",
-      "已完成 keep the rules，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。",
-      "已完成 keep the rules，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。",
-      "已完成 keep the rules，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。"
+      "已完成 check the old records，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。",
+      "已完成 check the old records，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。",
+      "已完成 check the old records，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。",
+      "已完成 check the old records，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。"
     ],
-    "explanation": "已完成 keep the rules，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。"
+    "explanation": "已完成 check the old records，尚需 enter the ruins；依圖鑑應前往 entrance。已關閉的 bridge 不可選。"
   },
   {
     "id": "B2-boss-guardian-2-666",
@@ -22552,7 +22552,7 @@
     "difficulty": "hard",
     "family_id": "boss:guardian-place-compare",
     "type": "single",
-    "question": "Guide: bridge — cross the gap; entrance — enter the ruins; chamber — hold the guardian; archive — keep the rules. The entrance is closed. Your group has already finished this task: cross the gap. The remaining request is to hold the guardian. Which open place should you visit next?",
+    "question": "Guide: bridge — cross the gap; entrance — enter the ruins; chamber — inspect the guardian; archive — check the old records. The entrance is closed. Your group has already finished this task: cross the gap. The remaining request is to inspect the guardian. Which open place should you visit next?",
     "options": [
       "bridge",
       "chamber",
@@ -22564,15 +22564,15 @@
     "hints": [
       "區分已完成、尚未完成及關閉的地點。",
       "找出尚未完成的任務，再比對地點用途。",
-      "正確答案：chamber。已完成 cross the gap，尚需 hold the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。"
+      "正確答案：chamber。已完成 cross the gap，尚需 inspect the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。"
     ],
     "feedback": [
-      "已完成 cross the gap，尚需 hold the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。",
-      "已完成 cross the gap，尚需 hold the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。",
-      "已完成 cross the gap，尚需 hold the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。",
-      "已完成 cross the gap，尚需 hold the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。"
+      "已完成 cross the gap，尚需 inspect the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。",
+      "已完成 cross the gap，尚需 inspect the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。",
+      "已完成 cross the gap，尚需 inspect the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。",
+      "已完成 cross the gap，尚需 inspect the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。"
     ],
-    "explanation": "已完成 cross the gap，尚需 hold the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。"
+    "explanation": "已完成 cross the gap，尚需 inspect the guardian；依圖鑑應前往 chamber。已關閉的 entrance 不可選。"
   },
   {
     "id": "B2-boss-guardian-2-669",
@@ -22922,7 +22922,7 @@
     "difficulty": "expert",
     "family_id": "boss:guardian-place-order",
     "type": "sequence",
-    "question": "Guide: chamber: hold the guardian; archive: keep the rules; bridge: cross the gap; entrance: enter the ruins. First hold the guardian. Before you cross the gap, you must keep the rules. After you cross the gap, enter the ruins. Put the four places in visit order.",
+    "question": "Guide: chamber: inspect the guardian; archive: check the old records; bridge: cross the gap; entrance: enter the ruins. First inspect the guardian. Before you cross the gap, you must check the old records. After you cross the gap, enter the ruins. Put the four places in visit order.",
     "options": [
       "archive",
       "entrance",
@@ -23030,7 +23030,7 @@
     "difficulty": "expert",
     "family_id": "boss:guardian-place-order",
     "type": "sequence",
-    "question": "Guide: chamber: hold the guardian; archive: keep the rules; bridge: cross the gap; entrance: enter the ruins. First keep the rules. Before you enter the ruins, you must cross the gap. After you enter the ruins, hold the guardian. Put the four places in visit order.",
+    "question": "Guide: chamber: inspect the guardian; archive: check the old records; bridge: cross the gap; entrance: enter the ruins. First check the old records. Before you enter the ruins, you must cross the gap. After you enter the ruins, inspect the guardian. Put the four places in visit order.",
     "options": [
       "archive",
       "entrance",
@@ -23138,7 +23138,7 @@
     "difficulty": "expert",
     "family_id": "boss:guardian-place-order",
     "type": "sequence",
-    "question": "Guide: chamber: hold the guardian; archive: keep the rules; bridge: cross the gap; entrance: enter the ruins. First cross the gap. Before you hold the guardian, you must enter the ruins. After you hold the guardian, keep the rules. Put the four places in visit order.",
+    "question": "Guide: chamber: inspect the guardian; archive: check the old records; bridge: cross the gap; entrance: enter the ruins. First cross the gap. Before you inspect the guardian, you must enter the ruins. After you inspect the guardian, check the old records. Put the four places in visit order.",
     "options": [
       "archive",
       "bridge",
@@ -23541,7 +23541,7 @@
     "difficulty": "easy",
     "family_id": "boss:dragon-place-basic",
     "type": "single",
-    "question": "Memory Dragon: Which place is used to watch the sky?",
+    "question": "A spiral staircase takes us above the rooftops. From the top we can see the dragon circling below. What did we climb?",
     "options": [
       "chamber",
       "archive",
@@ -23552,16 +23552,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：tower。依場所用途辨認。"
+      "沿著螺旋梯爬到屋頂上方，符合高塔的構造。",
+      "答案：tower。沿著螺旋梯爬到屋頂上方，符合高塔的構造。"
     ],
     "feedback": [
-      "答案：tower。依場所用途辨認。",
-      "答案：tower。依場所用途辨認。",
-      "答案：tower。依場所用途辨認。",
-      "答案：tower。依場所用途辨認。"
+      "答案：tower。沿著螺旋梯爬到屋頂上方，符合高塔的構造。",
+      "答案：tower。沿著螺旋梯爬到屋頂上方，符合高塔的構造。",
+      "答案：tower。沿著螺旋梯爬到屋頂上方，符合高塔的構造。",
+      "答案：tower。沿著螺旋梯爬到屋頂上方，符合高塔的構造。"
     ],
-    "explanation": "答案：tower。依場所用途辨認。"
+    "explanation": "答案：tower。沿著螺旋梯爬到屋頂上方，符合高塔的構造。"
   },
   {
     "id": "B2-boss-dragon-0-697",
@@ -23637,7 +23637,7 @@
     "difficulty": "easy",
     "family_id": "boss:dragon-place-basic",
     "type": "single",
-    "question": "Memory Dragon: Which place is used to keep memories?",
+    "question": "The dragon asks for a flight log from a hundred years ago. Which collection should we search?",
     "options": [
       "tower",
       "bridge",
@@ -23648,16 +23648,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "flight log 是飛行紀錄，查百年前的資料需要歷史檔案。",
+      "答案：archive。flight log 是飛行紀錄，查百年前的資料需要歷史檔案。"
     ],
     "feedback": [
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "答案：archive。flight log 是飛行紀錄，查百年前的資料需要歷史檔案。",
+      "答案：archive。flight log 是飛行紀錄，查百年前的資料需要歷史檔案。",
+      "答案：archive。flight log 是飛行紀錄，查百年前的資料需要歷史檔案。",
+      "答案：archive。flight log 是飛行紀錄，查百年前的資料需要歷史檔案。"
     ],
-    "explanation": "答案：archive。依場所用途辨認。"
+    "explanation": "答案：archive。flight log 是飛行紀錄，查百年前的資料需要歷史檔案。"
   },
   {
     "id": "B2-boss-dragon-0-700",
@@ -25502,7 +25502,7 @@
     "difficulty": "easy",
     "family_id": "boss:elias-place-basic",
     "type": "single",
-    "question": "Broken memories: Which place is used to serve breakfast?",
+    "question": "I remember paying for a bed upstairs and waking to the smell of Mira’s bread. Where did I stay?",
     "options": [
       "archive",
       "courtyard",
@@ -25513,16 +25513,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：inn。依場所用途辨認。"
+      "paying for a bed 指付費住宿，樓下還供應早餐。",
+      "答案：inn。paying for a bed 指付費住宿，樓下還供應早餐。"
     ],
     "feedback": [
-      "答案：inn。依場所用途辨認。",
-      "答案：inn。依場所用途辨認。",
-      "答案：inn。依場所用途辨認。",
-      "答案：inn。依場所用途辨認。"
+      "答案：inn。paying for a bed 指付費住宿，樓下還供應早餐。",
+      "答案：inn。paying for a bed 指付費住宿，樓下還供應早餐。",
+      "答案：inn。paying for a bed 指付費住宿，樓下還供應早餐。",
+      "答案：inn。paying for a bed 指付費住宿，樓下還供應早餐。"
     ],
-    "explanation": "答案：inn。依場所用途辨認。"
+    "explanation": "答案：inn。paying for a bed 指付費住宿，樓下還供應早餐。"
   },
   {
     "id": "B2-boss-elias-0-755",
@@ -25598,7 +25598,7 @@
     "difficulty": "easy",
     "family_id": "boss:elias-place-basic",
     "type": "single",
-    "question": "Broken memories: Which place is used to keep names?",
+    "question": "The name has faded from the sign. Where might a clerk find the original register of residents?",
     "options": [
       "courtyard",
       "tower",
@@ -25609,16 +25609,16 @@
     "hint": "閱讀所有條件，留意主詞、動詞或關鍵限制。",
     "hints": [
       "閱讀所有條件，留意主詞、動詞或關鍵限制。",
-      "依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "register of residents 是居民名冊，原冊應查戶籍檔案。",
+      "答案：archive。register of residents 是居民名冊，原冊應查戶籍檔案。"
     ],
     "feedback": [
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。",
-      "答案：archive。依場所用途辨認。"
+      "答案：archive。register of residents 是居民名冊，原冊應查戶籍檔案。",
+      "答案：archive。register of residents 是居民名冊，原冊應查戶籍檔案。",
+      "答案：archive。register of residents 是居民名冊，原冊應查戶籍檔案。",
+      "答案：archive。register of residents 是居民名冊，原冊應查戶籍檔案。"
     ],
-    "explanation": "答案：archive。依場所用途辨認。"
+    "explanation": "答案：archive。register of residents 是居民名冊，原冊應查戶籍檔案。"
   },
   {
     "id": "B2-boss-elias-0-758",

@@ -5,7 +5,7 @@ const Jobs={
  equipped(s){const d=this.init(s);return d.current&&d.unlocked.includes(d.current)?this.equipment[d.current]:[];},
  effects(s){const d=this.init(s);return {defense:d.current==='knight'?.1:0,damage:d.current==='elementalist'?.1:0,harvest:(d.current==='ranger'?.05:0)+(d.skills.includes('ranger')?.05:0),research:d.skills.includes('arcanist')?3:0,guard:d.skills.includes('knight')?.2:0,magic:d.skills.includes('elementalist')?.2:0};},
  eligible(s,id){const j=this.catalog[id];return !!j&&!!s.world.main?.deep&&(s.stats[j.stat]||0)>=15;},
- settle(s,e){if(e.settled)return '';e.settled=true;const j=this.catalog[e.job],d=this.init(s);if(!j||!this.eligible(s,e.job)||e.correct<3)return '試煉未通過，可再次挑戰。';if(!d.unlocked.includes(e.job)){d.unlocked.push(e.job);d.gear.push(j.gear);d.points++;}d.current=e.job;return '轉職成功：'+j.name+'！';},
+ settle(s,e){if(e.settled)return '';e.settled=true;const j=this.catalog[e.job],d=this.init(s);if(!j||!this.eligible(s,e.job)||e.correct<3)return '試煉未通過，可再次挑戰。';if(!d.unlocked.includes(e.job)){d.unlocked.push(e.job);d.gear.push(j.gear);d.points++;}d.current=e.job;return '你成功通過職業試煉，正式成為'+j.name+'！';},
  equip(s,id){const d=this.init(s);if(!d.unlocked.includes(id))return false;d.current=id;return true;},
  learn(s,id){const d=this.init(s);if(!d.unlocked.includes(id)||d.skills.includes(id)||d.points<1)return false;d.points--;d.skills.push(id);return true;},
  answer(s,correct,assisted){const d=this.init(s);if(!d.current||!correct||assisted)return;d.earned++;if(d.earned%5===0)d.points++;}

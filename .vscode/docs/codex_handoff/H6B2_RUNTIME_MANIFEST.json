@@ -1,0 +1,3341 @@
+{
+  "version": "0.0.9c.10c.9.2-H6b.2",
+  "files": {
+    "README.md": {
+      "size": 149,
+      "sha256": "a577da1f9e0d7461ac37ad958502b5997be4dddcdd859b96857539a43c9a3edd"
+    },
+    "README_G2b.txt": {
+      "size": 1738,
+      "sha256": "c5f830f41570eab90d62e71060b86fe8c9242dba42362efd6f5d80d416702d30"
+    },
+    "README_H1.txt": {
+      "size": 1460,
+      "sha256": "25888f26caeb561c6bd8ff9336839458fbc0ddcb9b5ff7a393ad7abf2b23d03c"
+    },
+    "README_H2.txt": {
+      "size": 1545,
+      "sha256": "1226c659c320ee1cf9c2cd38f8ae0e2902cd7275a6e411a7846b5af094f328ac"
+    },
+    "README_H5a1.txt": {
+      "size": 1926,
+      "sha256": "88bd8fe80655ea1bbef88a97ace5034d975d19a30f0e142a9cc7fb474132d18a"
+    },
+    "README_H5a2.txt": {
+      "size": 1611,
+      "sha256": "d302c97a19d624fe897921ea3de5b74c4c8d295cb214154128ac43d232dfb40f"
+    },
+    "README_H5a3.txt": {
+      "size": 863,
+      "sha256": "8d4de8b3dd59ab9d661342b15ead305d621d0592646dc0db0fb83e0f2f2a9adf"
+    },
+    "README_H5a4.txt": {
+      "size": 859,
+      "sha256": "8886b2896391876401c70e0b05d53f6b80b805744ab87c7c02c15a65fad64922"
+    },
+    "README_H5b1_Endings.txt": {
+      "size": 724,
+      "sha256": "be1f6dd0d5ed1b0c05e7a715553b70820c51efba61f3ad1f0edda7f54fe3452f"
+    },
+    "README_H5b2_Endings.txt": {
+      "size": 1422,
+      "sha256": "64ecd3828942e86f2ae92fe734a8d2fa148ba171f219cbf8b7a2fe0d54b11630"
+    },
+    "README_H5c1_Epilogues.txt": {
+      "size": 6048,
+      "sha256": "4af097801285e07bbb5ad2c3a2edc17862c61c09495338be048fa733ea39b2d1"
+    },
+    "README_H5c2_Epilogues.txt": {
+      "size": 6803,
+      "sha256": "2b017f1360c5d172a698a2b839094321f339b2d2d89a103cc1564c963313eaf5"
+    },
+    "README_H6a_World_Art.txt": {
+      "size": 5977,
+      "sha256": "d1b9dbfd9ca5ed72ed008b5efa58a65f7bc7bd8f9894acd401d32a8c22dcb965"
+    },
+    "README_H6b1.txt": {
+      "size": 2361,
+      "sha256": "45bf4336f0fc4d9a146b555e1c7abf35d1e0ec322f138831fed089faf643e821"
+    },
+    "README_H6b2.txt": {
+      "size": 3194,
+      "sha256": "5c316d83c6fd210c5b4f934fdb61c0af090b29794023a85da73a644141b1b337"
+    },
+    "README_H6b_Interface.txt": {
+      "size": 3886,
+      "sha256": "4809cb0e38fda48205b31cf292a17a8d9480ddc91de3d5dfe909c7094c0a6e44"
+    },
+    "ai_engine.py": {
+      "size": 4192,
+      "sha256": "290cdd1af826e41799bf48ad5e90e7950fdf0c732d19c2b405b2918bbb816291"
+    },
+    "app.py": {
+      "size": 2254,
+      "sha256": "7d2be0902c5eaea35b3468b6381032f0a4a518852b56dd1633d910b1c7e78245"
+    },
+    "bkt.py": {
+      "size": 1305,
+      "sha256": "60df8fe2effece937cc1f50c0173c6f1a123578941de691021854db747b531f0"
+    },
+    "data/challenges_b2.json": {
+      "size": 1256345,
+      "sha256": "cfb4b536fa8ca80a94cbe2c5294facf22899be14d5234968eaeb9db70fbde2c9"
+    },
+    "data/companions.json": {
+      "size": 3477,
+      "sha256": "39c3c9e5c3a78d1f2136801faac84d431c35e899b92f6a7c410f68384da4d1ba"
+    },
+    "data/dialogues.json": {
+      "size": 429,
+      "sha256": "1a05036cf92280cb4f9a591c1a3a5a081549964479b79a7aef6281ddc81186e3"
+    },
+    "data/knowledge_points.json": {
+      "size": 406,
+      "sha256": "fe117e18ff9aaf0ff3ce3c694864249f05a65cb3fe56fb3c1a6cafc53b8c0f4c"
+    },
+    "data/presets.json": {
+      "size": 4071,
+      "sha256": "664f17d1b1652bc9ed2ac226d252f44f0eb0f2de1e2caea7fdc62b924e6acb4a"
+    },
+    "data/questions.json": {
+      "size": 2515,
+      "sha256": "3a909913f4cabd0f5768fd4cbfc4ab3ac9033375d88558000525b1978f461b66"
+    },
+    "data/remediation.json": {
+      "size": 460164,
+      "sha256": "13b4bcda70b609afb17d0f8b78621816893d4a94515c8efb59196d2e1c965c2a"
+    },
+    "learning_engine.py": {
+      "size": 2491,
+      "sha256": "b7d840961ec6fed29eafbae765fdd6378f29dd8f6e6797303c386c056bd5b3fd"
+    },
+    "quality_g2a.py": {
+      "size": 14804,
+      "sha256": "696dd49f5fc97690715d090330eccc2e4fc55a3aa8173623be6a1e43058cbe44"
+    },
+    "requirements.txt": {
+      "size": 14,
+      "sha256": "e9eae9074f097c101b125118dcd281694b2df5425064ab983bb2ca54cf50bea3"
+    },
+    "requirements_release.txt": {
+      "size": 14,
+      "sha256": "e9eae9074f097c101b125118dcd281694b2df5425064ab983bb2ca54cf50bea3"
+    },
+    "static/adaptive.js": {
+      "size": 3549,
+      "sha256": "647d7ed4f3837b51ceac0007f8ca3d42b97dd05929740038720cccf4010afeeb"
+    },
+    "static/affinity.js": {
+      "size": 1883,
+      "sha256": "332144a33fe665d71c1173c5aed68ff4217374e9a69742d9c338ed1cf5269c2e"
+    },
+    "static/assets/backgrounds/ancient_ruins.webp": {
+      "size": 208386,
+      "sha256": "a34dd9caeb48584645f78eee2302d44d669d2165766637edd89aaf30de11b17b"
+    },
+    "static/assets/backgrounds/deep_forest.webp": {
+      "size": 215864,
+      "sha256": "beab42671578f2db480d6bb72f711c17e7bdcb2cc477397d5e9ba83c7e8e6d77"
+    },
+    "static/assets/backgrounds/forest.webp": {
+      "size": 218696,
+      "sha256": "910acff0a19328753c9e12477394610a6c9f25101b6f0ac9fb6ded19f476ee69"
+    },
+    "static/assets/backgrounds/inn.webp": {
+      "size": 190704,
+      "sha256": "8d3f54c086bea97cc3060ea2e11ab5954816e74b73440499a314b967fd16dcbd"
+    },
+    "static/assets/backgrounds/library.webp": {
+      "size": 203288,
+      "sha256": "69ca5d0bade96e917bd89de3dba9120294e6c8417bb2a0b56d11d04dc5e8b9cf"
+    },
+    "static/assets/backgrounds/plaza.webp": {
+      "size": 223692,
+      "sha256": "6fc2b296d2cfe38b5e031da623678c89050d21762c0dc5be66e60a6b9ce17671"
+    },
+    "static/assets/backgrounds/silent_tower.webp": {
+      "size": 173342,
+      "sha256": "ecd34ead066e5c2bf5d210bf5e4eda9875f42a8707c28b823b2ac0df5b1f25fb"
+    },
+    "static/assets/backgrounds/title_edemir.webp": {
+      "size": 614198,
+      "sha256": "d2a9fc849fc447e46ebbabaa000be9af662e3baee9cbe86546d9725349e2daf0"
+    },
+    "static/assets/backgrounds/training_ground.webp": {
+      "size": 224424,
+      "sha256": "a835ea9ca85910a793a01640207baa5d18a90cbd2316727107132e543e742e86"
+    },
+    "static/assets/battle_h4/dragon.webp": {
+      "size": 77026,
+      "sha256": "6301f8a11b79a3813c10f60236d01e0da684127cc5dea3135c6007697a403d9f"
+    },
+    "static/assets/battle_h4/elias_1.webp": {
+      "size": 62944,
+      "sha256": "b6f9b06fdd27980f4ff9d94c6bb8b2a4e5001ecfbda33d0281989ad5973bcef9"
+    },
+    "static/assets/battle_h4/elias_2.webp": {
+      "size": 125812,
+      "sha256": "214a985c49f8f8414d0e296a81eda615926a149df01de613ce6215cf44d62491"
+    },
+    "static/assets/battle_h4/elias_3.webp": {
+      "size": 263128,
+      "sha256": "823273715477dc7711797b4f58b67cc6ed7e2cf541a69f58cbd1a02faada18fe"
+    },
+    "static/assets/battle_h4/elias_4.webp": {
+      "size": 159126,
+      "sha256": "aa1e3d69742be30e4c2fdc02615976967e5168433cb1734fa6f351d6754c656a"
+    },
+    "static/assets/battle_h4/guardian.webp": {
+      "size": 94162,
+      "sha256": "5355a4bc696b20db6d535f629cbd257c9ed1715369892b9049887eef71243606"
+    },
+    "static/assets/battle_h4/king.webp": {
+      "size": 79460,
+      "sha256": "6ba09087bbd9ede9d629d571977dcd99220a0fb77977390adf4bc77f4f8b9a9a"
+    },
+    "static/assets/battle_h4/mushroom.png": {
+      "size": 1823,
+      "sha256": "133e7e045b375c114de2d375141b216fc516d629f9e1f835ee806e8e0d50c85e"
+    },
+    "static/assets/battle_h4/nightBeast.png": {
+      "size": 1922,
+      "sha256": "2eca8242b4ea29cd444d9852dce31820f4ac2176d93deadd54d22775ef4f03ef"
+    },
+    "static/assets/battle_h4/nightSlime.png": {
+      "size": 1657,
+      "sha256": "4650310319fcbe067a815b30d062db10f87187a08ca25d44061f9ec07ca391fd"
+    },
+    "static/assets/battle_h4/slime.png": {
+      "size": 1658,
+      "sha256": "e3e35c12dd5db5f68a9bfda03a1d0b5b94b9ec90b7bc5a8ddc773530d783c6ca"
+    },
+    "static/assets/battle_h4/wizard.png": {
+      "size": 1876,
+      "sha256": "a929a2a5a8b8f2ec712e7e51f752fb48eeac450687f6037c7872e3f0599efb77"
+    },
+    "static/assets/battle_h4/wolf.png": {
+      "size": 1913,
+      "sha256": "9b7e5a12e99256a0e49e7173476e768baa58b18bfe508e66d229a7533315d2a2"
+    },
+    "static/assets/cg_h5/book_restored.webp": {
+      "size": 158250,
+      "sha256": "aee79815476b0b474d5c8f2ef4b3c480b41523dfe64ca8e5baad9041ab7c3230"
+    },
+    "static/assets/cg_h5/confrontation.webp": {
+      "size": 134008,
+      "sha256": "83b33aba61da468f984b3b445e9321d08d3967a83b353db24f2ec55ed6de19e9"
+    },
+    "static/assets/cg_h5/paperbird.webp": {
+      "size": 149848,
+      "sha256": "8a902228d562a6ccdb2d2a9bb745da5354d488a0e28280c5720892fcca66b07c"
+    },
+    "static/assets/cg_h5/repair.webp": {
+      "size": 132728,
+      "sha256": "4ceedb44dddc4c4de31cb7df2e48d6a1866430c249b25dabf1430360d9012630"
+    },
+    "static/assets/cg_h5/rescue.webp": {
+      "size": 134396,
+      "sha256": "2208ed80a72fb1b093426694c3754463f6ec0cd4a66b5a43ebcce3fee691c70c"
+    },
+    "static/assets/cg_h5/research.webp": {
+      "size": 166552,
+      "sha256": "8e661be9b6cd6c4a800c4caad494db3a937f5c377a544feb9510ac2b1dde1acb"
+    },
+    "static/assets/cg_h5/reunion.webp": {
+      "size": 149804,
+      "sha256": "7559f5eceeddb85c731752952ee6703d9c8aa6216ce627fd27849b4a247fe42d"
+    },
+    "static/assets/cg_h5/three_chairs.webp": {
+      "size": 167272,
+      "sha256": "b4c2df050b4eaf5ce64d831c23bf9e439eb95b022b3097f5029a5bae9db355ac"
+    },
+    "static/assets/characters/body/85553f_female_diamond.png": {
+      "size": 1128,
+      "sha256": "b9bdcada0c9a654febefdfb42224045f7df8c2dcafa45ddb5f8573587011c3f3"
+    },
+    "static/assets/characters/body/85553f_female_long.png": {
+      "size": 1135,
+      "sha256": "9c2b635020d4d327e717bab173d15edab173c64c4cc10db801a92491a478338f"
+    },
+    "static/assets/characters/body/85553f_female_oval.png": {
+      "size": 1123,
+      "sha256": "4fdb937b93a3ba590092b95ff80ae983a9864c32249813c485a5fe3e413828d2"
+    },
+    "static/assets/characters/body/85553f_female_round.png": {
+      "size": 1151,
+      "sha256": "218a90052b57e8e32612c4aa14ca427b3a5955af024c3ad53f76c9bbf580f89c"
+    },
+    "static/assets/characters/body/85553f_female_square.png": {
+      "size": 1126,
+      "sha256": "f5482b397930bfde17ef042a0bfcbedffe28c09502c851b9538d0ad481dc02e3"
+    },
+    "static/assets/characters/body/85553f_female_wide.png": {
+      "size": 1154,
+      "sha256": "f8720d79472945fda2c050ecd1cf92488a898c346445829a78f61f202228d705"
+    },
+    "static/assets/characters/body/85553f_male_diamond.png": {
+      "size": 1138,
+      "sha256": "129d42dd354ac5727171741ca2c38cc7ddc8dd942cbf80bbee82338aced0ee72"
+    },
+    "static/assets/characters/body/85553f_male_long.png": {
+      "size": 1142,
+      "sha256": "147b7c6f0c48fa34dc922198b55bcd9b0be07fb101b7bf594c6375f782bd2611"
+    },
+    "static/assets/characters/body/85553f_male_oval.png": {
+      "size": 1153,
+      "sha256": "3b525434be02d5cec6ba302249ad3a60cb91ad1d4405ce9dd8c6225d9cca9e44"
+    },
+    "static/assets/characters/body/85553f_male_round.png": {
+      "size": 1154,
+      "sha256": "f09c2315873cabf24b4fc17f9edd73b33caacf84dba79bb9b7a7a55cafc3a150"
+    },
+    "static/assets/characters/body/85553f_male_square.png": {
+      "size": 1141,
+      "sha256": "b7592c6ba8b13ab254fcfc05918f0f7be38a3993b55100a82bc53ae081e1d6f2"
+    },
+    "static/assets/characters/body/85553f_male_wide.png": {
+      "size": 1125,
+      "sha256": "0093767c9c413363c32ed2a4e026635c15d5a2db16aa128957d0e148dba83f51"
+    },
+    "static/assets/characters/body/85553f_sharp.png": {
+      "size": 1181,
+      "sha256": "f4d640e6c69f17571366a74c659c6db69aeb0b808a87dd72bd134ef790d53810"
+    },
+    "static/assets/characters/body/85553f_soft.png": {
+      "size": 1173,
+      "sha256": "cb3855a32aaf9648db4cfe348b11fc723a7b72c06a8274dac33258f2cd66829c"
+    },
+    "static/assets/characters/body/c48c63_female_diamond.png": {
+      "size": 1124,
+      "sha256": "e3a0855a8db928d794b5b69a636fcd17d0d28dc773531f82576bcec092ba3884"
+    },
+    "static/assets/characters/body/c48c63_female_long.png": {
+      "size": 1130,
+      "sha256": "9ab4d010dc1cdf8e8071f5309e533afe35523d36626a8dc1a05ca1a5aa4ba483"
+    },
+    "static/assets/characters/body/c48c63_female_oval.png": {
+      "size": 1120,
+      "sha256": "6020d8c054c86594f3ddc09b11eec6c9522bc52d645c175475936df507e23d61"
+    },
+    "static/assets/characters/body/c48c63_female_round.png": {
+      "size": 1147,
+      "sha256": "16e5817a14df446b7fcba94e48f876f3b8083fe220eb00d2d04a41c941e37a24"
+    },
+    "static/assets/characters/body/c48c63_female_square.png": {
+      "size": 1122,
+      "sha256": "47f6bb8be49709568a171e8394ea5d3b00e08f4172a760b1c43dc328cb169b54"
+    },
+    "static/assets/characters/body/c48c63_female_wide.png": {
+      "size": 1147,
+      "sha256": "5946bd4f5ae0f049c13dd73174042b3574694d2620126faddb35c05db8d586f2"
+    },
+    "static/assets/characters/body/c48c63_male_diamond.png": {
+      "size": 1136,
+      "sha256": "f82ddc96b1acc694d70f298ac2472970236788be3400183a662a30a165bb738f"
+    },
+    "static/assets/characters/body/c48c63_male_long.png": {
+      "size": 1139,
+      "sha256": "7ad57d1602805ae3f751747f90f7898b711fcfa181a68de108c52e2a45051cc3"
+    },
+    "static/assets/characters/body/c48c63_male_oval.png": {
+      "size": 1147,
+      "sha256": "78eee90256df5954827bc6efaf83cdff7b8f4060960996fff28013c115962a8e"
+    },
+    "static/assets/characters/body/c48c63_male_round.png": {
+      "size": 1150,
+      "sha256": "332f5b8fe2fdd4ae991624d4182a3cebff56a91274f38df5e390f7107e7c12da"
+    },
+    "static/assets/characters/body/c48c63_male_square.png": {
+      "size": 1142,
+      "sha256": "abccecda8411b8a6d2ce8ba8ef9b2c737165974d67ec491429acf13683d7c9fe"
+    },
+    "static/assets/characters/body/c48c63_male_wide.png": {
+      "size": 1126,
+      "sha256": "5d8ef2ee263ee0bb3fdb5eddc3f0f486d6dee69425a8a15f88415d5eb4c4bc42"
+    },
+    "static/assets/characters/body/c48c63_sharp.png": {
+      "size": 1180,
+      "sha256": "62b2787f4fb5839f74fe9d7c0d37508dcfb1c17a8a34fa5bf75e6fed8c8ac9d1"
+    },
+    "static/assets/characters/body/c48c63_soft.png": {
+      "size": 1171,
+      "sha256": "cf334fd372a67dce3761e4fef27c43eec1a04887c2ec4d931eee2e8e4ea742a4"
+    },
+    "static/assets/characters/body/f4c7a6_female_diamond.png": {
+      "size": 1129,
+      "sha256": "18bba39544d13a20607befc9567679a7190f22fdbae25d38f55f8110538da5f2"
+    },
+    "static/assets/characters/body/f4c7a6_female_long.png": {
+      "size": 1133,
+      "sha256": "0110fe96447c987c1532cefa276ec5740f9ad579b613550fd3b7a10e0b8f9d4e"
+    },
+    "static/assets/characters/body/f4c7a6_female_oval.png": {
+      "size": 1126,
+      "sha256": "5559fa384bd64c14cef40d7f1469a1cc2fd98523016c877585e0e1716db0b2b0"
+    },
+    "static/assets/characters/body/f4c7a6_female_round.png": {
+      "size": 1149,
+      "sha256": "83e90b391834c5e55466d0cb38b2a896e8ff0fd2febed82711d63967e7a2d3e3"
+    },
+    "static/assets/characters/body/f4c7a6_female_square.png": {
+      "size": 1124,
+      "sha256": "48d081c3b3ccad4944ad4012a453bf75f0060f928ffaa64cef64f466218e1806"
+    },
+    "static/assets/characters/body/f4c7a6_female_wide.png": {
+      "size": 1144,
+      "sha256": "bae8a389b6074575663771fd332ca606cd30ab191f88c8c00df5166b7580fb54"
+    },
+    "static/assets/characters/body/f4c7a6_male_diamond.png": {
+      "size": 1138,
+      "sha256": "4fe9cb50c5e9e71a19acfdc7e023fb556a2c5390f8ef199d024e4ef1eb8869e0"
+    },
+    "static/assets/characters/body/f4c7a6_male_long.png": {
+      "size": 1144,
+      "sha256": "b48bbe83c8cddfa077a893b6155b35a453a7a032e25b73dd021b5b21ba67190f"
+    },
+    "static/assets/characters/body/f4c7a6_male_oval.png": {
+      "size": 1150,
+      "sha256": "b396b9a2288c8d9902d3a7bdeba4763cb975b643b3f353cde0656898c3baa311"
+    },
+    "static/assets/characters/body/f4c7a6_male_round.png": {
+      "size": 1146,
+      "sha256": "1d2923d8b6a4906e9fb121e291a49356b4af492645ccf0cca2cb18cf5298ace9"
+    },
+    "static/assets/characters/body/f4c7a6_male_square.png": {
+      "size": 1143,
+      "sha256": "0745ee45ca8a7882fdfce3d935ae55de68877a3472bbe5583c0505f0f18426f0"
+    },
+    "static/assets/characters/body/f4c7a6_male_wide.png": {
+      "size": 1129,
+      "sha256": "d3d6e8022aba3de215794257e16ca2dd74afae211836234afbba233d362f51fe"
+    },
+    "static/assets/characters/body/f4c7a6_sharp.png": {
+      "size": 1177,
+      "sha256": "d999172bda93d4fc9fe5f4d0b64534c5ac677b12b33634187096618bf04632d2"
+    },
+    "static/assets/characters/body/f4c7a6_soft.png": {
+      "size": 1169,
+      "sha256": "1b1f6bb37d891e2a7950e142b011c27ba5dd6bfc38aba286d7d31e6ce3b65c5f"
+    },
+    "static/assets/characters/bottoms/basic.png": {
+      "size": 802,
+      "sha256": "5eb5ac59ca110f7b96f7d616c3ee31fa92c295791e717bf945725d2d9568ba62"
+    },
+    "static/assets/characters/eyes/538b9d.png": {
+      "size": 582,
+      "sha256": "0128f265917cecf75b7ca36d3ee0f63c07152ac3861003dcf657319137ec34d1"
+    },
+    "static/assets/characters/eyes/538b9d_down.png": {
+      "size": 583,
+      "sha256": "190734c47a46717add0c5e690a6c40157e1ca79bac51564efaa8e316aad66779"
+    },
+    "static/assets/characters/eyes/538b9d_narrow.png": {
+      "size": 469,
+      "sha256": "614362d94f2398d46342b2eff96522227d44ad06c0ccb55584b38a5d84d2b204"
+    },
+    "static/assets/characters/eyes/538b9d_round.png": {
+      "size": 502,
+      "sha256": "aeee71a33f8d45b6f9e08ce3a3810e88fd357931ab7a4d9dbd9de924f43cd59f"
+    },
+    "static/assets/characters/eyes/538b9d_straight.png": {
+      "size": 476,
+      "sha256": "55d33668005b98d84df42b22d372f022aa2a7041b27622c276e5b2fa513fba4d"
+    },
+    "static/assets/characters/eyes/538b9d_up.png": {
+      "size": 589,
+      "sha256": "7340016bb583e65d4f8df90fa236ec479585b6f9df36718397d9476c80075612"
+    },
+    "static/assets/characters/eyes/638052.png": {
+      "size": 584,
+      "sha256": "648728b52d3e2d5af5cc282309188fe3bde3d718c2135e5e220d94fb3f87ca4f"
+    },
+    "static/assets/characters/eyes/638052_down.png": {
+      "size": 582,
+      "sha256": "e7fd34f3b676315dba1695fad92f22a22b3c403aed1a90e9578766350555da8f"
+    },
+    "static/assets/characters/eyes/638052_narrow.png": {
+      "size": 472,
+      "sha256": "85f53edeec33bc499f1790265502d6877858d3b3118b9755de01a773983e5ad5"
+    },
+    "static/assets/characters/eyes/638052_round.png": {
+      "size": 502,
+      "sha256": "e84dac249f45ff48d58f4c8d0872fe11e1106f297ab3cc6e495c074c45966d3f"
+    },
+    "static/assets/characters/eyes/638052_straight.png": {
+      "size": 478,
+      "sha256": "50a265c2808bf69c36003823f9180217e1634f4adf39e74b9fde992362beacd6"
+    },
+    "static/assets/characters/eyes/638052_up.png": {
+      "size": 588,
+      "sha256": "410cd829c5f86a302da292cd5ba4df3eb3dfd460204422984f86e2d6f4d74c93"
+    },
+    "static/assets/characters/eyes/855a43.png": {
+      "size": 580,
+      "sha256": "2f3054dacc2f2f6b58bf956243336cd7076ac47e2736900e87cd3824b48ebdbe"
+    },
+    "static/assets/characters/eyes/855a43_down.png": {
+      "size": 576,
+      "sha256": "ed6c6a01455044b2f7bc198b63b2ac8013d69b1c3b070d40a43f501c21cc39ac"
+    },
+    "static/assets/characters/eyes/855a43_narrow.png": {
+      "size": 468,
+      "sha256": "48a0090bae57f52633c7eb4b6d83dfbec15dd76b68549455d2a79768a7009faa"
+    },
+    "static/assets/characters/eyes/855a43_round.png": {
+      "size": 501,
+      "sha256": "232adfd1a802ccfd21e5c25cd162505948016c78620005ddb30f5dae381f5237"
+    },
+    "static/assets/characters/eyes/855a43_straight.png": {
+      "size": 476,
+      "sha256": "f3fe8e591cd1c7d77a69c994f31979049a9f94efcee9c2877ab3d1755cdbe723"
+    },
+    "static/assets/characters/eyes/855a43_up.png": {
+      "size": 583,
+      "sha256": "e08ff99b39dffb545332d71f49d31ad27719ef207c7402ebf9d1566b5f06f0d3"
+    },
+    "static/assets/characters/gear_h3/female0_arcanist0.png": {
+      "size": 1293,
+      "sha256": "c219e5154db723c7a742b82f18e24141d6eedcf50b4d18f4310307cf4ce10b0a"
+    },
+    "static/assets/characters/gear_h3/female0_arcanist1.png": {
+      "size": 899,
+      "sha256": "85b8fc90b5412008c2842f581b401952e73cc46a9a89a3f5c9b933d7f862313d"
+    },
+    "static/assets/characters/gear_h3/female0_arcanist2.png": {
+      "size": 71105,
+      "sha256": "871c3f141b0bcc11fad14ada1ac551ef50ec8579916dc902ab81cc228a153e42"
+    },
+    "static/assets/characters/gear_h3/female0_arcanist3.png": {
+      "size": 79290,
+      "sha256": "051a2cc19393094d87ad0d2be85a95efff27834f4cd024932e0cec1ce41df809"
+    },
+    "static/assets/characters/gear_h3/female0_arcanist4.png": {
+      "size": 782,
+      "sha256": "44a34412fb3047a847f4b3960ae63585cf97ed0e5f3162ed7e697897a27c2ffb"
+    },
+    "static/assets/characters/gear_h3/female0_elementalist0.png": {
+      "size": 1395,
+      "sha256": "5b41592e316494ed1862266cc4f95ae789f265f0ac3ae14551ac7dfd41f96251"
+    },
+    "static/assets/characters/gear_h3/female0_elementalist1.png": {
+      "size": 821,
+      "sha256": "ca924793efd1a5ae03b858ad8365b12433fa47f52edc0e1bd0cad9c3c635d790"
+    },
+    "static/assets/characters/gear_h3/female0_elementalist2.png": {
+      "size": 65286,
+      "sha256": "65f2dd47f5a325fadeb6c1b2309f646f752e54ed9cf08dfbfc456f752b9455ce"
+    },
+    "static/assets/characters/gear_h3/female0_elementalist3.png": {
+      "size": 73854,
+      "sha256": "fc7aee07d24017b67419240061239b6f2c3dc6230eff66fb0a761f25f8a3071c"
+    },
+    "static/assets/characters/gear_h3/female0_elementalist4.png": {
+      "size": 709,
+      "sha256": "55f7f74d0fa36d9c060592ac959ba45afeec346f869f0e95a2c2a1f6adacd948"
+    },
+    "static/assets/characters/gear_h3/female0_knight0.png": {
+      "size": 983,
+      "sha256": "d81b8c4be7432f31253fa9240173f54451e3c6103b5ea71f2197989aa25171b8"
+    },
+    "static/assets/characters/gear_h3/female0_knight1.png": {
+      "size": 949,
+      "sha256": "0ec362dd043ceb567cd0d6f0990b468a1a6bf225925eb1cd5362307892815a0a"
+    },
+    "static/assets/characters/gear_h3/female0_knight2.png": {
+      "size": 79302,
+      "sha256": "e8cac8051e3b821ae732e200ccfc6bef0ecd23968cd6272da0a4b63bc443e44a"
+    },
+    "static/assets/characters/gear_h3/female0_knight3.png": {
+      "size": 80322,
+      "sha256": "b3e913edb2e4b90365831c1d11c984a9b5f232dba578a2ab8642d5ae5da427be"
+    },
+    "static/assets/characters/gear_h3/female0_knight4.png": {
+      "size": 713,
+      "sha256": "1ecb8fe10eec1e6cb464aee08dbf874bfd966d6c6920876e5404f6c9441051db"
+    },
+    "static/assets/characters/gear_h3/female0_ranger0.png": {
+      "size": 1275,
+      "sha256": "9663df35674979ef03ffca59dfe82969e801f63b5dc63f4af3353800777ac239"
+    },
+    "static/assets/characters/gear_h3/female0_ranger1.png": {
+      "size": 948,
+      "sha256": "8d5fbf52fac3a5bac25b781dcf75112f2afb5dd1f7cfc1ff7283a0a9ad548840"
+    },
+    "static/assets/characters/gear_h3/female0_ranger2.png": {
+      "size": 69555,
+      "sha256": "8a3919e1c14d8cb40d4657687334ecb41454b95d3cc08d9c271c6ca9723a16ad"
+    },
+    "static/assets/characters/gear_h3/female0_ranger3.png": {
+      "size": 74439,
+      "sha256": "db15117f0c5e87b1c483e7f268c5d4867ee02e1d3db8b14fb7d51826ddeca4de"
+    },
+    "static/assets/characters/gear_h3/female0_ranger4.png": {
+      "size": 711,
+      "sha256": "cec7f70d0a1d730e9c0bbd2e087b5cc94fb5112b716c582b6fdbfe463d39bde6"
+    },
+    "static/assets/characters/gear_h3/female0_sword.png": {
+      "size": 914,
+      "sha256": "e1dbd3288946288c6abf3f0d47499e4e5ca84a0cbf0fe9922f7ac9f143ff72a0"
+    },
+    "static/assets/characters/gear_h3/female0_vest.png": {
+      "size": 71598,
+      "sha256": "3008e60e0033b17bb233df9b285456685044ba698f0e023428769fd9b7c02b6d"
+    },
+    "static/assets/characters/gear_h3/female1_arcanist0.png": {
+      "size": 1292,
+      "sha256": "e539d9dc9188a3ed4b136594ebf7d2a517b6015ff9d261f0b909256a921321a2"
+    },
+    "static/assets/characters/gear_h3/female1_arcanist1.png": {
+      "size": 899,
+      "sha256": "1409ccb2cf349d99b776676cbd14328dde7309ca261fcda55564e78793ce46c9"
+    },
+    "static/assets/characters/gear_h3/female1_arcanist2.png": {
+      "size": 61292,
+      "sha256": "8c400aa7bda61f25013556cdc67c8a99b6096688db39aa4d8ed8daf530d178df"
+    },
+    "static/assets/characters/gear_h3/female1_arcanist3.png": {
+      "size": 71445,
+      "sha256": "ca78146442063f3d522d14bc92d187a4199948741252d51406bf32a85aa38f2f"
+    },
+    "static/assets/characters/gear_h3/female1_arcanist4.png": {
+      "size": 780,
+      "sha256": "40ea3948863d44040e3fb049538f793e93b836c75316bf80d8a5db112f525f4e"
+    },
+    "static/assets/characters/gear_h3/female1_elementalist0.png": {
+      "size": 1394,
+      "sha256": "7c83cd3fdfb2d7d2c1e07ebda7016b622ad10a09ead03eaff0c7fad3456baa77"
+    },
+    "static/assets/characters/gear_h3/female1_elementalist1.png": {
+      "size": 822,
+      "sha256": "3944546a271a748e50bf1aa6d8ee843c288d2d5bbe4e095ae322adb8fb0a0d02"
+    },
+    "static/assets/characters/gear_h3/female1_elementalist2.png": {
+      "size": 56433,
+      "sha256": "f887dfa1ffec41a7a32e3064cfa3c76d5d2ad6078398cb175ca555d6e4fce76a"
+    },
+    "static/assets/characters/gear_h3/female1_elementalist3.png": {
+      "size": 67062,
+      "sha256": "09fb3eb2048421e763f8d1d402bc59d713a8e759965683640225add2ebb840b2"
+    },
+    "static/assets/characters/gear_h3/female1_elementalist4.png": {
+      "size": 710,
+      "sha256": "2b78442c406638c2f4ee8788a27878365b4316014235aab913660f2f691074b2"
+    },
+    "static/assets/characters/gear_h3/female1_knight0.png": {
+      "size": 983,
+      "sha256": "74316d7d14e33d2eea3bbdbaab2507477a68c3a950bb5b8d9dbeb04f897bd667"
+    },
+    "static/assets/characters/gear_h3/female1_knight1.png": {
+      "size": 949,
+      "sha256": "d730a727dec9b4d2800473cbd500bd3a354907c34198dd891b56e9806d816e15"
+    },
+    "static/assets/characters/gear_h3/female1_knight2.png": {
+      "size": 70810,
+      "sha256": "9825ea0e4916e9db7757890f3ab402f3df706a287328a088c5c56890c7b8d4fe"
+    },
+    "static/assets/characters/gear_h3/female1_knight3.png": {
+      "size": 73069,
+      "sha256": "ef98ec8fee038ae8e6a7747b70c92269ea73ae05df1e3a26a20fb63f8df01abb"
+    },
+    "static/assets/characters/gear_h3/female1_knight4.png": {
+      "size": 713,
+      "sha256": "5d19700f99089d393b2cb2043a83d9a8c53b48fbebfcfb431242ecabf2c4e15e"
+    },
+    "static/assets/characters/gear_h3/female1_ranger0.png": {
+      "size": 1276,
+      "sha256": "87a8de7b4afe90046c68d15ef5dca91a174947752dc08a9799f49c059b20d654"
+    },
+    "static/assets/characters/gear_h3/female1_ranger1.png": {
+      "size": 948,
+      "sha256": "278c2657f6306dc92ff69108470995b5b7e06ab9c821d3b162782b4bdbf88b93"
+    },
+    "static/assets/characters/gear_h3/female1_ranger2.png": {
+      "size": 61769,
+      "sha256": "ff644ee638a4694be846b92e20d140490e7ecb7bd230bd52e2161a85ac38e469"
+    },
+    "static/assets/characters/gear_h3/female1_ranger3.png": {
+      "size": 68017,
+      "sha256": "1d56a0e0774b2b540cd6a642c59f7aa747137b2543642b13d266489f2de0af0c"
+    },
+    "static/assets/characters/gear_h3/female1_ranger4.png": {
+      "size": 712,
+      "sha256": "4a7bc8fc96945a8dc98d5abf684b54452e380809227528b6063c1324fb14290e"
+    },
+    "static/assets/characters/gear_h3/female1_sword.png": {
+      "size": 914,
+      "sha256": "6ccd396168356187f61f156bf560a0c6e907372b87154e7379da609dfa8493a6"
+    },
+    "static/assets/characters/gear_h3/female1_vest.png": {
+      "size": 64191,
+      "sha256": "0c2d7c2e770d9d8f79e467628bd9ac70f297e796e9d5b78bad02ba0b8cb60a91"
+    },
+    "static/assets/characters/gear_h3/female2_arcanist0.png": {
+      "size": 1292,
+      "sha256": "e539d9dc9188a3ed4b136594ebf7d2a517b6015ff9d261f0b909256a921321a2"
+    },
+    "static/assets/characters/gear_h3/female2_arcanist1.png": {
+      "size": 899,
+      "sha256": "5132f7a677c9df2c0f970656145e80348cf8447e7ed02de820eb9fc71ef9d2e8"
+    },
+    "static/assets/characters/gear_h3/female2_arcanist2.png": {
+      "size": 65588,
+      "sha256": "1f7cb3a7d4920144ceba1d3aaf9f6eac19bec2357ad7d1fc74d371dac53ab7a8"
+    },
+    "static/assets/characters/gear_h3/female2_arcanist3.png": {
+      "size": 73306,
+      "sha256": "4603053f4cb24cd299cdf01f60b86b9cb500557c7a68b9f3a8068e02de30f844"
+    },
+    "static/assets/characters/gear_h3/female2_arcanist4.png": {
+      "size": 780,
+      "sha256": "40ea3948863d44040e3fb049538f793e93b836c75316bf80d8a5db112f525f4e"
+    },
+    "static/assets/characters/gear_h3/female2_elementalist0.png": {
+      "size": 1394,
+      "sha256": "7c83cd3fdfb2d7d2c1e07ebda7016b622ad10a09ead03eaff0c7fad3456baa77"
+    },
+    "static/assets/characters/gear_h3/female2_elementalist1.png": {
+      "size": 821,
+      "sha256": "6db1a2dfab5d637e116231b98ef9562368d372bc43544358b00b09b12d29c1db"
+    },
+    "static/assets/characters/gear_h3/female2_elementalist2.png": {
+      "size": 60192,
+      "sha256": "36aca0c68463fc7c381be17d05f6b0a9266ebc2ee8c6fa00972efe2eaab9f682"
+    },
+    "static/assets/characters/gear_h3/female2_elementalist3.png": {
+      "size": 68629,
+      "sha256": "da9dd7d2c9a114eba070c6dc1b85318b8e16379b54b969e6bf6b7219067beb43"
+    },
+    "static/assets/characters/gear_h3/female2_elementalist4.png": {
+      "size": 709,
+      "sha256": "55f7f74d0fa36d9c060592ac959ba45afeec346f869f0e95a2c2a1f6adacd948"
+    },
+    "static/assets/characters/gear_h3/female2_knight0.png": {
+      "size": 983,
+      "sha256": "74316d7d14e33d2eea3bbdbaab2507477a68c3a950bb5b8d9dbeb04f897bd667"
+    },
+    "static/assets/characters/gear_h3/female2_knight1.png": {
+      "size": 948,
+      "sha256": "f0d7f7ea14b216ee129f1673b0828278ba941d7c24d92a53a830a4deecc719d3"
+    },
+    "static/assets/characters/gear_h3/female2_knight2.png": {
+      "size": 74019,
+      "sha256": "e6149bd25a60327c56a5bc10cb12275619c16dbce717f0eef0297a826b3f0cab"
+    },
+    "static/assets/characters/gear_h3/female2_knight3.png": {
+      "size": 74245,
+      "sha256": "88b22da45cc959eefc4f8dc6832613bead58c9f2f069c6dfbc1518240e62d1fa"
+    },
+    "static/assets/characters/gear_h3/female2_knight4.png": {
+      "size": 713,
+      "sha256": "1ecb8fe10eec1e6cb464aee08dbf874bfd966d6c6920876e5404f6c9441051db"
+    },
+    "static/assets/characters/gear_h3/female2_ranger0.png": {
+      "size": 1276,
+      "sha256": "87a8de7b4afe90046c68d15ef5dca91a174947752dc08a9799f49c059b20d654"
+    },
+    "static/assets/characters/gear_h3/female2_ranger1.png": {
+      "size": 948,
+      "sha256": "e6d3df875d5da77244d86092b6d1f22f9661ef0f778c31eb380de32949508d92"
+    },
+    "static/assets/characters/gear_h3/female2_ranger2.png": {
+      "size": 65022,
+      "sha256": "1f1384fedb0b0ff0bcb1e4e58bde450c7972e55927006d24efadfb54dee8e2c5"
+    },
+    "static/assets/characters/gear_h3/female2_ranger3.png": {
+      "size": 69406,
+      "sha256": "0645201253b7eb46c08a36be7d5d5f65a876f435a27129c246af3d7034a8f0a7"
+    },
+    "static/assets/characters/gear_h3/female2_ranger4.png": {
+      "size": 712,
+      "sha256": "4a7bc8fc96945a8dc98d5abf684b54452e380809227528b6063c1324fb14290e"
+    },
+    "static/assets/characters/gear_h3/female2_sword.png": {
+      "size": 914,
+      "sha256": "6ccd396168356187f61f156bf560a0c6e907372b87154e7379da609dfa8493a6"
+    },
+    "static/assets/characters/gear_h3/female2_vest.png": {
+      "size": 67054,
+      "sha256": "25f31d827284b7e1a66bc502c4a98b7f223fd4160df4819126978e6477e002bb"
+    },
+    "static/assets/characters/gear_h3/female3_arcanist0.png": {
+      "size": 1293,
+      "sha256": "c219e5154db723c7a742b82f18e24141d6eedcf50b4d18f4310307cf4ce10b0a"
+    },
+    "static/assets/characters/gear_h3/female3_arcanist1.png": {
+      "size": 899,
+      "sha256": "5132f7a677c9df2c0f970656145e80348cf8447e7ed02de820eb9fc71ef9d2e8"
+    },
+    "static/assets/characters/gear_h3/female3_arcanist2.png": {
+      "size": 64595,
+      "sha256": "9053d19a13567884088b385f42e81279ce0665c9f23e80ccf8be9c1f666cfe67"
+    },
+    "static/assets/characters/gear_h3/female3_arcanist3.png": {
+      "size": 71914,
+      "sha256": "35a9efd8a2ea7e2e7d36d218a94e89fd18f999257c569ee303bcb5acc10d4751"
+    },
+    "static/assets/characters/gear_h3/female3_arcanist4.png": {
+      "size": 782,
+      "sha256": "44a34412fb3047a847f4b3960ae63585cf97ed0e5f3162ed7e697897a27c2ffb"
+    },
+    "static/assets/characters/gear_h3/female3_elementalist0.png": {
+      "size": 1395,
+      "sha256": "5b41592e316494ed1862266cc4f95ae789f265f0ac3ae14551ac7dfd41f96251"
+    },
+    "static/assets/characters/gear_h3/female3_elementalist1.png": {
+      "size": 821,
+      "sha256": "6db1a2dfab5d637e116231b98ef9562368d372bc43544358b00b09b12d29c1db"
+    },
+    "static/assets/characters/gear_h3/female3_elementalist2.png": {
+      "size": 59138,
+      "sha256": "069cae59883a440e184440908964085cd651a09c47e35d60e3613bb7ae96c3b8"
+    },
+    "static/assets/characters/gear_h3/female3_elementalist3.png": {
+      "size": 67253,
+      "sha256": "69e0cfff53802de5f1a3a13af5bed969b8439828a2c456f75fe3c929e8d05bca"
+    },
+    "static/assets/characters/gear_h3/female3_elementalist4.png": {
+      "size": 709,
+      "sha256": "d0fc8f0c2d2ddacb1669704a1a2c2878d28212e28db0ca36199b0b8b08a72bb3"
+    },
+    "static/assets/characters/gear_h3/female3_knight0.png": {
+      "size": 983,
+      "sha256": "d81b8c4be7432f31253fa9240173f54451e3c6103b5ea71f2197989aa25171b8"
+    },
+    "static/assets/characters/gear_h3/female3_knight1.png": {
+      "size": 948,
+      "sha256": "f0d7f7ea14b216ee129f1673b0828278ba941d7c24d92a53a830a4deecc719d3"
+    },
+    "static/assets/characters/gear_h3/female3_knight2.png": {
+      "size": 72896,
+      "sha256": "361067549763c272dad81dddb1d1f317e30d2a9b8b78f689c74f2b10f587e81f"
+    },
+    "static/assets/characters/gear_h3/female3_knight3.png": {
+      "size": 73052,
+      "sha256": "e1420d566588c251b74a63976972363f17c04bf208a0b3a780b143ffd29ab674"
+    },
+    "static/assets/characters/gear_h3/female3_knight4.png": {
+      "size": 713,
+      "sha256": "d60ee641b6600b1dfa775b70224dd7701ba25645663bca76715e41ca4cd1b96f"
+    },
+    "static/assets/characters/gear_h3/female3_ranger0.png": {
+      "size": 1275,
+      "sha256": "9663df35674979ef03ffca59dfe82969e801f63b5dc63f4af3353800777ac239"
+    },
+    "static/assets/characters/gear_h3/female3_ranger1.png": {
+      "size": 948,
+      "sha256": "e6d3df875d5da77244d86092b6d1f22f9661ef0f778c31eb380de32949508d92"
+    },
+    "static/assets/characters/gear_h3/female3_ranger2.png": {
+      "size": 64042,
+      "sha256": "6389b78434cb236043b04d3dd18310a66586d20f481edcfeda17ae93d621e733"
+    },
+    "static/assets/characters/gear_h3/female3_ranger3.png": {
+      "size": 68188,
+      "sha256": "c674960d56c4dbd23ff047da966cf7e57e540120755f1b899412381bb859bf98"
+    },
+    "static/assets/characters/gear_h3/female3_ranger4.png": {
+      "size": 711,
+      "sha256": "cec7f70d0a1d730e9c0bbd2e087b5cc94fb5112b716c582b6fdbfe463d39bde6"
+    },
+    "static/assets/characters/gear_h3/female3_sword.png": {
+      "size": 914,
+      "sha256": "e1dbd3288946288c6abf3f0d47499e4e5ca84a0cbf0fe9922f7ac9f143ff72a0"
+    },
+    "static/assets/characters/gear_h3/female3_vest.png": {
+      "size": 65868,
+      "sha256": "4167449d82e786b89423d913b5a908ee711689a587dba079d92882e103683674"
+    },
+    "static/assets/characters/gear_h3/female4_arcanist0.png": {
+      "size": 1293,
+      "sha256": "c8d411c47cc536a76791b19cbb7270cd93193c64ad959e69fd925a84a042adf3"
+    },
+    "static/assets/characters/gear_h3/female4_arcanist1.png": {
+      "size": 899,
+      "sha256": "5132f7a677c9df2c0f970656145e80348cf8447e7ed02de820eb9fc71ef9d2e8"
+    },
+    "static/assets/characters/gear_h3/female4_arcanist2.png": {
+      "size": 59906,
+      "sha256": "30aa198597410539137d7270cf0e330931affeae50448e341dae58705adcb93e"
+    },
+    "static/assets/characters/gear_h3/female4_arcanist3.png": {
+      "size": 67757,
+      "sha256": "88de791947e5a89a115ba33e8659bb46b5f5dfb41dfab9a920ea7419ec363548"
+    },
+    "static/assets/characters/gear_h3/female4_arcanist4.png": {
+      "size": 780,
+      "sha256": "6113524dc834a0c96a2766f5dcc4d32a5cfba2f4c27836aee220d27c78c59ac8"
+    },
+    "static/assets/characters/gear_h3/female4_elementalist0.png": {
+      "size": 1394,
+      "sha256": "fa20b45f6d611011618b935504324e24869f2651f15e24fc8c15c11bad8af6ef"
+    },
+    "static/assets/characters/gear_h3/female4_elementalist1.png": {
+      "size": 821,
+      "sha256": "6db1a2dfab5d637e116231b98ef9562368d372bc43544358b00b09b12d29c1db"
+    },
+    "static/assets/characters/gear_h3/female4_elementalist2.png": {
+      "size": 54717,
+      "sha256": "121d64d69c5f0f3537bddc0bdfb1fa68f7f97535807557f648f6ca8f311dd9ac"
+    },
+    "static/assets/characters/gear_h3/female4_elementalist3.png": {
+      "size": 63210,
+      "sha256": "5e632a202a433fafdcc9dbeb98cb62361624d9d74cbdb0968bc44fdc483c64f9"
+    },
+    "static/assets/characters/gear_h3/female4_elementalist4.png": {
+      "size": 710,
+      "sha256": "f223fdf906f3c82a657c122067ab9b504966ceb91e1d1f3c320ef231e4d0c6b5"
+    },
+    "static/assets/characters/gear_h3/female4_knight0.png": {
+      "size": 983,
+      "sha256": "4160510d7b3fd648cdd587f6c98930c6a4871e339abd9ce61307ce11c7862fa4"
+    },
+    "static/assets/characters/gear_h3/female4_knight1.png": {
+      "size": 948,
+      "sha256": "f0d7f7ea14b216ee129f1673b0828278ba941d7c24d92a53a830a4deecc719d3"
+    },
+    "static/assets/characters/gear_h3/female4_knight2.png": {
+      "size": 67971,
+      "sha256": "31da198cf9e73aff3189f66a5bd53fd95e094defc46a3268caca3e37da8ffaed"
+    },
+    "static/assets/characters/gear_h3/female4_knight3.png": {
+      "size": 68688,
+      "sha256": "70bfb0e0d0acf01bf0fb90e0da050f1f2056a62aed2e6895f5bcf4733b1b1ec2"
+    },
+    "static/assets/characters/gear_h3/female4_knight4.png": {
+      "size": 713,
+      "sha256": "72ea22d283a123cdded2b891e2120ad2cb3ac15d4a87aa5ebb8296365bea84ac"
+    },
+    "static/assets/characters/gear_h3/female4_ranger0.png": {
+      "size": 1275,
+      "sha256": "8b6458917995288056fd500e89fc88481451caed0c98a4516c8a525bbd6fa5e3"
+    },
+    "static/assets/characters/gear_h3/female4_ranger1.png": {
+      "size": 948,
+      "sha256": "e6d3df875d5da77244d86092b6d1f22f9661ef0f778c31eb380de32949508d92"
+    },
+    "static/assets/characters/gear_h3/female4_ranger2.png": {
+      "size": 59802,
+      "sha256": "062dcf32bb250ae67908723aaa7a66310d833f15bcb865151c18a012558e0327"
+    },
+    "static/assets/characters/gear_h3/female4_ranger3.png": {
+      "size": 64136,
+      "sha256": "679e1b0ffc2d4f1a92f7df027912fc2151312416068dbdfe30cb440bfa0ef1a5"
+    },
+    "static/assets/characters/gear_h3/female4_ranger4.png": {
+      "size": 712,
+      "sha256": "53a6b751e6f435ee3597f6bdd1db4c3cc42b5ffd1412d49436d5bf37b8c9a5eb"
+    },
+    "static/assets/characters/gear_h3/female4_sword.png": {
+      "size": 914,
+      "sha256": "8e2aa04b6a1d5796671d672d9bcac44d7eae34e7a0822fca71d72163aa4601d0"
+    },
+    "static/assets/characters/gear_h3/female4_vest.png": {
+      "size": 61641,
+      "sha256": "a9b3e3c9d99bc2f0ac4c7842c3e33b65732ac0cecea8f85bf14e8f4619666338"
+    },
+    "static/assets/characters/gear_h3/female5_arcanist0.png": {
+      "size": 1293,
+      "sha256": "e356fa547b208868c30652518f7987c45a516bdd6bcd2f115f4908d43d0d04d9"
+    },
+    "static/assets/characters/gear_h3/female5_arcanist1.png": {
+      "size": 898,
+      "sha256": "0a346fbf0fb9d39c1c48ceab2917576da12d0dc52d37a264bcfef06cacaa1b39"
+    },
+    "static/assets/characters/gear_h3/female5_arcanist2.png": {
+      "size": 59556,
+      "sha256": "821c888ea62dc9bbb77fa586d583c0a0ffdf1c9bb5608d62ebb8ac0e58854f08"
+    },
+    "static/assets/characters/gear_h3/female5_arcanist3.png": {
+      "size": 66850,
+      "sha256": "776aa899a38812fae043442c6964e29616a283685c09a1619adb30e8429ea4e4"
+    },
+    "static/assets/characters/gear_h3/female5_arcanist4.png": {
+      "size": 782,
+      "sha256": "f0b9644e7d24dd2066ea58179e36a40afe6dc01818ba34f6b0e99d5ab2778a21"
+    },
+    "static/assets/characters/gear_h3/female5_elementalist0.png": {
+      "size": 1395,
+      "sha256": "43751a49ecae8d2fe42bf3e406cd2c524b1a467ff4ef2bde7f1bff5b97792ac3"
+    },
+    "static/assets/characters/gear_h3/female5_elementalist1.png": {
+      "size": 821,
+      "sha256": "e6df561b3a8292a6cdfbf87aeca07a31ff4dd49ee115b9edfe1ae7097e8ac60d"
+    },
+    "static/assets/characters/gear_h3/female5_elementalist2.png": {
+      "size": 54708,
+      "sha256": "a6375a29363f4c69dd92bf6be414a1295351e98c0b3fc9dc1ac1c9e40e569e21"
+    },
+    "static/assets/characters/gear_h3/female5_elementalist3.png": {
+      "size": 62648,
+      "sha256": "d4b2dce2bb9019dfce52c426beb8e87cfe3d9fcb1e5e27c99556ec2b45648ccc"
+    },
+    "static/assets/characters/gear_h3/female5_elementalist4.png": {
+      "size": 710,
+      "sha256": "bd2801f4e9ff58150002aaa4f2e8571327642f0a248964e096adea8d5adf90f1"
+    },
+    "static/assets/characters/gear_h3/female5_knight0.png": {
+      "size": 983,
+      "sha256": "94b0d9e8b3021741ec04050d8648f6f81e50d242cfe89afe85c1f375d5829903"
+    },
+    "static/assets/characters/gear_h3/female5_knight1.png": {
+      "size": 949,
+      "sha256": "5a17025c5ac6ee4f369794710763e9b33a8689da046cb95901a859f69fe865a0"
+    },
+    "static/assets/characters/gear_h3/female5_knight2.png": {
+      "size": 67561,
+      "sha256": "82855f18579d6681697d4d66af3fb5a2ceb2c8121dcfddeff4bf6d6e0918404d"
+    },
+    "static/assets/characters/gear_h3/female5_knight3.png": {
+      "size": 67776,
+      "sha256": "d604f5ff786040ba3fdee5e6dd8c1d5902ddc4a0285d9cb750227e77fca8f16e"
+    },
+    "static/assets/characters/gear_h3/female5_knight4.png": {
+      "size": 713,
+      "sha256": "248339fba8400b96e980c959946906c06808e1880183e8c128555ed0bd5be340"
+    },
+    "static/assets/characters/gear_h3/female5_ranger0.png": {
+      "size": 1276,
+      "sha256": "fb226a45fd57d4d8975012fd96933b5a925ec8bb40500b060b0a0c85d83197dd"
+    },
+    "static/assets/characters/gear_h3/female5_ranger1.png": {
+      "size": 948,
+      "sha256": "adff818e8ac8e45c74c3ee9e4b0d97ee7058c5fe65982f6a5a491826fc3d4860"
+    },
+    "static/assets/characters/gear_h3/female5_ranger2.png": {
+      "size": 59484,
+      "sha256": "0d23fb7df649db74f851f859a36a91fe0460e6934252fcd8d01a2f656daa6614"
+    },
+    "static/assets/characters/gear_h3/female5_ranger3.png": {
+      "size": 63355,
+      "sha256": "527f83aa6f2c5e33e7edfd9f288cb72b07c079559cb4b3a74dcd13361364e30d"
+    },
+    "static/assets/characters/gear_h3/female5_ranger4.png": {
+      "size": 712,
+      "sha256": "1e2be7a47c51beffecc2c8bf3014aa1ccb5bc51ebc29de7f65793b35088e8627"
+    },
+    "static/assets/characters/gear_h3/female5_sword.png": {
+      "size": 914,
+      "sha256": "4ee19416664f76bb37857e3f34bc7c347aa50f74b657306134620d4d24e47f48"
+    },
+    "static/assets/characters/gear_h3/female5_vest.png": {
+      "size": 61435,
+      "sha256": "e21de2d61957639cccc1bcaf6e00f73a39674454dc526dbe55ac23c6d18f56ca"
+    },
+    "static/assets/characters/gear_h3/male0_arcanist0.png": {
+      "size": 1293,
+      "sha256": "23bc0f3b3d2d67993dd845563985c401450533d15ae99da48a86e5b884a880a5"
+    },
+    "static/assets/characters/gear_h3/male0_arcanist1.png": {
+      "size": 899,
+      "sha256": "d72b07c11fd744bfb1041a33767bb67d1b82b423e0ec0ef0e18cbce5741bb3b5"
+    },
+    "static/assets/characters/gear_h3/male0_arcanist2.png": {
+      "size": 58912,
+      "sha256": "a8de2479095e22a502e6d1906a17c6b0aec553447dfeda523830fa2ab10db068"
+    },
+    "static/assets/characters/gear_h3/male0_arcanist3.png": {
+      "size": 71722,
+      "sha256": "d840f2eadca2908a7ed965a1bc967ad8729e6f831f462919b964dd18b4ec6616"
+    },
+    "static/assets/characters/gear_h3/male0_arcanist4.png": {
+      "size": 778,
+      "sha256": "d08db4887f625913e18c50f0224f9b5fde8d8ba29531e5b51736caf7c4a475fd"
+    },
+    "static/assets/characters/gear_h3/male0_elementalist0.png": {
+      "size": 1395,
+      "sha256": "f452531f593e39444f80c34e1b9ed38581b76f99347d700aa69f8e7e4b3582df"
+    },
+    "static/assets/characters/gear_h3/male0_elementalist1.png": {
+      "size": 822,
+      "sha256": "13f35e8401ec60d3972296a2ec2624f25876a22589026dfac5a5c47a716803aa"
+    },
+    "static/assets/characters/gear_h3/male0_elementalist2.png": {
+      "size": 54022,
+      "sha256": "9b1c51838448b319e8a61630d2ff5d860630361cdd5201c077dc715debaa7c95"
+    },
+    "static/assets/characters/gear_h3/male0_elementalist3.png": {
+      "size": 67233,
+      "sha256": "c66f82899e5edd8d24a98bf66567830ebfb5169d4632cbafc1b72a853a39a9e5"
+    },
+    "static/assets/characters/gear_h3/male0_elementalist4.png": {
+      "size": 710,
+      "sha256": "78cf68af1baf572d2619bea594d6043d19b3c67bb5f9b5f3cda009fc77d1aeda"
+    },
+    "static/assets/characters/gear_h3/male0_knight0.png": {
+      "size": 985,
+      "sha256": "2cd3c372b5ad16a78e91c561c0a68b5966b36504dbe35ebc47dcff710e98f7f6"
+    },
+    "static/assets/characters/gear_h3/male0_knight1.png": {
+      "size": 949,
+      "sha256": "bbb9f15cb70bec04fe9d48ccbbfb1602bc07c672b7cecd8c52101f0a7144a6df"
+    },
+    "static/assets/characters/gear_h3/male0_knight2.png": {
+      "size": 68688,
+      "sha256": "d6638113921839252fb99e53cdb3294f0c947266fe890d831a0b56a8544273e1"
+    },
+    "static/assets/characters/gear_h3/male0_knight3.png": {
+      "size": 72052,
+      "sha256": "12be659e5c0206a757f488bec8723d4f0d9757c645877b7a787722f4700d0d43"
+    },
+    "static/assets/characters/gear_h3/male0_knight4.png": {
+      "size": 713,
+      "sha256": "09c40e27daeb1b018b7a10812a1f8b509b1df5ad13fee421650467b93b6cddda"
+    },
+    "static/assets/characters/gear_h3/male0_ranger0.png": {
+      "size": 1276,
+      "sha256": "6497cdca5df60f3572aa883373397d790f9c71959b36fd1dec19233d4081752c"
+    },
+    "static/assets/characters/gear_h3/male0_ranger1.png": {
+      "size": 948,
+      "sha256": "066efbd60b68bb4901fda3d9cc783cef81cf9ef0c090a5bffbcd10d93a3b35ab"
+    },
+    "static/assets/characters/gear_h3/male0_ranger2.png": {
+      "size": 59512,
+      "sha256": "d937d01635395e2b8293ebca9fb8597379e1e6ba5553ecb486c26bf21f14d6ed"
+    },
+    "static/assets/characters/gear_h3/male0_ranger3.png": {
+      "size": 67536,
+      "sha256": "de84f9f7dcf87d5a0a8565dbe35e52fb241ffdd8352051b7a00cd28854a13757"
+    },
+    "static/assets/characters/gear_h3/male0_ranger4.png": {
+      "size": 712,
+      "sha256": "0ddccce69ee0ca5b53882cc3af7bfd9327ebeb7ea8bbd6fd62bed07ee6a7b516"
+    },
+    "static/assets/characters/gear_h3/male0_sword.png": {
+      "size": 915,
+      "sha256": "f47702b1929750fd9637c8c8a49a779790013198888a06b36ee27378e5bbf146"
+    },
+    "static/assets/characters/gear_h3/male0_vest.png": {
+      "size": 63093,
+      "sha256": "5f088b7d76f7dbdd93e20f55be97d408164228a79bed4cf5940d60cb44c0815d"
+    },
+    "static/assets/characters/gear_h3/male1_arcanist0.png": {
+      "size": 1293,
+      "sha256": "d04286fc132ef136a22f78b354c6f2044c28a15bff6c57766d5a8a392f67b6f8"
+    },
+    "static/assets/characters/gear_h3/male1_arcanist1.png": {
+      "size": 899,
+      "sha256": "d72b07c11fd744bfb1041a33767bb67d1b82b423e0ec0ef0e18cbce5741bb3b5"
+    },
+    "static/assets/characters/gear_h3/male1_arcanist2.png": {
+      "size": 58913,
+      "sha256": "2ec96aeadd3ff0bd36bc46c14df23a44c524e2a440bce06ed6a4d9a8e51ec190"
+    },
+    "static/assets/characters/gear_h3/male1_arcanist3.png": {
+      "size": 71349,
+      "sha256": "4f2b17a93710ea1a98fbd0627f2fca94766defe23570e481f0b03cbe2cf601d9"
+    },
+    "static/assets/characters/gear_h3/male1_arcanist4.png": {
+      "size": 782,
+      "sha256": "76ea4ba7f19579523dcda690cb161aef4b086cd63f92a2ff9c1cef319def406d"
+    },
+    "static/assets/characters/gear_h3/male1_elementalist0.png": {
+      "size": 1395,
+      "sha256": "0edd686b5955735859783dba58795e2c5ce3ff9a1d72655f25d9f0b734374427"
+    },
+    "static/assets/characters/gear_h3/male1_elementalist1.png": {
+      "size": 822,
+      "sha256": "13f35e8401ec60d3972296a2ec2624f25876a22589026dfac5a5c47a716803aa"
+    },
+    "static/assets/characters/gear_h3/male1_elementalist2.png": {
+      "size": 53625,
+      "sha256": "6a9dcf34059b6a6eb018576c25fa21d473e66052f8e3f00f6844bcccb7165405"
+    },
+    "static/assets/characters/gear_h3/male1_elementalist3.png": {
+      "size": 66746,
+      "sha256": "ab2c16d04248c570682a0f9f1ebd459ad5e4f0ec0f4edaa1144ed1f6c537e839"
+    },
+    "static/assets/characters/gear_h3/male1_elementalist4.png": {
+      "size": 710,
+      "sha256": "a6ebf2ac6003af3490bef81a78e8427cc44aef1235618c5df472fd43618352bf"
+    },
+    "static/assets/characters/gear_h3/male1_knight0.png": {
+      "size": 985,
+      "sha256": "1f98239b98b9ec05c5d35e15a3274ff96d445172b46b0d08c8abdb0ecb72039a"
+    },
+    "static/assets/characters/gear_h3/male1_knight1.png": {
+      "size": 949,
+      "sha256": "bbb9f15cb70bec04fe9d48ccbbfb1602bc07c672b7cecd8c52101f0a7144a6df"
+    },
+    "static/assets/characters/gear_h3/male1_knight2.png": {
+      "size": 68580,
+      "sha256": "c8cc909328bf9cc8af03f52f377744b526aaad49c6fc6e161c02152e1c196307"
+    },
+    "static/assets/characters/gear_h3/male1_knight3.png": {
+      "size": 71521,
+      "sha256": "b4323fc3a490c6e0bbe26273a13ddf6f26c5f4ca0215785e2b3c3da2bd5259ec"
+    },
+    "static/assets/characters/gear_h3/male1_knight4.png": {
+      "size": 713,
+      "sha256": "9fc32c1be4b2d349d24a10ce53dbb8a6dac059a0fcdb0020873c4feffa0e84f6"
+    },
+    "static/assets/characters/gear_h3/male1_ranger0.png": {
+      "size": 1276,
+      "sha256": "47c093125d0bff998df5bd5ac2dcb373c6622ca9dc2bbafaa44c1e5003029dc5"
+    },
+    "static/assets/characters/gear_h3/male1_ranger1.png": {
+      "size": 948,
+      "sha256": "066efbd60b68bb4901fda3d9cc783cef81cf9ef0c090a5bffbcd10d93a3b35ab"
+    },
+    "static/assets/characters/gear_h3/male1_ranger2.png": {
+      "size": 59539,
+      "sha256": "c8e0a6be5acf7e89765373c6486dad45f9aedf60d9b877a024f81de1964ab726"
+    },
+    "static/assets/characters/gear_h3/male1_ranger3.png": {
+      "size": 67004,
+      "sha256": "ce27c7a51a6eeb7b1ea1de5754ac49faee9044f0de9b280edc5691efcb3fb8e1"
+    },
+    "static/assets/characters/gear_h3/male1_ranger4.png": {
+      "size": 712,
+      "sha256": "3b945dfa1948e021ef691fc28405bad393ebd8a106833d40c2e70fc946c81e4d"
+    },
+    "static/assets/characters/gear_h3/male1_sword.png": {
+      "size": 915,
+      "sha256": "69c710919478c843ae758455edb56d48398055067cda890ba557428d88a94af6"
+    },
+    "static/assets/characters/gear_h3/male1_vest.png": {
+      "size": 62727,
+      "sha256": "2f51fd02ff78b137a2b4f94321f293bdb65988454ed4012ad32d516ea2d8d0bb"
+    },
+    "static/assets/characters/gear_h3/male2_arcanist0.png": {
+      "size": 1293,
+      "sha256": "d04286fc132ef136a22f78b354c6f2044c28a15bff6c57766d5a8a392f67b6f8"
+    },
+    "static/assets/characters/gear_h3/male2_arcanist1.png": {
+      "size": 899,
+      "sha256": "6c5d5fd484295321c3ba82934e100518991dab237cb12c10915c6ffafe5986a5"
+    },
+    "static/assets/characters/gear_h3/male2_arcanist2.png": {
+      "size": 62754,
+      "sha256": "f2efb91fddbed24e21f2a7ed4fae5b2f28b154df8b491b8444a2d58a45623411"
+    },
+    "static/assets/characters/gear_h3/male2_arcanist3.png": {
+      "size": 73899,
+      "sha256": "c03bc08f81d6b2329934649e42eebeaa9e3bb39be01c6a0a834f11531005f77e"
+    },
+    "static/assets/characters/gear_h3/male2_arcanist4.png": {
+      "size": 782,
+      "sha256": "76ea4ba7f19579523dcda690cb161aef4b086cd63f92a2ff9c1cef319def406d"
+    },
+    "static/assets/characters/gear_h3/male2_elementalist0.png": {
+      "size": 1395,
+      "sha256": "0edd686b5955735859783dba58795e2c5ce3ff9a1d72655f25d9f0b734374427"
+    },
+    "static/assets/characters/gear_h3/male2_elementalist1.png": {
+      "size": 822,
+      "sha256": "cdb802176778863d4d076af0900d5855c69fc4bcf4d371f10c79091b9be48679"
+    },
+    "static/assets/characters/gear_h3/male2_elementalist2.png": {
+      "size": 57417,
+      "sha256": "4c19365904cda6b339249484ffa83a648aa4990eb75d20556a4cea2b47af3190"
+    },
+    "static/assets/characters/gear_h3/male2_elementalist3.png": {
+      "size": 68972,
+      "sha256": "33a3a6f1f947c811a42a47416accd25ded684483de3833b79d66cf9f37077634"
+    },
+    "static/assets/characters/gear_h3/male2_elementalist4.png": {
+      "size": 710,
+      "sha256": "ca78a4f495153832ecb554f5590e03039d88f482efccf5d0ae6739798a6c8638"
+    },
+    "static/assets/characters/gear_h3/male2_knight0.png": {
+      "size": 985,
+      "sha256": "1f98239b98b9ec05c5d35e15a3274ff96d445172b46b0d08c8abdb0ecb72039a"
+    },
+    "static/assets/characters/gear_h3/male2_knight1.png": {
+      "size": 949,
+      "sha256": "a7cb4d4cd2a6604b5f93009551922cfd7dd952d2222d712f6d2523cb5dfa6d0a"
+    },
+    "static/assets/characters/gear_h3/male2_knight2.png": {
+      "size": 72290,
+      "sha256": "804962457de91162c9d378b965829594f0ee8990bb4665deac3b9de9b2c2deee"
+    },
+    "static/assets/characters/gear_h3/male2_knight3.png": {
+      "size": 74354,
+      "sha256": "5ab2a3344305462b936f2fbe8f1d4a0fd488819d807539894afda49b23ee8eb6"
+    },
+    "static/assets/characters/gear_h3/male2_knight4.png": {
+      "size": 713,
+      "sha256": "b9aa9d84f8a6a1bfd88ff418dad429d1aa4a916df1223a7751acde67facecdf6"
+    },
+    "static/assets/characters/gear_h3/male2_ranger0.png": {
+      "size": 1276,
+      "sha256": "47c093125d0bff998df5bd5ac2dcb373c6622ca9dc2bbafaa44c1e5003029dc5"
+    },
+    "static/assets/characters/gear_h3/male2_ranger1.png": {
+      "size": 948,
+      "sha256": "0cbbff41519967966caa80f4e963fd090c4c1a7e9bd7b0dbaafcef5c4ca4806c"
+    },
+    "static/assets/characters/gear_h3/male2_ranger2.png": {
+      "size": 63139,
+      "sha256": "4bea187c3e7dc92375c2abe63755706cc6494693674b92adf5e2ad99dcbd8a42"
+    },
+    "static/assets/characters/gear_h3/male2_ranger3.png": {
+      "size": 69644,
+      "sha256": "aaa3b9fc58d6b41e3b945f80b071760a80c81c708a2744de0935aa80ba2a7d9f"
+    },
+    "static/assets/characters/gear_h3/male2_ranger4.png": {
+      "size": 712,
+      "sha256": "3b945dfa1948e021ef691fc28405bad393ebd8a106833d40c2e70fc946c81e4d"
+    },
+    "static/assets/characters/gear_h3/male2_sword.png": {
+      "size": 915,
+      "sha256": "69c710919478c843ae758455edb56d48398055067cda890ba557428d88a94af6"
+    },
+    "static/assets/characters/gear_h3/male2_vest.png": {
+      "size": 66136,
+      "sha256": "1cf5dc068358d25b6abfdfb9e15169baeff1e93155860f006ee2b66d4a60d205"
+    },
+    "static/assets/characters/gear_h3/male3_arcanist0.png": {
+      "size": 1293,
+      "sha256": "e98ef69f15a60eca407a52461b6e20714320ade60e81e24613b66c1405cfa4ff"
+    },
+    "static/assets/characters/gear_h3/male3_arcanist1.png": {
+      "size": 899,
+      "sha256": "31c6e8c3cf42bf9d32c70e64039a9b37734ba010c0348507fc3a54c7b1a94f57"
+    },
+    "static/assets/characters/gear_h3/male3_arcanist2.png": {
+      "size": 61091,
+      "sha256": "66fb74d8945b73843cb8aae095b50dfa08a3a0ac46ed035dbd5ea81ad28e9ff0"
+    },
+    "static/assets/characters/gear_h3/male3_arcanist3.png": {
+      "size": 73661,
+      "sha256": "8dd9a25f3b712d326eaa085845ed4ce8318710970dd2289bbc485d173ee475fe"
+    },
+    "static/assets/characters/gear_h3/male3_arcanist4.png": {
+      "size": 780,
+      "sha256": "b85d37a3be54d4b92eb7d4c26da87b255096c4633cc00a9f4f79afa89aed8edb"
+    },
+    "static/assets/characters/gear_h3/male3_elementalist0.png": {
+      "size": 1395,
+      "sha256": "7ce63c8fa1abfad7d63f78e8c186a48b88acb78b6d2ffb8378e68b821680ca3e"
+    },
+    "static/assets/characters/gear_h3/male3_elementalist1.png": {
+      "size": 821,
+      "sha256": "133b466166b79b06a7ec7879a15d2983f60cf7bdc3f8341c83c2cc52306b29c1"
+    },
+    "static/assets/characters/gear_h3/male3_elementalist2.png": {
+      "size": 56044,
+      "sha256": "dc81feae4fbb6deb459cd7472beb5b471c280f83790e13d14d280ac0f9cce677"
+    },
+    "static/assets/characters/gear_h3/male3_elementalist3.png": {
+      "size": 69209,
+      "sha256": "80bd045ad89f6f64461a20bafd393e60e8633e5b35da2a2931b66046c03b76e3"
+    },
+    "static/assets/characters/gear_h3/male3_elementalist4.png": {
+      "size": 710,
+      "sha256": "da11b4ea9788bbff83506ebec2f402771a4524e521c75c1f932b35f28608d55c"
+    },
+    "static/assets/characters/gear_h3/male3_knight0.png": {
+      "size": 985,
+      "sha256": "fae70e5985027b7f5e3f3c1d923e070d80001df387992d865965fa16f6b037fd"
+    },
+    "static/assets/characters/gear_h3/male3_knight1.png": {
+      "size": 949,
+      "sha256": "6c213cfe60adc1876484f9641b54ef477325c43ec41edc08fd7ddc2565b697a0"
+    },
+    "static/assets/characters/gear_h3/male3_knight2.png": {
+      "size": 70607,
+      "sha256": "5d36eb4cdb108682abe34f273a8bacdd5988448fa933c49e7d9affd96405f499"
+    },
+    "static/assets/characters/gear_h3/male3_knight3.png": {
+      "size": 74299,
+      "sha256": "6691ae001b8cd7b0307ce6c4fd60288398e85c42f666feeae3d6d10476559204"
+    },
+    "static/assets/characters/gear_h3/male3_knight4.png": {
+      "size": 713,
+      "sha256": "ace2b8e6eb05107aadcc4192340630dc8165fbf4d4bdbea8b4e19ebd59fa8772"
+    },
+    "static/assets/characters/gear_h3/male3_ranger0.png": {
+      "size": 1275,
+      "sha256": "b9750f4d0dec06412c35340fd143eb5ad2c0b724620eb0b9c75517c7f498e4df"
+    },
+    "static/assets/characters/gear_h3/male3_ranger1.png": {
+      "size": 948,
+      "sha256": "e5ef46fc340ef4ee42f4c79442c420d10328ff280ad5b4f4d25c27726e412fab"
+    },
+    "static/assets/characters/gear_h3/male3_ranger2.png": {
+      "size": 61514,
+      "sha256": "481162b832be74c4afa59258317c7fd7017b545d36df8789cf08d7fc76f6350e"
+    },
+    "static/assets/characters/gear_h3/male3_ranger3.png": {
+      "size": 69760,
+      "sha256": "34793b4338a13d3c3817a65c4715678e8ce47055231c4aee5879cde8f24ea9f5"
+    },
+    "static/assets/characters/gear_h3/male3_ranger4.png": {
+      "size": 712,
+      "sha256": "f37cbbb1bf088874fa0777c8b9e5574a8c6a20a3505c80d8e92d389fa55c5462"
+    },
+    "static/assets/characters/gear_h3/male3_sword.png": {
+      "size": 915,
+      "sha256": "22e5e3cec95238dab60c40026604d0d5c0a1d3100d5ed0ce8ca3b452cc0863ad"
+    },
+    "static/assets/characters/gear_h3/male3_vest.png": {
+      "size": 64668,
+      "sha256": "82bcad2a5d2141d80fd91b56d4cf17ac2db79376c39fd4da9f24b72761ca988e"
+    },
+    "static/assets/characters/gear_h3/male4_arcanist0.png": {
+      "size": 1293,
+      "sha256": "1d8ecf4a9446dc2dbc185084122f1630c84750e789ce4185259a85875f91b457"
+    },
+    "static/assets/characters/gear_h3/male4_arcanist1.png": {
+      "size": 898,
+      "sha256": "c51b8497c3753f12b9f0851181d978d0c673f43298a468a56c995465a1e59f81"
+    },
+    "static/assets/characters/gear_h3/male4_arcanist2.png": {
+      "size": 59407,
+      "sha256": "c290231f21c7f45e362a4241c8270fa4f0eeb9881fde24ef4b17862a2827caab"
+    },
+    "static/assets/characters/gear_h3/male4_arcanist3.png": {
+      "size": 71990,
+      "sha256": "b049de444259f9b9d77c237011121d84639e66be980a93460b86215138b2613d"
+    },
+    "static/assets/characters/gear_h3/male4_arcanist4.png": {
+      "size": 780,
+      "sha256": "e0010a453ccafed5a10778db0e8acee5805fc8c6f6d36b2084463c164a699fba"
+    },
+    "static/assets/characters/gear_h3/male4_elementalist0.png": {
+      "size": 1395,
+      "sha256": "6f97e7bc1e151cfb871fcfedb1d2467d9977411b325254b99a6e007f25a78718"
+    },
+    "static/assets/characters/gear_h3/male4_elementalist1.png": {
+      "size": 821,
+      "sha256": "76cf4ff158b5dcf75cf06ca556d51978b6d741ca3deb0e0b49babee941501908"
+    },
+    "static/assets/characters/gear_h3/male4_elementalist2.png": {
+      "size": 54200,
+      "sha256": "f321b617aef8353c96eeee52d7b9a8ae060345d21c6e481e6bf4f1ca6ff9f23d"
+    },
+    "static/assets/characters/gear_h3/male4_elementalist3.png": {
+      "size": 67034,
+      "sha256": "ebc6da9bca550af03cbf3871dfaf04ab31f9888c77be5e3291206d27281e8d84"
+    },
+    "static/assets/characters/gear_h3/male4_elementalist4.png": {
+      "size": 710,
+      "sha256": "2b78442c406638c2f4ee8788a27878365b4316014235aab913660f2f691074b2"
+    },
+    "static/assets/characters/gear_h3/male4_knight0.png": {
+      "size": 985,
+      "sha256": "14f0001e3ecef5f9fddf983c37851e078da568b8fee63312c325667c523e17cc"
+    },
+    "static/assets/characters/gear_h3/male4_knight1.png": {
+      "size": 949,
+      "sha256": "0be9c88c062c9be4232e61f69bec5b20381cb0dbf1115f8a0e1d6ee3d7b64acb"
+    },
+    "static/assets/characters/gear_h3/male4_knight2.png": {
+      "size": 68506,
+      "sha256": "282e058effe46395ba4dcdcd802d6857728eef30dedcdb4a3ebe66962b9b33a7"
+    },
+    "static/assets/characters/gear_h3/male4_knight3.png": {
+      "size": 71740,
+      "sha256": "5ec73a49b4030df0ade450eb7ea0ae285794dc70764ce72a441ce8c1ea5ff75d"
+    },
+    "static/assets/characters/gear_h3/male4_knight4.png": {
+      "size": 713,
+      "sha256": "5d19700f99089d393b2cb2043a83d9a8c53b48fbebfcfb431242ecabf2c4e15e"
+    },
+    "static/assets/characters/gear_h3/male4_ranger0.png": {
+      "size": 1276,
+      "sha256": "722df1ae9afb16b5f296cfb222d7c26c21cadbb743e75da4cabf8bbc7075a877"
+    },
+    "static/assets/characters/gear_h3/male4_ranger1.png": {
+      "size": 948,
+      "sha256": "72585af96e1ec775fc3db1960e55b7fa829675339d69581a12bbf1e678d37370"
+    },
+    "static/assets/characters/gear_h3/male4_ranger2.png": {
+      "size": 60033,
+      "sha256": "ac6fcb8ef548e3318eefa6fdbb7304a3ac3e4943b468245f7c04f4f3c550c307"
+    },
+    "static/assets/characters/gear_h3/male4_ranger3.png": {
+      "size": 67766,
+      "sha256": "9176926d175797e764236ed8aed2af76340924ad1c3bf1d53e50f43676db8b72"
+    },
+    "static/assets/characters/gear_h3/male4_ranger4.png": {
+      "size": 711,
+      "sha256": "742d53f8d1fe21f492e41586f67f381b858baf4e560cd94bba79c2bfab46752e"
+    },
+    "static/assets/characters/gear_h3/male4_sword.png": {
+      "size": 915,
+      "sha256": "c7f053571fd6f2ae25d72eae5ad2c696194c0ab458333d00220097687f56fb07"
+    },
+    "static/assets/characters/gear_h3/male4_vest.png": {
+      "size": 62817,
+      "sha256": "90d434b00d4fa0706ec074010488bfa8e44b73ac8aee753b1121f55d186aa297"
+    },
+    "static/assets/characters/gear_h3/male5_arcanist0.png": {
+      "size": 1293,
+      "sha256": "23bc0f3b3d2d67993dd845563985c401450533d15ae99da48a86e5b884a880a5"
+    },
+    "static/assets/characters/gear_h3/male5_arcanist1.png": {
+      "size": 899,
+      "sha256": "6c5d5fd484295321c3ba82934e100518991dab237cb12c10915c6ffafe5986a5"
+    },
+    "static/assets/characters/gear_h3/male5_arcanist2.png": {
+      "size": 54617,
+      "sha256": "7e21ec51c823bfe11cc57e78a737a33e9c0f092eb2fa459b3a911fac576c9f0c"
+    },
+    "static/assets/characters/gear_h3/male5_arcanist3.png": {
+      "size": 66595,
+      "sha256": "745eac5fbcbc0f21110e45be73e7e48d462469f91e56c8654e2d9ce356af23f0"
+    },
+    "static/assets/characters/gear_h3/male5_arcanist4.png": {
+      "size": 778,
+      "sha256": "d08db4887f625913e18c50f0224f9b5fde8d8ba29531e5b51736caf7c4a475fd"
+    },
+    "static/assets/characters/gear_h3/male5_elementalist0.png": {
+      "size": 1395,
+      "sha256": "f452531f593e39444f80c34e1b9ed38581b76f99347d700aa69f8e7e4b3582df"
+    },
+    "static/assets/characters/gear_h3/male5_elementalist1.png": {
+      "size": 822,
+      "sha256": "cdb802176778863d4d076af0900d5855c69fc4bcf4d371f10c79091b9be48679"
+    },
+    "static/assets/characters/gear_h3/male5_elementalist2.png": {
+      "size": 49883,
+      "sha256": "e36d93f7c1333f1128cb31933f7a6faaaa9e43278ea76dabacfa834ef32f6328"
+    },
+    "static/assets/characters/gear_h3/male5_elementalist3.png": {
+      "size": 62207,
+      "sha256": "9bd8cc3e90c829cc7228f968c4fd9c5478e9063c4f917d4d7741525b867697f9"
+    },
+    "static/assets/characters/gear_h3/male5_elementalist4.png": {
+      "size": 710,
+      "sha256": "4c4bd54261ba983c703981b1d85706355ae3754d27bb2d4c3ce875ded88225f3"
+    },
+    "static/assets/characters/gear_h3/male5_knight0.png": {
+      "size": 985,
+      "sha256": "2cd3c372b5ad16a78e91c561c0a68b5966b36504dbe35ebc47dcff710e98f7f6"
+    },
+    "static/assets/characters/gear_h3/male5_knight1.png": {
+      "size": 949,
+      "sha256": "a7cb4d4cd2a6604b5f93009551922cfd7dd952d2222d712f6d2523cb5dfa6d0a"
+    },
+    "static/assets/characters/gear_h3/male5_knight2.png": {
+      "size": 63856,
+      "sha256": "e6374aea0a55d5b0f190ea40dcbeb111a33b14e83c98e974308976392240ac83"
+    },
+    "static/assets/characters/gear_h3/male5_knight3.png": {
+      "size": 66436,
+      "sha256": "e4eaa9f638a8bb7b1c3d07df309c4780c486e5a4605cde12305d97d6b5f81ff8"
+    },
+    "static/assets/characters/gear_h3/male5_knight4.png": {
+      "size": 713,
+      "sha256": "0114f66842cc22e09f3a27cd1145e04d1c8e21f4f5dce4fc7337bc16f5ec7aac"
+    },
+    "static/assets/characters/gear_h3/male5_ranger0.png": {
+      "size": 1276,
+      "sha256": "6497cdca5df60f3572aa883373397d790f9c71959b36fd1dec19233d4081752c"
+    },
+    "static/assets/characters/gear_h3/male5_ranger1.png": {
+      "size": 948,
+      "sha256": "0cbbff41519967966caa80f4e963fd090c4c1a7e9bd7b0dbaafcef5c4ca4806c"
+    },
+    "static/assets/characters/gear_h3/male5_ranger2.png": {
+      "size": 55518,
+      "sha256": "32386b4e7199d2524f1510f918dce0bf5d17d301459766182f1b9348452cfcc0"
+    },
+    "static/assets/characters/gear_h3/male5_ranger3.png": {
+      "size": 62639,
+      "sha256": "3fa219b41de739991444a7ad264869744e14634cf3f87941128bba53b3cb9c7a"
+    },
+    "static/assets/characters/gear_h3/male5_ranger4.png": {
+      "size": 712,
+      "sha256": "0ddccce69ee0ca5b53882cc3af7bfd9327ebeb7ea8bbd6fd62bed07ee6a7b516"
+    },
+    "static/assets/characters/gear_h3/male5_sword.png": {
+      "size": 915,
+      "sha256": "f47702b1929750fd9637c8c8a49a779790013198888a06b36ee27378e5bbf146"
+    },
+    "static/assets/characters/gear_h3/male5_vest.png": {
+      "size": 58875,
+      "sha256": "68103ca5e9bb684f6963c3a997e7e8338f50c0b3a52890b98768a72f0650c6e4"
+    },
+    "static/assets/characters/hair_back/bob_34313c.png": {
+      "size": 1091,
+      "sha256": "6b96f89863659a30e7514150c4250609d9ef39cdccd4da8bfa30734d0664fdee"
+    },
+    "static/assets/characters/hair_back/bob_694634.png": {
+      "size": 1100,
+      "sha256": "815ff5cd07c257b298c13a7bacfd6694986cde66eeefbc091d54ee1eddcdb38d"
+    },
+    "static/assets/characters/hair_back/bob_dddce4.png": {
+      "size": 1091,
+      "sha256": "d51e1fdd8e818ee1a285fcac1067abd63e51e435b1edb8f0d8c379a75e1fe419"
+    },
+    "static/assets/characters/hair_back/bob_e5ce86.png": {
+      "size": 1099,
+      "sha256": "0910dbbb54a690812fb1f92f21ffc2a4cd0f7fb46ada66473658b61a54d3be98"
+    },
+    "static/assets/characters/hair_back/long_34313c.png": {
+      "size": 1330,
+      "sha256": "2b93844d7eeb85c12b67817540a22d21c75737f99988a0d5c17e78f02cd95c88"
+    },
+    "static/assets/characters/hair_back/long_694634.png": {
+      "size": 1339,
+      "sha256": "87a82aefabadecf6386644f940cea8a838c7c2aead310d46b9c0f366421166e9"
+    },
+    "static/assets/characters/hair_back/long_dddce4.png": {
+      "size": 1330,
+      "sha256": "2cbdf8565583012f729b684794ec610e36f5e4cf74dc14739e796587abcb377f"
+    },
+    "static/assets/characters/hair_back/long_e5ce86.png": {
+      "size": 1339,
+      "sha256": "6ba2ec5b7b6bf40892c7923b1800c0cc38753e1106b5aac1a1fad35e6e64f31b"
+    },
+    "static/assets/characters/hair_back/short_34313c.png": {
+      "size": 1024,
+      "sha256": "a6b27e031363c23a3f8a2e5c82095e1d4dfa28250a95f8f3e1ecd523f3181d0a"
+    },
+    "static/assets/characters/hair_back/short_694634.png": {
+      "size": 1037,
+      "sha256": "e87c5dc7c77644fad7b9c63303f06daeb1b4ee5b969156182c8b3189a8795a3c"
+    },
+    "static/assets/characters/hair_back/short_dddce4.png": {
+      "size": 1047,
+      "sha256": "5dfdd7ea1afd4c4d2ba28131b1a3469f12a073fb0dd62fb361fd19be5a8411a7"
+    },
+    "static/assets/characters/hair_back/short_e5ce86.png": {
+      "size": 1031,
+      "sha256": "1040980b883509d9ea3a5ea61701ef064b5faf12cbed20154cf71ebae135730f"
+    },
+    "static/assets/characters/hair_front/bob_34313c.png": {
+      "size": 1220,
+      "sha256": "908655d168b4115b870910551e1fca61cb375d6014183516795d69eb94394e92"
+    },
+    "static/assets/characters/hair_front/bob_694634.png": {
+      "size": 1226,
+      "sha256": "256c75e6044fb4d5b2c9b6684e2bc28a33b01aa19356b0c9e9a0b96e7c7e4e27"
+    },
+    "static/assets/characters/hair_front/bob_dddce4.png": {
+      "size": 1216,
+      "sha256": "3511f6c7e0ed848c8ff58f03652af27b514359fcfb5f16658e2e3c0b00a93b13"
+    },
+    "static/assets/characters/hair_front/bob_e5ce86.png": {
+      "size": 1227,
+      "sha256": "3644d3f43624942dc7e850ef2b7a7fb43241e31695369e7f56094732a4bf5752"
+    },
+    "static/assets/characters/hair_front/long_34313c.png": {
+      "size": 1314,
+      "sha256": "1b57d3a183da962cae0f2faf9eca1dfcd1e4d79a55bd3e8efd38aa9a5965f41c"
+    },
+    "static/assets/characters/hair_front/long_694634.png": {
+      "size": 1321,
+      "sha256": "ab0c2d758799c65c6c99b2cc53e0ad500a143da1e7516e5c1cc268d45276a7a5"
+    },
+    "static/assets/characters/hair_front/long_dddce4.png": {
+      "size": 1311,
+      "sha256": "e5171195e01a82a9d2bde27b3c702876f1e0d69b5e7e54256cff2ad06a4bee42"
+    },
+    "static/assets/characters/hair_front/long_e5ce86.png": {
+      "size": 1323,
+      "sha256": "a980fab3a8b2cb6e84cd6a3f0742556357eb0f9377ec0a9cdf42b374a54c51fd"
+    },
+    "static/assets/characters/hair_front/short_34313c.png": {
+      "size": 1006,
+      "sha256": "6690e294329f296f28bcf3b937b0f2119ec8db1ba7da05c4be2a600f001a731e"
+    },
+    "static/assets/characters/hair_front/short_694634.png": {
+      "size": 1008,
+      "sha256": "ea44a27de02c4bc3f55270a476b07c1ab2e0959fea43a1710c8653d07b1b80a0"
+    },
+    "static/assets/characters/hair_front/short_dddce4.png": {
+      "size": 999,
+      "sha256": "ca7942feab7d968dae4b773b7525fd4c1370883599506ca078e858d6047a3844"
+    },
+    "static/assets/characters/hair_front/short_e5ce86.png": {
+      "size": 1009,
+      "sha256": "0220425f9d248eb415dd90cb3ea66347ff87431ab8fcefab8212420549944d6d"
+    },
+    "static/assets/characters/illustrations/art1.png": {
+      "size": 303052,
+      "sha256": "37c37a2d6c3c6c01838a48d996eb600006e373a390a6752eac2f801f91160648"
+    },
+    "static/assets/characters/illustrations/art2.png": {
+      "size": 252826,
+      "sha256": "cfd03e3c1e2d1173dd2e3655365b9033586d4f136b9a2e6d4f9a0a45b9d3aa56"
+    },
+    "static/assets/characters/illustrations/art3.png": {
+      "size": 268034,
+      "sha256": "93f22b23a38c0ae1164261e00203c59e485851fa0c2d21cbfa3de5b01bffab84"
+    },
+    "static/assets/characters/illustrations/art4.png": {
+      "size": 247846,
+      "sha256": "f360d29d2ad4fe0d12a7832e774977117722b37e595b0615dc266f3e611b7342"
+    },
+    "static/assets/characters/illustrations/art5.png": {
+      "size": 280943,
+      "sha256": "570a81e5d9d77c9c913396ffe5984759f6398d1d3d7ba4c613f4842e8d6c12bd"
+    },
+    "static/assets/characters/illustrations/art6.png": {
+      "size": 280313,
+      "sha256": "f90f37cc7be4fa5172ce056ae56a1e024ebf5d5894c6b9ae81cd0e1f47992d0b"
+    },
+    "static/assets/characters/live/female0_344b69.png": {
+      "size": 106940,
+      "sha256": "13641d9da486277ece1177d0335ce56b4921b3dc2ddd422fb51b1392cc558e7f"
+    },
+    "static/assets/characters/live/female0_53734e.png": {
+      "size": 107517,
+      "sha256": "9fabbfc7c4af6ff8b881bc75f1834436795f9f60cfe5abe0b09c1db4f8f05c69"
+    },
+    "static/assets/characters/live/female0_71618f.png": {
+      "size": 106963,
+      "sha256": "a81b772930a9301e3165f3d5fb8293092bd06cdf8e03a02258eed2b0cbbfa258"
+    },
+    "static/assets/characters/live/female0_934e4c.png": {
+      "size": 106625,
+      "sha256": "4f690571439b069a02f696ffe4da7afb68bc9a5f873b91fd14819aa131db5b5f"
+    },
+    "static/assets/characters/live/female0_a58b54.png": {
+      "size": 106660,
+      "sha256": "41216e6afa9a044b6511d899adc9238e2a7ad23f5d598b3a3e31dd5b6d1c0b24"
+    },
+    "static/assets/characters/live/female1_344b69.png": {
+      "size": 105539,
+      "sha256": "3bebeffc4b8581bebd8937b14945dd838119e88b05f7c2192a7bbd108aef868f"
+    },
+    "static/assets/characters/live/female1_53734e.png": {
+      "size": 106107,
+      "sha256": "46d6b54ac58da19d2b8ba530b701428f3145ca70920f8314d071aef654ea33d6"
+    },
+    "static/assets/characters/live/female1_71618f.png": {
+      "size": 105545,
+      "sha256": "0130c68423675a37d277c027616220518f301e51ed49c352a8ebb0139359d18b"
+    },
+    "static/assets/characters/live/female1_934e4c.png": {
+      "size": 105271,
+      "sha256": "53d521eb3efbf0283c5749bf7bcadfdfd39413bafe123bd07685844af5a8c56b"
+    },
+    "static/assets/characters/live/female1_a58b54.png": {
+      "size": 105281,
+      "sha256": "f5b13f57e28c4274a29e5cd31173cdbd28101bb534f887e1d0ab4b81861b3221"
+    },
+    "static/assets/characters/live/female2_344b69.png": {
+      "size": 101629,
+      "sha256": "e362210e72fb02a0254dc191fbcaf2f47a1bab60e7e6b0ce5f83eda919ef6b51"
+    },
+    "static/assets/characters/live/female2_53734e.png": {
+      "size": 102170,
+      "sha256": "3acd5c9e7f4d81e8da0787fc873205a0778fe46f99b21db7e038487bb07202f9"
+    },
+    "static/assets/characters/live/female2_71618f.png": {
+      "size": 101570,
+      "sha256": "ebd3e413bdabf2ae4bbc95939c2233eed1d722a1166366d9248d484f9c79fcdd"
+    },
+    "static/assets/characters/live/female2_934e4c.png": {
+      "size": 101443,
+      "sha256": "380cb33fae9dc613cb7b2d62977fbe4eba9b7df8932b0c291c00f2b6a0d1c26f"
+    },
+    "static/assets/characters/live/female2_a58b54.png": {
+      "size": 101477,
+      "sha256": "ef1524fa0e714b6ddff81a2ef54a1575c52bf48ba7d9c0e31fe1a552f766ddce"
+    },
+    "static/assets/characters/live/female3_344b69.png": {
+      "size": 99538,
+      "sha256": "047ad4047940be545f6c5856b0d971581f502e5b0b98d0f57b007330d3056d93"
+    },
+    "static/assets/characters/live/female3_53734e.png": {
+      "size": 100124,
+      "sha256": "92fdfcf9fb858737440b76574eaf90e633a7635abe619664b5125cf772b33d08"
+    },
+    "static/assets/characters/live/female3_71618f.png": {
+      "size": 99587,
+      "sha256": "9c13e724b8efb3d2d31c15b30d397db549055f361013e4a02542096d4b84f030"
+    },
+    "static/assets/characters/live/female3_934e4c.png": {
+      "size": 99281,
+      "sha256": "0fbf6263320f81195083ae0690529aea2fc0b95230b13a28640aca28f23430c9"
+    },
+    "static/assets/characters/live/female3_a58b54.png": {
+      "size": 99365,
+      "sha256": "bce889f6cc8ea6d2e5102e314932017d2219953c9d0e952929ebb6cb06ca83b9"
+    },
+    "static/assets/characters/live/female4_344b69.png": {
+      "size": 92667,
+      "sha256": "d13bef16953ddb990ae2e8e91cf6d0e362185337cc97121b0ca102e9fbf5ab7c"
+    },
+    "static/assets/characters/live/female4_53734e.png": {
+      "size": 93362,
+      "sha256": "58f9fe0cc17624fc0b9fb1dd8a2cd094c7aacdc2dea3a4370a0821abd31dedfc"
+    },
+    "static/assets/characters/live/female4_71618f.png": {
+      "size": 92731,
+      "sha256": "a947b049a45ec3c97a0eb0d26388736527e42bf38355bb0f173fd707242df389"
+    },
+    "static/assets/characters/live/female4_934e4c.png": {
+      "size": 92412,
+      "sha256": "d70258f51cf5f3db35be5e3e7c6ffdae7165a820bede7112128ab8bc36fcba1f"
+    },
+    "static/assets/characters/live/female4_a58b54.png": {
+      "size": 92472,
+      "sha256": "798d698ab7ac126903b4dac6dfedf4332afceda96c584c452c353f7482f9b061"
+    },
+    "static/assets/characters/live/female5_344b69.png": {
+      "size": 98458,
+      "sha256": "d7bd0db00edb9219605d9e02a84090968864f5d3649b3851921a8aaa6e3ae3a0"
+    },
+    "static/assets/characters/live/female5_53734e.png": {
+      "size": 98992,
+      "sha256": "58bbf32a268ef6fce9ef6e937f1034741f89c6c45694aebae4793954c42f38c5"
+    },
+    "static/assets/characters/live/female5_71618f.png": {
+      "size": 98489,
+      "sha256": "25f2aee9a3c8b91f7b6e1c8c8fbe22745c92d6a75beae231a192be4ad7c6b8ca"
+    },
+    "static/assets/characters/live/female5_934e4c.png": {
+      "size": 98167,
+      "sha256": "deb387556c93c52071a36a2061fcc8c548a34612b162fad864c84fe8c5b8d6b7"
+    },
+    "static/assets/characters/live/female5_a58b54.png": {
+      "size": 98305,
+      "sha256": "1267cb1f9a899317c051edd4c598e5d513e5459af2bc2dce65c95216e14b886e"
+    },
+    "static/assets/characters/live/male0_344b69.png": {
+      "size": 97751,
+      "sha256": "cce4f062e506c5c72845a526329870872bbf6415bc773f5a1b28d0a73469d525"
+    },
+    "static/assets/characters/live/male0_53734e.png": {
+      "size": 99281,
+      "sha256": "0d26c248bfcf83730921ea3b8bc583c633f0f8c99341c4ff961c97b282f029a4"
+    },
+    "static/assets/characters/live/male0_71618f.png": {
+      "size": 97682,
+      "sha256": "b68e95d5ff6ba45fc000256c3700bb2de9f497e2a1c54176570aeae96405d047"
+    },
+    "static/assets/characters/live/male0_934e4c.png": {
+      "size": 97447,
+      "sha256": "e42eb36b80dad33c6aed3e05ee4faea51cd7c217064682961e4b08880ae7f155"
+    },
+    "static/assets/characters/live/male0_a58b54.png": {
+      "size": 97354,
+      "sha256": "78af7dc25170394ed2fcfd8e943b3185b4c75ae2a970e390dbfc5885b8f97f8e"
+    },
+    "static/assets/characters/live/male1_344b69.png": {
+      "size": 99879,
+      "sha256": "25ed43e6a21867e2732b7dfc2250eeafd58b1d861ab908fcfaa4e7daf31017dc"
+    },
+    "static/assets/characters/live/male1_53734e.png": {
+      "size": 101350,
+      "sha256": "800cabd34dd60e6ba9044201da84ea1b4c669cff3f185094d7d191287c19c724"
+    },
+    "static/assets/characters/live/male1_71618f.png": {
+      "size": 99854,
+      "sha256": "0b6196861a8831413c462bce2e717eca0a4c9e2f3c8d019713e59a5e8b08d8f9"
+    },
+    "static/assets/characters/live/male1_934e4c.png": {
+      "size": 99636,
+      "sha256": "ad45f79082641b0402989176b1f01c4211a79c4d99e9eb011220de4672a5e118"
+    },
+    "static/assets/characters/live/male1_a58b54.png": {
+      "size": 99558,
+      "sha256": "b4f01e0fc5e75736a2b0eb87ecd8ad2ab257f80c4c5cf82b0db6cb7460628627"
+    },
+    "static/assets/characters/live/male2_344b69.png": {
+      "size": 101828,
+      "sha256": "a6bb0bc20455f6128ca2d72642109c2b887465c915df8fbe2dd00a59d8e13cb3"
+    },
+    "static/assets/characters/live/male2_53734e.png": {
+      "size": 103138,
+      "sha256": "eb5beffa60bab5bba660b90c467c56c16c65c9ee6b8990eb4e78f1b29919383a"
+    },
+    "static/assets/characters/live/male2_71618f.png": {
+      "size": 101863,
+      "sha256": "b6d2eeb8b880792056ddb95b69314c5ba1080848c52ac923d982bcb694cc648a"
+    },
+    "static/assets/characters/live/male2_934e4c.png": {
+      "size": 101545,
+      "sha256": "112f3d62cd7f945005bd1442cfefafda524e0f6a77873f7b35d9da7e94d3d00b"
+    },
+    "static/assets/characters/live/male2_a58b54.png": {
+      "size": 101512,
+      "sha256": "59af57f01226beb8fca58c60e2bf6295f29ecf251912128724c0b80b6383c42f"
+    },
+    "static/assets/characters/live/male3_344b69.png": {
+      "size": 100891,
+      "sha256": "c0504c570de9c935497e9daf4820d79ce01e7c2898d85a175720d887f3c87535"
+    },
+    "static/assets/characters/live/male3_53734e.png": {
+      "size": 102650,
+      "sha256": "57bc58ec1d06971c8b0b708d31dd64b7fa2eb6a72dcc66f46c83a2587100879f"
+    },
+    "static/assets/characters/live/male3_71618f.png": {
+      "size": 100771,
+      "sha256": "2436260c6f32e6cf85656dd1a64acc408d34d3dd18101618be3db5384e948a21"
+    },
+    "static/assets/characters/live/male3_934e4c.png": {
+      "size": 100456,
+      "sha256": "fbbfb028d3d7ab5b2314e87e3f8a17256dbe15119bbca773548cd698e6a3f13e"
+    },
+    "static/assets/characters/live/male3_a58b54.png": {
+      "size": 100494,
+      "sha256": "2226b7c022de6d11afc510c12afd5f9c845ed391d95e50889e2906751e66596c"
+    },
+    "static/assets/characters/live/male4_344b69.png": {
+      "size": 100878,
+      "sha256": "0c8069927fccb248294f973d32b7ff627dfdf9e60667b60a87bad0c260785f0b"
+    },
+    "static/assets/characters/live/male4_53734e.png": {
+      "size": 102539,
+      "sha256": "fdd7e5901533029d4c1ac7f5ab3f1ee9bba116dc441b5d5bcf8bdc4a565a8b1f"
+    },
+    "static/assets/characters/live/male4_71618f.png": {
+      "size": 100840,
+      "sha256": "ead68039d73f8bbfbb74b07b26afea5d6927bee40136b6c7a3a07575050da08e"
+    },
+    "static/assets/characters/live/male4_934e4c.png": {
+      "size": 100570,
+      "sha256": "f145324afb10308aa69c198a4e3769e111c73934f6d48cee5126e50696caa315"
+    },
+    "static/assets/characters/live/male4_a58b54.png": {
+      "size": 100392,
+      "sha256": "42c6c5aacb3c3d6ae5f1912054f2d0e7b5f91a675e6770ccb3019c2748624e3a"
+    },
+    "static/assets/characters/live/male5_344b69.png": {
+      "size": 95469,
+      "sha256": "6aa44b91cd336877d70679097648e812b3f19b9f3044182191153af99dcb1346"
+    },
+    "static/assets/characters/live/male5_53734e.png": {
+      "size": 96771,
+      "sha256": "7b6ec4df4c563b8172f163372e0d021fb5729a8a07d6b7058986786e6a637377"
+    },
+    "static/assets/characters/live/male5_71618f.png": {
+      "size": 95398,
+      "sha256": "97683035e86b5d62d054bf9fdbcd38b4bfebb0428d4861417226850873eef0ee"
+    },
+    "static/assets/characters/live/male5_934e4c.png": {
+      "size": 95173,
+      "sha256": "254a44c1a04d28aaec6505417848707e61ae179a35bb561d58170866597e5e78"
+    },
+    "static/assets/characters/live/male5_a58b54.png": {
+      "size": 95151,
+      "sha256": "05c15cb2e30f50602216dafb46528a5e21391304eefa43d3ea32e133c1825781"
+    },
+    "static/assets/characters/shoes/basic.png": {
+      "size": 579,
+      "sha256": "64e7f438b11cb101477233a7bfc35954f2f4006a6bc6c7f1ff2fd3374a995961"
+    },
+    "static/assets/characters/tops/344b69.png": {
+      "size": 1285,
+      "sha256": "c2edede5715270d67ca4195ce1d3d2c13fff6e00f1b13a4c8656bc51be5dab9b"
+    },
+    "static/assets/characters/tops/53734e.png": {
+      "size": 1296,
+      "sha256": "9ffe23500550b6cc3a8dc898b4296d52ee04c9731f07c10b8ce80f79cc2081b2"
+    },
+    "static/assets/characters/tops/71618f.png": {
+      "size": 1275,
+      "sha256": "ce696adb30df0b9482c9707a28dc69aa362d0c6cd44783812759e14a7de8d22a"
+    },
+    "static/assets/characters/tops/934e4c.png": {
+      "size": 1291,
+      "sha256": "21ddf2316848ee7dbbf5251a0cd356db696f9df910884bc4cf9e3134245e5df1"
+    },
+    "static/assets/characters/tops/a58b54.png": {
+      "size": 1310,
+      "sha256": "cbc078b389d57e3c38c4f72052eee7546327131bedbf8cd12ab965d1bcd27928"
+    },
+    "static/assets/companions/cat.png": {
+      "size": 267492,
+      "sha256": "e9aafb45431c94f3d2f5f494102df29e02a7693f144b75f14a59406221bc44a7"
+    },
+    "static/assets/companions/dog.png": {
+      "size": 277316,
+      "sha256": "758679c422ec4e09c09be226537793363053f618f12e2af066b93a4929bce4d5"
+    },
+    "static/assets/companions/dwarf.png": {
+      "size": 293671,
+      "sha256": "7242cba9a63aaa47c9a7d0617653d45ad6b236b392859cc20cc30da353f7c6af"
+    },
+    "static/assets/companions/slime.png": {
+      "size": 210589,
+      "sha256": "467008fd4d26d2a1cb5cad71b8d8336eea8accf37d3d0bf1357b8970d9e0313d"
+    },
+    "static/assets/endings/confrontation.svg": {
+      "size": 685,
+      "sha256": "0e0a3df026e4589794856aeaabe6e1d6a0b1e0179c9e712e07106ae5e8eef597"
+    },
+    "static/assets/endings/empty.svg": {
+      "size": 919,
+      "sha256": "e243517bc6f662f8da5a0a2314d6d812ab03090931f718cc255ee1d4d5932b22"
+    },
+    "static/assets/endings/empty_epilogue.webp": {
+      "size": 165904,
+      "sha256": "e8e8ee634b2db3945daa83f4d4ce85e3f5bd7bf3e24aed0e366b95fe98af8d31"
+    },
+    "static/assets/endings/empty_main.webp": {
+      "size": 164190,
+      "sha256": "d3ad599b967c7c18e1a220460e67b4d66c14960aef42ac8e7a86d410df4a2555"
+    },
+    "static/assets/endings/home.svg": {
+      "size": 1370,
+      "sha256": "1abf04c906ef8292363a787bc170b09649768dc618ab6a917891bb8fe2ff6e7a"
+    },
+    "static/assets/endings/home_epilogue.webp": {
+      "size": 197858,
+      "sha256": "d31898a863cab59c95f01470ce8e99537353dac529cf48e2c99ff994bf6edaa5"
+    },
+    "static/assets/endings/home_main.webp": {
+      "size": 211832,
+      "sha256": "e3a9286f1761413a7a7e2429e0319e551dde836e3b2bfe7457f422802ca540eb"
+    },
+    "static/assets/endings/leave.svg": {
+      "size": 949,
+      "sha256": "fbc450e83336c2a1cfe9bf5603ab629f9cf58e31ac41b98b695d6a80a0a1d5c1"
+    },
+    "static/assets/endings/leave_epilogue_gate.webp": {
+      "size": 223536,
+      "sha256": "d2a243461a5adbadfd804202cd61e5ade93b3fa68f7cf824ac4442b7f3b3bb50"
+    },
+    "static/assets/endings/leave_epilogue_letters.webp": {
+      "size": 202440,
+      "sha256": "32ea2b864893d09cf8da4696959f0eca47d6b8e347c046809f66fc623a061c19"
+    },
+    "static/assets/endings/leave_main.webp": {
+      "size": 207132,
+      "sha256": "43f3a62495b0551844374f8f68f2a9aa4efde508bde2acfdb8e4b5ee0a036edb"
+    },
+    "static/assets/endings/loop.svg": {
+      "size": 1357,
+      "sha256": "c6e1add88af9b2d0b0bc27dba031320e54ba120bca9f99b0ee84188a502fa87d"
+    },
+    "static/assets/endings/loop_epilogue.webp": {
+      "size": 152678,
+      "sha256": "27cac347ad9c4a2aa504e6a3be4296b1b83b2a1542170da971102846448201c7"
+    },
+    "static/assets/endings/loop_main.webp": {
+      "size": 199128,
+      "sha256": "3194ce896d8de562338a18260d9790410254439628fc6d24c7cfc258e7e3125e"
+    },
+    "static/assets/endings/name.svg": {
+      "size": 1015,
+      "sha256": "3f40553146348a2cfb07af6e67c0f0fcb424ef32fbf7fca8b56c1b68e9db3360"
+    },
+    "static/assets/endings/name_epilogue_hearing.webp": {
+      "size": 209934,
+      "sha256": "b1e8c8ecb053c395fe0c260b238f4af6d370ebed69070d0d048a02d83946881a"
+    },
+    "static/assets/endings/name_epilogue_library.webp": {
+      "size": 203654,
+      "sha256": "ceb0d6521852ca786bd0f00807d1e3fe9cd49d0d06c58a599d8f6ade590ef1ff"
+    },
+    "static/assets/endings/name_main.webp": {
+      "size": 174506,
+      "sha256": "b674116bc6c00b1926b7c002a3fee3674186a1904381789c08956c46be240efb"
+    },
+    "static/assets/endings/release.svg": {
+      "size": 990,
+      "sha256": "1670a3d0c725ed3f9461d1301a895a2f32b5555e6825041376439eb364169bf3"
+    },
+    "static/assets/endings/release_epilogue.webp": {
+      "size": 199920,
+      "sha256": "6575133e5a7443973e4ef7069849a4aef130a9105f7b1b70f84fb951c4c4a7a5"
+    },
+    "static/assets/endings/release_main.webp": {
+      "size": 155244,
+      "sha256": "aba345021d6358ab7f6a845695cc3fd1cb6200bc33df7c6bd88a12188f9b92aa"
+    },
+    "static/assets/npcs/Aldric/default.png": {
+      "size": 34239,
+      "sha256": "a248536a53ba971abb26f8e240d6d9d36e284869e0b0c3f5675a1c877ebb90cb"
+    },
+    "static/assets/npcs/Bram/default.png": {
+      "size": 34704,
+      "sha256": "946f9a2a1e403e22c65f463c3499591413752c98ae62d11ff86ee8ee69add1b3"
+    },
+    "static/assets/npcs/Elias/default.png": {
+      "size": 36140,
+      "sha256": "5f28e7c85bfafad477b36326daa439f5e7274fb8f675c94c5e822a1bf353fdf0"
+    },
+    "static/assets/npcs/Finn/default.png": {
+      "size": 58792,
+      "sha256": "94779edd17c3c3f9ad5f26c4f30936e89416687163b4bb28a9ecb84d13f91f63"
+    },
+    "static/assets/npcs/Lucien/default.png": {
+      "size": 53555,
+      "sha256": "707a9d9ab43da0d6f9b74cef22eb39638554162607cb42002d63c83beffd3030"
+    },
+    "static/assets/npcs/Mira/default.png": {
+      "size": 56800,
+      "sha256": "6011da1cf5c71cce036d94f770769d51497e5ddcc1be2404d78c8085b00f7690"
+    },
+    "static/assets/npcs/Noctis/default.png": {
+      "size": 57588,
+      "sha256": "595caee0c07affd2b45bfc9a34d179b6af636426dfda7c943502d596fcea1313"
+    },
+    "static/assets/npcs/Rowan/default.png": {
+      "size": 36601,
+      "sha256": "b83085449ddeac464e21eeef41e3b7485a1a0db25f017cb254740209b10bf473"
+    },
+    "static/assets/npcs/Selene/default.png": {
+      "size": 58479,
+      "sha256": "a591e3dc3708610e900abe7e7236bddd7625980f5924ed1e8170f2f9de114b38"
+    },
+    "static/assets/portraits/Aldric/annoyed.png": {
+      "size": 34492,
+      "sha256": "a85343753e61f10f385d65a0311a538ca7e1c9ff21d5fcc7f72a8db67386cf2a"
+    },
+    "static/assets/portraits/Aldric/neutral.png": {
+      "size": 34239,
+      "sha256": "a248536a53ba971abb26f8e240d6d9d36e284869e0b0c3f5675a1c877ebb90cb"
+    },
+    "static/assets/portraits/Aldric/sad.png": {
+      "size": 34570,
+      "sha256": "3c8b2df6d20f571df16636383a5572a4d6afbc914b19301139bc8ba4e2a05810"
+    },
+    "static/assets/portraits/Aldric/serious.png": {
+      "size": 34492,
+      "sha256": "a85343753e61f10f385d65a0311a538ca7e1c9ff21d5fcc7f72a8db67386cf2a"
+    },
+    "static/assets/portraits/Aldric/smile.png": {
+      "size": 34571,
+      "sha256": "e819f88db3fb3970197eec58a96377f291875e636dfd1f84e6bc7dad8897310e"
+    },
+    "static/assets/portraits/Aldric/surprised.png": {
+      "size": 34570,
+      "sha256": "3c8b2df6d20f571df16636383a5572a4d6afbc914b19301139bc8ba4e2a05810"
+    },
+    "static/assets/portraits/Bram/annoyed.png": {
+      "size": 34721,
+      "sha256": "fd13745b0ecac395e3225d1a9ba713c73369ef915a836252f3064f9d711d2cc2"
+    },
+    "static/assets/portraits/Bram/neutral.png": {
+      "size": 34704,
+      "sha256": "946f9a2a1e403e22c65f463c3499591413752c98ae62d11ff86ee8ee69add1b3"
+    },
+    "static/assets/portraits/Bram/sad.png": {
+      "size": 34579,
+      "sha256": "d64bc9bc1e65d6e0fcc4b273a7ad113e027b3fbd2fc613bcee1000e37dea9855"
+    },
+    "static/assets/portraits/Bram/serious.png": {
+      "size": 34721,
+      "sha256": "fd13745b0ecac395e3225d1a9ba713c73369ef915a836252f3064f9d711d2cc2"
+    },
+    "static/assets/portraits/Bram/smile.png": {
+      "size": 34925,
+      "sha256": "6f94b0463574c456da8a4f617b4baf920aa9693256357c0ac8cc6dab5e4a5a76"
+    },
+    "static/assets/portraits/Bram/surprised.png": {
+      "size": 34579,
+      "sha256": "d64bc9bc1e65d6e0fcc4b273a7ad113e027b3fbd2fc613bcee1000e37dea9855"
+    },
+    "static/assets/portraits/Elias/annoyed.png": {
+      "size": 36089,
+      "sha256": "bd3c44c5788e6ae5358bebeededc0209fb117d5206cf2ab4f80f5ca2ad1e3603"
+    },
+    "static/assets/portraits/Elias/eerie.png": {
+      "size": 36089,
+      "sha256": "bd3c44c5788e6ae5358bebeededc0209fb117d5206cf2ab4f80f5ca2ad1e3603"
+    },
+    "static/assets/portraits/Elias/hollow.png": {
+      "size": 36170,
+      "sha256": "7359fa4c93096bdb54e68571b88469530693dd8c9efde4df76584276043bc4ea"
+    },
+    "static/assets/portraits/Elias/innocent.png": {
+      "size": 36469,
+      "sha256": "f0ad4c717f611036f28cbf2f0a711ced771a197ec8bb418baf94b879ac45465f"
+    },
+    "static/assets/portraits/Elias/neutral.png": {
+      "size": 36140,
+      "sha256": "5f28e7c85bfafad477b36326daa439f5e7274fb8f675c94c5e822a1bf353fdf0"
+    },
+    "static/assets/portraits/Elias/phase2.png": {
+      "size": 132842,
+      "sha256": "a41c6717901792b71ed95301f9c0149543c0c1eba8c4a0105ab31e7a418256e8"
+    },
+    "static/assets/portraits/Elias/phase3.png": {
+      "size": 162547,
+      "sha256": "6eaf49690c0cfb17dbc3553a5e51a2e3b88cd1fb06ffba0ff1e43b2a2d3e3d56"
+    },
+    "static/assets/portraits/Elias/phase4.png": {
+      "size": 137446,
+      "sha256": "78969e9a509591e09cf9a5c9cdb4338c64cc9f7c4037dd3df3091d2a302de675"
+    },
+    "static/assets/portraits/Elias/sad.png": {
+      "size": 36170,
+      "sha256": "7359fa4c93096bdb54e68571b88469530693dd8c9efde4df76584276043bc4ea"
+    },
+    "static/assets/portraits/Elias/serious.png": {
+      "size": 36089,
+      "sha256": "bd3c44c5788e6ae5358bebeededc0209fb117d5206cf2ab4f80f5ca2ad1e3603"
+    },
+    "static/assets/portraits/Elias/smile.png": {
+      "size": 36469,
+      "sha256": "f0ad4c717f611036f28cbf2f0a711ced771a197ec8bb418baf94b879ac45465f"
+    },
+    "static/assets/portraits/Elias/smug.png": {
+      "size": 36140,
+      "sha256": "5f28e7c85bfafad477b36326daa439f5e7274fb8f675c94c5e822a1bf353fdf0"
+    },
+    "static/assets/portraits/Elias/surprised.png": {
+      "size": 36170,
+      "sha256": "7359fa4c93096bdb54e68571b88469530693dd8c9efde4df76584276043bc4ea"
+    },
+    "static/assets/portraits/Finn/annoyed.png": {
+      "size": 59165,
+      "sha256": "3c27ccd1341140846779b1411dd57668cfe9d753408b3d26d1f5b46190e7c6a3"
+    },
+    "static/assets/portraits/Finn/neutral.png": {
+      "size": 58792,
+      "sha256": "94779edd17c3c3f9ad5f26c4f30936e89416687163b4bb28a9ecb84d13f91f63"
+    },
+    "static/assets/portraits/Finn/sad.png": {
+      "size": 59165,
+      "sha256": "3c27ccd1341140846779b1411dd57668cfe9d753408b3d26d1f5b46190e7c6a3"
+    },
+    "static/assets/portraits/Finn/serious.png": {
+      "size": 52771,
+      "sha256": "6c68135e91ab2f83d9714f2cb7c8f416acb40e1ebb2ab9ca13ab8d19d5ad505d"
+    },
+    "static/assets/portraits/Finn/smile.png": {
+      "size": 58792,
+      "sha256": "94779edd17c3c3f9ad5f26c4f30936e89416687163b4bb28a9ecb84d13f91f63"
+    },
+    "static/assets/portraits/Finn/surprised.png": {
+      "size": 52771,
+      "sha256": "6c68135e91ab2f83d9714f2cb7c8f416acb40e1ebb2ab9ca13ab8d19d5ad505d"
+    },
+    "static/assets/portraits/Lucien/annoyed.png": {
+      "size": 59464,
+      "sha256": "0ac7e076ebad4c5ed4c1fd05824e520bda223ed46fa06cfe3b809f5184df7008"
+    },
+    "static/assets/portraits/Lucien/neutral.png": {
+      "size": 53555,
+      "sha256": "707a9d9ab43da0d6f9b74cef22eb39638554162607cb42002d63c83beffd3030"
+    },
+    "static/assets/portraits/Lucien/sad.png": {
+      "size": 59464,
+      "sha256": "0ac7e076ebad4c5ed4c1fd05824e520bda223ed46fa06cfe3b809f5184df7008"
+    },
+    "static/assets/portraits/Lucien/serious.png": {
+      "size": 59464,
+      "sha256": "0ac7e076ebad4c5ed4c1fd05824e520bda223ed46fa06cfe3b809f5184df7008"
+    },
+    "static/assets/portraits/Lucien/smile.png": {
+      "size": 53567,
+      "sha256": "8152c32b353e2755d14ad37409ce67249bbe8230a54148fff7878881fc203800"
+    },
+    "static/assets/portraits/Lucien/surprised.png": {
+      "size": 53555,
+      "sha256": "707a9d9ab43da0d6f9b74cef22eb39638554162607cb42002d63c83beffd3030"
+    },
+    "static/assets/portraits/Mira/annoyed.png": {
+      "size": 56646,
+      "sha256": "08ae3d84dbb9725cf3c32c9aa0d82d95cfdcdd232834588f0ed4c35e11141a3a"
+    },
+    "static/assets/portraits/Mira/neutral.png": {
+      "size": 56800,
+      "sha256": "6011da1cf5c71cce036d94f770769d51497e5ddcc1be2404d78c8085b00f7690"
+    },
+    "static/assets/portraits/Mira/sad.png": {
+      "size": 56646,
+      "sha256": "08ae3d84dbb9725cf3c32c9aa0d82d95cfdcdd232834588f0ed4c35e11141a3a"
+    },
+    "static/assets/portraits/Mira/serious.png": {
+      "size": 56646,
+      "sha256": "08ae3d84dbb9725cf3c32c9aa0d82d95cfdcdd232834588f0ed4c35e11141a3a"
+    },
+    "static/assets/portraits/Mira/smile.png": {
+      "size": 56664,
+      "sha256": "13176f0bd7d0e70da1df37f54d526160ee7587412a77f218958d7dcea7027592"
+    },
+    "static/assets/portraits/Mira/surprised.png": {
+      "size": 56646,
+      "sha256": "08ae3d84dbb9725cf3c32c9aa0d82d95cfdcdd232834588f0ed4c35e11141a3a"
+    },
+    "static/assets/portraits/Noctis/annoyed.png": {
+      "size": 50775,
+      "sha256": "4fa0964155a9e9a1cb5bfa99818dba3f9224600e800327307641a3dbeef46e10"
+    },
+    "static/assets/portraits/Noctis/neutral.png": {
+      "size": 57588,
+      "sha256": "595caee0c07affd2b45bfc9a34d179b6af636426dfda7c943502d596fcea1313"
+    },
+    "static/assets/portraits/Noctis/sad.png": {
+      "size": 50775,
+      "sha256": "4fa0964155a9e9a1cb5bfa99818dba3f9224600e800327307641a3dbeef46e10"
+    },
+    "static/assets/portraits/Noctis/serious.png": {
+      "size": 50775,
+      "sha256": "4fa0964155a9e9a1cb5bfa99818dba3f9224600e800327307641a3dbeef46e10"
+    },
+    "static/assets/portraits/Noctis/smile.png": {
+      "size": 51704,
+      "sha256": "17a5c43e45aa710ac85aba4616250f99f5639a1d2160ce14e8de018d005482b3"
+    },
+    "static/assets/portraits/Noctis/surprised.png": {
+      "size": 57588,
+      "sha256": "595caee0c07affd2b45bfc9a34d179b6af636426dfda7c943502d596fcea1313"
+    },
+    "static/assets/portraits/Rowan/annoyed.png": {
+      "size": 37013,
+      "sha256": "0f8f5fd7d8a760749467cdaa9e9a02afcb86f00c8dd099b8ba37304b799c8073"
+    },
+    "static/assets/portraits/Rowan/neutral.png": {
+      "size": 36601,
+      "sha256": "b83085449ddeac464e21eeef41e3b7485a1a0db25f017cb254740209b10bf473"
+    },
+    "static/assets/portraits/Rowan/sad.png": {
+      "size": 36707,
+      "sha256": "e71305af6ee3a1dfe23c1118347dd25291a8fd93bc1b9128c315b59815499805"
+    },
+    "static/assets/portraits/Rowan/serious.png": {
+      "size": 37013,
+      "sha256": "0f8f5fd7d8a760749467cdaa9e9a02afcb86f00c8dd099b8ba37304b799c8073"
+    },
+    "static/assets/portraits/Rowan/smile.png": {
+      "size": 36888,
+      "sha256": "949ccddbe9ca0d2bba4daf530adcf5f785b8c0e79b37b593e1e2df4560089c6b"
+    },
+    "static/assets/portraits/Rowan/surprised.png": {
+      "size": 36707,
+      "sha256": "e71305af6ee3a1dfe23c1118347dd25291a8fd93bc1b9128c315b59815499805"
+    },
+    "static/assets/portraits/Selene/annoyed.png": {
+      "size": 56150,
+      "sha256": "d237808e3188ff36cf40606038e485018a6dcbca46e112b89c0a4b53750a5ed0"
+    },
+    "static/assets/portraits/Selene/neutral.png": {
+      "size": 58479,
+      "sha256": "a591e3dc3708610e900abe7e7236bddd7625980f5924ed1e8170f2f9de114b38"
+    },
+    "static/assets/portraits/Selene/sad.png": {
+      "size": 56150,
+      "sha256": "d237808e3188ff36cf40606038e485018a6dcbca46e112b89c0a4b53750a5ed0"
+    },
+    "static/assets/portraits/Selene/serious.png": {
+      "size": 56150,
+      "sha256": "d237808e3188ff36cf40606038e485018a6dcbca46e112b89c0a4b53750a5ed0"
+    },
+    "static/assets/portraits/Selene/smile.png": {
+      "size": 64030,
+      "sha256": "b5d360dfb447a9c06fcc3eba71a5ba814e9fa30438696bfd2b9c9740dff1ea14"
+    },
+    "static/assets/portraits/Selene/surprised.png": {
+      "size": 58479,
+      "sha256": "a591e3dc3708610e900abe7e7236bddd7625980f5924ed1e8170f2f9de114b38"
+    },
+    "static/assets/ui/edemir_map.png": {
+      "size": 200706,
+      "sha256": "7fcfe4da1e6761cd2878c7d0929ed50aff3281c37720e7e5842a850c54b7d215"
+    },
+    "static/assets/ui/invitation_badge.png": {
+      "size": 2181,
+      "sha256": "975c60c81f27ad0a04d060a11ff957c56ba995ebe3bc57821fa962ef7a25503e"
+    },
+    "static/assets/ui/invitation_route.png": {
+      "size": 26359,
+      "sha256": "874b71e2d4ec25b31090107db7a26d3f6122dd96d98644aec6d0151669243501"
+    },
+    "static/assets/ui/letter_back.png": {
+      "size": 225937,
+      "sha256": "ecd6e07ed0724b88a6820d0382e6409614cfe683d9ea8a553ac92786585a6857"
+    },
+    "static/assets/ui/letter_front.png": {
+      "size": 225684,
+      "sha256": "f630c591be68ca1a7164e9a798be4b3cb249b67e1ae757e347c4246da5cb38da"
+    },
+    "static/assets/ui/letter_sealed.png": {
+      "size": 19957,
+      "sha256": "ec2a8d042db6d4fab9591041b7f0310903cb2b1897dd8083a9e7ba69bec96121"
+    },
+    "static/assets/ui_h1/bag.png": {
+      "size": 229,
+      "sha256": "20f70dbc76538e23e3c352c8a610f6196ec1a952516c012a948424956d22c917"
+    },
+    "static/assets/ui_h1/green.png": {
+      "size": 1012,
+      "sha256": "aa707f2d2f9593fe2c5be34c51292477676bdf639daff7a4b09bfcf367b3c2cd"
+    },
+    "static/assets/ui_h1/jobs.png": {
+      "size": 401,
+      "sha256": "7211bf8dac1bba97fd5b3acdb8c4a11a9be8ada14d7d73a7d7b06abcdc640643"
+    },
+    "static/assets/ui_h1/mail.png": {
+      "size": 262,
+      "sha256": "61f019a12eb0fdce606e5d8e73397341936db4708f7d533c3bdb814c88075d02"
+    },
+    "static/assets/ui_h1/map.png": {
+      "size": 324,
+      "sha256": "5284747955b4de35956c8c88cf4f145b2ddcfb1dac04097e8eb4d43c1001e76d"
+    },
+    "static/assets/ui_h1/paper.png": {
+      "size": 978,
+      "sha256": "1e9adebedc35fe506b23ec5676aca44e0809ddcf342f19f418d650f0e5c2974c"
+    },
+    "static/assets/ui_h1/wood.png": {
+      "size": 1267,
+      "sha256": "99ecde255166891ddb78b234c39724e454abc68bd2268caf8064f58919dec924"
+    },
+    "static/assets/ui_h2/active.png": {
+      "size": 340,
+      "sha256": "ed7078de17014a55c091f95b1dccb141b98c065a9c6c7d55f20750730ee898bd"
+    },
+    "static/assets/ui_h2/arcanist0.png": {
+      "size": 325,
+      "sha256": "0b3fb8869a9e04ebc89c13b41de6f6faddf948383488aaf44b2b70015730976a"
+    },
+    "static/assets/ui_h2/arcanist1.png": {
+      "size": 343,
+      "sha256": "6acb71c25e206883cb77ff2450cbbd2cf13226ce3b4cb1cf294d32300335bc99"
+    },
+    "static/assets/ui_h2/arcanist2.png": {
+      "size": 366,
+      "sha256": "2a8c172c32188e96c105dc8cbfcbfd04eab39b6575c329c5b94b6097fa67a4cd"
+    },
+    "static/assets/ui_h2/arcanist3.png": {
+      "size": 249,
+      "sha256": "0c0ac2a0269dd5f2b1756fda23f405a175e28b82923387913136610e083a1b30"
+    },
+    "static/assets/ui_h2/arcanist4.png": {
+      "size": 346,
+      "sha256": "b9659902fc3a3d549fcded7980d492e499b3105fa1c99180033df5fa93de47e7"
+    },
+    "static/assets/ui_h2/badge.png": {
+      "size": 366,
+      "sha256": "4e019ce6c0c44036fd8893d7c6f5ae2d646142a5deea813bfe3c06c3e359b092"
+    },
+    "static/assets/ui_h2/bird.png": {
+      "size": 247,
+      "sha256": "09de13496c4fbff961c745930b11c94ab6e47d5f7d22b0e8f295309024b5d062"
+    },
+    "static/assets/ui_h2/book.png": {
+      "size": 344,
+      "sha256": "7fb9c3de384ae6e98ef002658a59c94ffaade7032f92624c8e285f1e7e79e895"
+    },
+    "static/assets/ui_h2/book_bond.png": {
+      "size": 347,
+      "sha256": "a008e18e054abdab40706a1c53202171a41e41e12a2754b37cbd9bd829844e25"
+    },
+    "static/assets/ui_h2/book_focus.png": {
+      "size": 344,
+      "sha256": "7fb9c3de384ae6e98ef002658a59c94ffaade7032f92624c8e285f1e7e79e895"
+    },
+    "static/assets/ui_h2/book_fortune.png": {
+      "size": 350,
+      "sha256": "5e004adafde9597b3df8075a25cd44d04b0daf677814f5735f5e61616930b587"
+    },
+    "static/assets/ui_h2/book_heal.png": {
+      "size": 350,
+      "sha256": "effa69d97d465036e48b326f722cda01eb9d6e38d5bf3e52af3f5ee0b8d9a5fd"
+    },
+    "static/assets/ui_h2/book_herbal.png": {
+      "size": 347,
+      "sha256": "a008e18e054abdab40706a1c53202171a41e41e12a2754b37cbd9bd829844e25"
+    },
+    "static/assets/ui_h2/book_luck.png": {
+      "size": 350,
+      "sha256": "5e004adafde9597b3df8075a25cd44d04b0daf677814f5735f5e61616930b587"
+    },
+    "static/assets/ui_h2/book_merchant.png": {
+      "size": 350,
+      "sha256": "5e004adafde9597b3df8075a25cd44d04b0daf677814f5735f5e61616930b587"
+    },
+    "static/assets/ui_h2/book_shield.png": {
+      "size": 347,
+      "sha256": "ef44176c603f120e2526a954778809c3cf41480bc0b87fa48a56699040394847"
+    },
+    "static/assets/ui_h2/book_stamina.png": {
+      "size": 348,
+      "sha256": "2d7ea3aa68a036e734dca180d18a856f8decfbccd94f10638cbd8ea68986acbe"
+    },
+    "static/assets/ui_h2/book_strike.png": {
+      "size": 347,
+      "sha256": "ef44176c603f120e2526a954778809c3cf41480bc0b87fa48a56699040394847"
+    },
+    "static/assets/ui_h2/book_survive.png": {
+      "size": 348,
+      "sha256": "2d7ea3aa68a036e734dca180d18a856f8decfbccd94f10638cbd8ea68986acbe"
+    },
+    "static/assets/ui_h2/book_whisper.png": {
+      "size": 353,
+      "sha256": "1c0086c69d0d80edd2dff1796dd26e6eef5f0433778e75c4307d9e286f55a89a"
+    },
+    "static/assets/ui_h2/book_wisdom.png": {
+      "size": 346,
+      "sha256": "b9659902fc3a3d549fcded7980d492e499b3105fa1c99180033df5fa93de47e7"
+    },
+    "static/assets/ui_h2/box.png": {
+      "size": 275,
+      "sha256": "5d55283f09c5defbd436966d1d4dd34e493b144793ae0544b55b955e7dd96041"
+    },
+    "static/assets/ui_h2/chain.png": {
+      "size": 209,
+      "sha256": "5fa1158b6d523f52e84c92027d50148f09d4231c624bd23012f00f856162bb90"
+    },
+    "static/assets/ui_h2/clear.png": {
+      "size": 360,
+      "sha256": "a5f41d4c71c9cc2d818a8d011f4bd236094affe30ed8966ff7e9c7f0699beffe"
+    },
+    "static/assets/ui_h2/core.png": {
+      "size": 346,
+      "sha256": "bf851269f4998a2b44609d4271d3342df01a763bd75988e013eb09de8519729b"
+    },
+    "static/assets/ui_h2/cork.png": {
+      "size": 1822,
+      "sha256": "77eed401a0e0c80f0a43e63c8118c4f37772e484799a0ec36c7da110a02c3d0c"
+    },
+    "static/assets/ui_h2/daily.png": {
+      "size": 208,
+      "sha256": "4c95e871a70a4fbf676368f69f55c0017b6831bac6196d2c05eb0a753e79dad4"
+    },
+    "static/assets/ui_h2/dark.png": {
+      "size": 352,
+      "sha256": "e82f67610087955400ec3968611f3a276644595d719e081acbce8ed4ba64891c"
+    },
+    "static/assets/ui_h2/elementalist0.png": {
+      "size": 329,
+      "sha256": "6490063d7a026a7755ab849f54a97952a7b2035fbd958da72df1da0e43130bfa"
+    },
+    "static/assets/ui_h2/elementalist1.png": {
+      "size": 265,
+      "sha256": "6ac032e2bc17bfda53d221a4debc99a731dc316aa6ff5c34a280beaf2d3e5436"
+    },
+    "static/assets/ui_h2/elementalist2.png": {
+      "size": 361,
+      "sha256": "2ee5436f90469859700554aac317fd00fd0faa0e1566ae203b704c242d0f05cd"
+    },
+    "static/assets/ui_h2/elementalist3.png": {
+      "size": 245,
+      "sha256": "c82d33437862a6f9d491a70857066e2f730d2404dd5915c59138de4b57d9b9a6"
+    },
+    "static/assets/ui_h2/elementalist4.png": {
+      "size": 352,
+      "sha256": "e82f67610087955400ec3968611f3a276644595d719e081acbce8ed4ba64891c"
+    },
+    "static/assets/ui_h2/fang.png": {
+      "size": 273,
+      "sha256": "9016078454ba86e468cbefab510c196dbe26ab8574d694d7d1b5a497ed389fc4"
+    },
+    "static/assets/ui_h2/fur.png": {
+      "size": 342,
+      "sha256": "ee7b53e0f2b52257aac93503a3fc487ba8eaec4290f987d06de74612154fb564"
+    },
+    "static/assets/ui_h2/gel.png": {
+      "size": 261,
+      "sha256": "00a5061302da7ca7c4b96b9d85606f040ca91985eedbe7ce44414f5600b06c79"
+    },
+    "static/assets/ui_h2/glow.png": {
+      "size": 278,
+      "sha256": "b37286fe61b183f26408445d4ad5343faf7168cd7b5ba05c2154698d6e18c7be"
+    },
+    "static/assets/ui_h2/herbs.png": {
+      "size": 368,
+      "sha256": "8bf6c127618440a1eec7ed81746745c5f6f422e7122b3b0dc9408c979270ee99"
+    },
+    "static/assets/ui_h2/identity.png": {
+      "size": 352,
+      "sha256": "e82f67610087955400ec3968611f3a276644595d719e081acbce8ed4ba64891c"
+    },
+    "static/assets/ui_h2/knight0.png": {
+      "size": 353,
+      "sha256": "416257f1c24c6d3c06e639bf54c104d33414da8153cca202aac852f1a3a243e3"
+    },
+    "static/assets/ui_h2/knight1.png": {
+      "size": 261,
+      "sha256": "22325db2adb87848976d26e274cb0c1f95f9dc655cc148fee80f93e3c9fc7a14"
+    },
+    "static/assets/ui_h2/knight2.png": {
+      "size": 369,
+      "sha256": "4dbb8186c4db26a500d378c165da1280bf68b88c5567b67079de0676c427287b"
+    },
+    "static/assets/ui_h2/knight3.png": {
+      "size": 236,
+      "sha256": "ac635e2a839e57f919832d7ae5c951f5c2fb0224f52f741a59eaa56670cac692"
+    },
+    "static/assets/ui_h2/knight4.png": {
+      "size": 362,
+      "sha256": "5730cfebb5c5abe1b3cc17fd5ee7a9c029940818909ff120b2c973aacfd81473"
+    },
+    "static/assets/ui_h2/letter.png": {
+      "size": 249,
+      "sha256": "77771ddce95f74c0ae6aefd511581c1c61974b277a8e01a27e05f9d1814d749a"
+    },
+    "static/assets/ui_h2/lock.png": {
+      "size": 232,
+      "sha256": "b6a06b7b9d55c197ddba74188bcc2c9be800d62746b64ff0d58658ee9c1d2100"
+    },
+    "static/assets/ui_h2/longing.png": {
+      "size": 358,
+      "sha256": "6f7df4e30493c3903d62f9a47b28b700505398e480f48d6aa44d256ebf7ad989"
+    },
+    "static/assets/ui_h2/mailquest.png": {
+      "size": 247,
+      "sha256": "7d7e681df64d84cf67ece7221ec676fb06f6795d0a58e13b47195178575da4c8"
+    },
+    "static/assets/ui_h2/map.png": {
+      "size": 332,
+      "sha256": "be0c645387bafb5d83fb3c96c2a78cda90e3a044444b384447546a1a75b52ceb"
+    },
+    "static/assets/ui_h2/memory.png": {
+      "size": 360,
+      "sha256": "a5f41d4c71c9cc2d818a8d011f4bd236094affe30ed8966ff7e9c7f0699beffe"
+    },
+    "static/assets/ui_h2/moon.png": {
+      "size": 342,
+      "sha256": "da3b75b527cb712a99637206ad248fde1e3c0c2de4bfca5aea157d7c457a4039"
+    },
+    "static/assets/ui_h2/outfit0.png": {
+      "size": 360,
+      "sha256": "d0eeb469e116d263f7de5f0502ae048552288dc4a9e7ff3b7f7ad024b9501dc8"
+    },
+    "static/assets/ui_h2/outfit1.png": {
+      "size": 361,
+      "sha256": "2ee5436f90469859700554aac317fd00fd0faa0e1566ae203b704c242d0f05cd"
+    },
+    "static/assets/ui_h2/outfit2.png": {
+      "size": 361,
+      "sha256": "55e28b3d647c55995f8d89ca9b70d490f878f5e87c66ca7fbc694a650f3a7e58"
+    },
+    "static/assets/ui_h2/outfit3.png": {
+      "size": 366,
+      "sha256": "2a8c172c32188e96c105dc8cbfcbfd04eab39b6575c329c5b94b6097fa67a4cd"
+    },
+    "static/assets/ui_h2/outfit4.png": {
+      "size": 361,
+      "sha256": "8c6c48f70f8e8a14799725a100f44d5be4d978580f7da61d5c054f44e1c2ff72"
+    },
+    "static/assets/ui_h2/ranger0.png": {
+      "size": 327,
+      "sha256": "3b03962b4539a2b129928521a77228f6cb3b5127dfd75badc0e01398b14fba20"
+    },
+    "static/assets/ui_h2/ranger1.png": {
+      "size": 345,
+      "sha256": "aacb855895e6135f8e68dd9eb1d55fc4db10808d790a97a61e14c6c647933497"
+    },
+    "static/assets/ui_h2/ranger2.png": {
+      "size": 360,
+      "sha256": "d0eeb469e116d263f7de5f0502ae048552288dc4a9e7ff3b7f7ad024b9501dc8"
+    },
+    "static/assets/ui_h2/ranger3.png": {
+      "size": 250,
+      "sha256": "8c552ce236f043a8d99665075248758c2616bb681985e7d802fe1be8897a44b2"
+    },
+    "static/assets/ui_h2/ranger4.png": {
+      "size": 364,
+      "sha256": "8debb9029c357dd28cf1241022493765579fd750e5acde9701e4be795139b697"
+    },
+    "static/assets/ui_h2/rareHerbs.png": {
+      "size": 366,
+      "sha256": "ad81a90866bdaac4a6eab42b08c1fe4ff29ab15be6d43464158b93049a4edbbb"
+    },
+    "static/assets/ui_h2/restored.png": {
+      "size": 350,
+      "sha256": "5e004adafde9597b3df8075a25cd44d04b0daf677814f5735f5e61616930b587"
+    },
+    "static/assets/ui_h2/ribbon.png": {
+      "size": 363,
+      "sha256": "928e92cffb8187984110c9e68106e803666131ed1e0bfb4a791fb04aea1d2c92"
+    },
+    "static/assets/ui_h2/scroll.png": {
+      "size": 208,
+      "sha256": "4c95e871a70a4fbf676368f69f55c0017b6831bac6196d2c05eb0a753e79dad4"
+    },
+    "static/assets/ui_h2/shadow.png": {
+      "size": 362,
+      "sha256": "b7f5a383ba0a74c6d8619069d5260dbb90d2192e950e10a619abbcf76aa64d95"
+    },
+    "static/assets/ui_h2/silver.png": {
+      "size": 374,
+      "sha256": "3e48894ba5f19993625bf1d01fac3e7460741afddde5be7b5ea1daa000ffb8e2"
+    },
+    "static/assets/ui_h2/skill_aim.png": {
+      "size": 340,
+      "sha256": "ed7078de17014a55c091f95b1dccb141b98c065a9c6c7d55f20750730ee898bd"
+    },
+    "static/assets/ui_h2/skill_arrows.png": {
+      "size": 327,
+      "sha256": "3b03962b4539a2b129928521a77228f6cb3b5127dfd75badc0e01398b14fba20"
+    },
+    "static/assets/ui_h2/skill_cure.png": {
+      "size": 199,
+      "sha256": "9c5e3896e5da2ea8eb7d0160eb6c2639332592d337ecf8afab5161613b7deefe"
+    },
+    "static/assets/ui_h2/skill_fire.png": {
+      "size": 319,
+      "sha256": "610b25c0888d6645c37b0b201a3ee89008a55d9783c894b56df1872428b2ab58"
+    },
+    "static/assets/ui_h2/skill_heavy.png": {
+      "size": 353,
+      "sha256": "416257f1c24c6d3c06e639bf54c104d33414da8153cca202aac852f1a3a243e3"
+    },
+    "static/assets/ui_h2/skill_ice.png": {
+      "size": 369,
+      "sha256": "469d14378b434a9b34a02ce991e1cf65c14e9e91280f243dfd0a876dd0490ed3"
+    },
+    "static/assets/ui_h2/skill_missile.png": {
+      "size": 342,
+      "sha256": "da3b75b527cb712a99637206ad248fde1e3c0c2de4bfca5aea157d7c457a4039"
+    },
+    "static/assets/ui_h2/skill_wall.png": {
+      "size": 293,
+      "sha256": "8b56980dd626da300e3c9353aabe4257c0ee650f5a77c1653d30238987cbbccf"
+    },
+    "static/assets/ui_h2/spore.png": {
+      "size": 280,
+      "sha256": "b20a4c8bd7c5b69231276d0ee1263b1ef7c63a5da5f30b8ed833554c07ba8acb"
+    },
+    "static/assets/ui_h2/stage.png": {
+      "size": 210,
+      "sha256": "f216b48e6e2e23f76fc81ea4688264890936f9de1fa5e3244f5f09e7b41b814c"
+    },
+    "static/assets/ui_h2/star.png": {
+      "size": 347,
+      "sha256": "9029e49dc7fa84e918ca0ef3bbafab61bc8a19f7ec30de4108412f68b92f9238"
+    },
+    "static/assets/ui_h2/sword.png": {
+      "size": 353,
+      "sha256": "416257f1c24c6d3c06e639bf54c104d33414da8153cca202aac852f1a3a243e3"
+    },
+    "static/assets/ui_h2/target.png": {
+      "size": 341,
+      "sha256": "66bf028ef7776f62475531cae0430ff2cbfa3bc27b6ec847e36eb9e718082292"
+    },
+    "static/assets/ui_h2/unread.png": {
+      "size": 252,
+      "sha256": "811ddb1af405a3a4ef61d0b1d5e8bd4774e765b554ae14fd5d67164abc70ee6b"
+    },
+    "static/assets/ui_h2/vest.png": {
+      "size": 360,
+      "sha256": "f5ae971c32d7c356fb552a4779e65fe68f3462ca465792f4539abf49aae3e2d4"
+    },
+    "static/battle_art_h4.js": {
+      "size": 3773,
+      "sha256": "f40880d45cf105365882888e0cc3c3225f5cde850d3a207f199974d6c482fa84"
+    },
+    "static/board_catalog_g1c.js": {
+      "size": 17358,
+      "sha256": "e6cb0f943647ccf93b0693a50dd8b2360211e9bb9676a0658cbbdb13ef7d29ab"
+    },
+    "static/books.js": {
+      "size": 2723,
+      "sha256": "16575e7a19572d0f849648f2c9d30b36cf644e66002bbc5efc76ab122e885c59"
+    },
+    "static/boss_d1.js": {
+      "size": 14536,
+      "sha256": "c67ee80aabcdf1befe2e7e23629dacfb4f3d92c8854b8e14902a1b09902cff30"
+    },
+    "static/boss_rework.js": {
+      "size": 4568,
+      "sha256": "07e9391674387f3d8a554b51990ae3d5d1a82b1275e2ce4e3687eca85255979e"
+    },
+    "static/c8.css": {
+      "size": 410,
+      "sha256": "f80648fdf71d46cb8d15305064486b6f4956d18a7e023bda000063de83b3b83a"
+    },
+    "static/c8.js": {
+      "size": 1279,
+      "sha256": "0d3346f91f9630e40c466086bcac314577667441c9dc462feabfbcde8f542741"
+    },
+    "static/chapters.js": {
+      "size": 8628,
+      "sha256": "490e82d8c2b5df6307a9b6f2768ec3de6bc1c12b68e551b7b941888e1ab22fd3"
+    },
+    "static/cinema_h5.js": {
+      "size": 1335,
+      "sha256": "81db4fb1ecdad917fcdfb194388cff52bca862c2f8551cb6b3f06c9249ccc36a"
+    },
+    "static/clue_journal.css": {
+      "size": 213,
+      "sha256": "52a8fb92720c39630da6776f5763647dce4faa5f3d5c2dff37eb513089bc1d3d"
+    },
+    "static/clue_journal.js": {
+      "size": 3989,
+      "sha256": "ca323efc588cb45cf7e1177baedc1a18a5e71bb27ec90011f2ae1fdc2b1d7ac5"
+    },
+    "static/combat.js": {
+      "size": 8202,
+      "sha256": "53a41dfb8031d79a6aa3f1992ac7b9378acc25977d3f2864ddec1ceb01b64b27"
+    },
+    "static/continuity.css": {
+      "size": 1429,
+      "sha256": "9eb524f704ab7fff8ad0155ec94918be9a2cbb7ce103f747ef53b6b909d196a3"
+    },
+    "static/continuity.js": {
+      "size": 4303,
+      "sha256": "2f37ce633a38aac15e5719f1b6fa333a6343590f6e4eba19cfe5e5f1effc5980"
+    },
+    "static/creator.js": {
+      "size": 2818,
+      "sha256": "eae89cbf9bf5fb256571af4231b1a9aa107133225f42f1d685c51e2bae7d7350"
+    },
+    "static/days.js": {
+      "size": 6807,
+      "sha256": "dcc138e26c1579cb12e77cf26e6d60ae63e6373a69782556e3162c2dcea9d2ca"
+    },
+    "static/dev_tools.js": {
+      "size": 133,
+      "sha256": "4d4b7346d311cd9ed924031ab4b4962a1d63d1ebe79b876e64f941cb360b16ee"
+    },
+    "static/encounter.css": {
+      "size": 2430,
+      "sha256": "0fd3bdbe8578d9f7b6efd65044c9953a8d0ec99dca0d4f2774068647960cbafb"
+    },
+    "static/encounter.js": {
+      "size": 3721,
+      "sha256": "d43a16d9833f4a0bf1aadfcfd42f58a0c63dc984258416ce0f78dbbf1b7fdbba"
+    },
+    "static/equipment_guidance.js": {
+      "size": 7389,
+      "sha256": "b2009c076e4164f2496e722ed7dc397a19edcad800b19fdb2d45f4f95f3f7575"
+    },
+    "static/finale.js": {
+      "size": 1537,
+      "sha256": "88faefb0712cd589e25e4b826ddf0449512c3fd6ea6c3d42d6e4f50fc20b3c87"
+    },
+    "static/floating_guide.js": {
+      "size": 692,
+      "sha256": "0021b5a8f71f3dd877cf4c8511fa1defe08a92d9c3f21bc67a324351a1fb02e5"
+    },
+    "static/game.js": {
+      "size": 60148,
+      "sha256": "34c789c9515b42aa3b07b0b4e543fdb3d0a737740c87fdbcffc04cca75e06c11"
+    },
+    "static/growth.js": {
+      "size": 2181,
+      "sha256": "aa23c6829f9364b0fb16749636b1036f3abae6e1b0411228cd9f7a35ff7ffa33"
+    },
+    "static/guidance.js": {
+      "size": 1343,
+      "sha256": "12e1c2fa16736bd25c821be516cd905e7983e64e5ac622202e1e6cc08011bbd2"
+    },
+    "static/guide_polish.css": {
+      "size": 3260,
+      "sha256": "f561985761a0a427b2e49c7c52c467e0a8bce6962f42599f63c9b54f2e1ce2f4"
+    },
+    "static/guide_polish.js": {
+      "size": 6059,
+      "sha256": "68a49cf861037546def9208e83712fbcb4a695aeaf19bdf6327cafb906cb7426"
+    },
+    "static/guide_refine.css": {
+      "size": 586,
+      "sha256": "0d50d960ba36ecb1608cd1918210f5b67f6f2e0dc345bbb14c732213fa9b2136"
+    },
+    "static/guide_refine.js": {
+      "size": 6488,
+      "sha256": "634f0fdd8bfaa3b676bada53d6419b92ee4b5428fba0233d82aaaf5b1f4b6a0d"
+    },
+    "static/home_ending.css": {
+      "size": 868,
+      "sha256": "c4300e1b849714785aba3393dbe6117232c4ba24d2f2b3fd626708ee864c2842"
+    },
+    "static/home_ending.js": {
+      "size": 12319,
+      "sha256": "507d81f799997f69ac5e0fa47022e742f6f16a423ca75e0b2da61a2ed03de025"
+    },
+    "static/intro_lock.js": {
+      "size": 4368,
+      "sha256": "365171bf743bfdf90fc3660bb1cb17c508c04a0d320c2715e08567a06180db9e"
+    },
+    "static/invitation_art.js": {
+      "size": 1347,
+      "sha256": "50a2f55d80e1134290da968e22a5fcadc7e09a70bc9ad0545404903812d88238"
+    },
+    "static/jobs.js": {
+      "size": 2260,
+      "sha256": "be32fad148000a635099ccc451285bd277faa4d8053415e43419f78958a45942"
+    },
+    "static/living_memories.css": {
+      "size": 902,
+      "sha256": "8d248a89a59a1aa89f7ae6cf2b1e2966513558f6510dcb0cc5f7866fc235626f"
+    },
+    "static/living_memories.js": {
+      "size": 3699,
+      "sha256": "fdb95211a489df3de23b7c4d5da236225fc949a4f6976b014b872e89caed7357"
+    },
+    "static/loot_interaction.css": {
+      "size": 704,
+      "sha256": "331076b8955c28fd0ceb612c41ede48f27c3e32781f400a84d22b0c47f78b278"
+    },
+    "static/loot_interaction.js": {
+      "size": 6044,
+      "sha256": "1a913890ddb72af68b09f6a8a85ab47eef15cfea0288116b9f1cfe0e56c26c42"
+    },
+    "static/mail.js": {
+      "size": 8916,
+      "sha256": "f0b21a19aab3458b6bb7ba37069fcd711aa89c77bb25bf2d050adac4201b1496"
+    },
+    "static/mail_letters_g1c.js": {
+      "size": 21578,
+      "sha256": "0f01aa3b2154331c2397105e521977f991c8b7cb9a90b265eae5bd9815674a44"
+    },
+    "static/map.js": {
+      "size": 1812,
+      "sha256": "d77bc48d06ac04d95158136052604da5a5daf22843934efd7fdb88869d4355aa"
+    },
+    "static/master_narrative.js": {
+      "size": 9516,
+      "sha256": "e4189ab1699c04434644bb04c9942e1405af409a0eb4e8fbb9bc2d9d44029da6"
+    },
+    "static/mira_followup.js": {
+      "size": 2117,
+      "sha256": "0901cd727269e35f42ca8cd7788a407725e24e9167378996304c4d45457e39ae"
+    },
+    "static/novel.js": {
+      "size": 2330,
+      "sha256": "a5c02e0cc2aa52dfb5d5bc603836a748c9421c3adb3f43c928463de7ada4c73d"
+    },
+    "static/npc.js": {
+      "size": 2127,
+      "sha256": "c126bfc2312d53d282692541734a3c438ffab9a74f469cf9705f4da24944754c"
+    },
+    "static/npc_life.js": {
+      "size": 25062,
+      "sha256": "7bc782efd94ef13fecf9154579cd8909b47987eb539750a332dda33bad83d8d5"
+    },
+    "static/onboarding.js": {
+      "size": 13669,
+      "sha256": "d4e48bf965fac0379ac6b30da60e3df2260ca7bcadfd7e05fc1824d66b702298"
+    },
+    "static/only_child.js": {
+      "size": 17089,
+      "sha256": "516aef817716021777e3196cc8bfa9efdc9d6f4e486296c4edca9406a2f95ed1"
+    },
+    "static/party_combat.js": {
+      "size": 3960,
+      "sha256": "f7f90b47fbe6e3ed73116e1e5aa893fa97284194f625388fdd11264f117ae8c6"
+    },
+    "static/personal.css": {
+      "size": 645,
+      "sha256": "9d13afd3f6f0ab295ca6f94c153373cc3afcdd6e3fd745ecdf16464fda70580c"
+    },
+    "static/personal.js": {
+      "size": 4824,
+      "sha256": "5be03a0b210698c2dfe166852c4d719f6c96dec41e39a2283f4b4eaa31b35280"
+    },
+    "static/personal_data.js": {
+      "size": 21449,
+      "sha256": "4b5f20552d41d69fa17c9b20e8755777b479eee2e8770fdc157cc4d3710b7330"
+    },
+    "static/portraits.js": {
+      "size": 1484,
+      "sha256": "f9c3cbad2a1d5ae838ad67aab21491914cd38eccf3095d344cb3a823e1f768a3"
+    },
+    "static/preparation.js": {
+      "size": 7474,
+      "sha256": "35474802b8b79cf71702e776447d681ed0dc9d7399dac99fb21b6da258f25de4"
+    },
+    "static/progression.js": {
+      "size": 3072,
+      "sha256": "18f3d6c56910807b5d7dedc6c25f845a91dce8e81a9c87f4b4861a217487a69c"
+    },
+    "static/prologue.js": {
+      "size": 1058,
+      "sha256": "0aff67fbb6f8de8a15c0e7f5058b7e018369f0b1b041cc2c874d8f01c69e1da7"
+    },
+    "static/quest_flow.js": {
+      "size": 4711,
+      "sha256": "4eb820e92a23a62c3e60efcd748d878cd6e496a235491b79d80b847bc85ad0c9"
+    },
+    "static/question_order.js": {
+      "size": 1484,
+      "sha256": "c61fdad56b41e65fa27149f1545316cabc9519b0155e10977bf4147d5755bfef"
+    },
+    "static/report.js": {
+      "size": 6637,
+      "sha256": "3dd199c2198c219d185760c5e54ca082dcd9d3e7d99ee23b5715a1cfba583015"
+    },
+    "static/road_home.js": {
+      "size": 5463,
+      "sha256": "092080071d1cf219d9f4c97c247e9cb93a97ee44484c3d311fc60a9451e742cd"
+    },
+    "static/schedule.js": {
+      "size": 969,
+      "sha256": "412f9696c64437f114a5e7dae7a348764b43ed004f344292f0b9b39474cb229c"
+    },
+    "static/shop.js": {
+      "size": 1059,
+      "sha256": "3c05986c0b36f05b3e9ad2d00df24b34bff32efb761bef42e7c6cdbb06a9a677"
+    },
+    "static/sidequests.js": {
+      "size": 7297,
+      "sha256": "6fbd19b20fa9e9843d098e9a31438420e45e5cd6aa41b1640c97e26a61d6778b"
+    },
+    "static/skills.js": {
+      "size": 2516,
+      "sha256": "86b0c5525eb1fd4fda00b8267355d27db73a93d665011c78422cf84646dc0fd8"
+    },
+    "static/sprite.js": {
+      "size": 5335,
+      "sha256": "ab107a640eb3c53370b30792b923e7042e329c3c522bc6a0df382c74a8e3f13c"
+    },
+    "static/story.js": {
+      "size": 2271,
+      "sha256": "8bff382de2428847e0fc3cdce12f963d7028fd04f14f51729857081df2511b62"
+    },
+    "static/story_master.js": {
+      "size": 48379,
+      "sha256": "2496fa5c9146c62c463931f3b9b06eb067c34450e1e41039018a3748196d866a"
+    },
+    "static/story_transition.js": {
+      "size": 2985,
+      "sha256": "bcce21b63dcab5b96e87180bcf35e2013a5e00965c54bfb74cd68bb9f034c9b4"
+    },
+    "static/style.css": {
+      "size": 26009,
+      "sha256": "4473912efbfb522c5e248bfad89e0cdb533c3f70fb6ebee75c7b0d7f2fadd5cd"
+    },
+    "static/team.js": {
+      "size": 5029,
+      "sha256": "0c475a5593ac9237c1f7007bffd71373fa277cb2a99ed9c8730237de7b18ea5b"
+    },
+    "static/threads.js": {
+      "size": 70846,
+      "sha256": "661d89e79048c6af519080b0ec5727984ef61f7a2fef22881db31cbbb734d22d"
+    },
+    "static/traits.js": {
+      "size": 2882,
+      "sha256": "32bd0f31f5e023388ec97383180f0ac2d16097f524df7cacda16a74afc10e9d2"
+    },
+    "static/ui_h1.css": {
+      "size": 14062,
+      "sha256": "bed6d7fe988e30eab5866f98f20d942c2612ce61021e5e9d25007c56e0e66e86"
+    },
+    "static/ui_h2.css": {
+      "size": 6892,
+      "sha256": "9200877cd504fe4bbdf9a31d9a372d408f67c97488d1e3546500caf3a22b7f91"
+    },
+    "static/ui_h2.js": {
+      "size": 4776,
+      "sha256": "d3ce59ebc497fe6116760218c22107305a66e28e34b9dbe2d545561119a9127d"
+    },
+    "static/ui_h3.css": {
+      "size": 1828,
+      "sha256": "8757d3a82144da74fa68a4bf60e9dfb4e2442c9aa75fde5d58fe209d02adb606"
+    },
+    "static/ui_h4.css": {
+      "size": 3053,
+      "sha256": "865b012f841109aa86d74c3f2d5758ee865b423e0e2892fa6fa6ae542aad61f0"
+    },
+    "static/ui_h5.css": {
+      "size": 3152,
+      "sha256": "edcb04ac7430827e2cde619ae188f0855f21c004aeafb5f71339ea35c84d125b"
+    },
+    "static/ui_h6a_world.css": {
+      "size": 3969,
+      "sha256": "af9f0ab37faacf5ddf204eaabde7f3db563d0e37bf8a87f751b98310b5c92037"
+    },
+    "static/ui_h6b.css": {
+      "size": 21122,
+      "sha256": "aa5774465b17b0e1e398adbdb940d47d882c251dbea55894687d685501aaed01"
+    },
+    "static/ui_h6b.js": {
+      "size": 3812,
+      "sha256": "dbc1ad1822c383496b6659728f64ab6ebe6b29884c23cb3ec2aa10753b95f7e2"
+    },
+    "static/ui_h6b1.css": {
+      "size": 11263,
+      "sha256": "b39d5e225eb3c803803991ac1feee90354903efcb6f4699153ed489879b7bbb2"
+    },
+    "static/ui_h6b1.js": {
+      "size": 2869,
+      "sha256": "0859526f32cbc5d937a46ad107efdd839168d2d998633536c014933f6d426586"
+    },
+    "static/wardrobe_h3.js": {
+      "size": 4763,
+      "sha256": "a53888a29dc0e7c10bf6b1c9178a1e3cc16235d64a08857c5493be0df660f086"
+    },
+    "static/window_tools.js": {
+      "size": 5369,
+      "sha256": "9258004c8dd2a708e821c3abc6dea92cc8b819205dc7f32bb038e62d611c220d"
+    },
+    "static/work.js": {
+      "size": 16223,
+      "sha256": "4bb62681fa797ad20905bd9aadb0840fc6495aace89b130212da5ca113df5f66"
+    },
+    "static/work_bank_b.js": {
+      "size": 192458,
+      "sha256": "483e3ece85c665111cde3a862a7a7fbc4235c13ac9a6a07f1b324cc13423af0a"
+    },
+    "static/world.js": {
+      "size": 2269,
+      "sha256": "fc2fc3216f6dbaaddaca0576c5303822c3915bf27eb576d4e743bd94c81079c0"
+    },
+    "templates/index.html": {
+      "size": 13094,
+      "sha256": "3f8666489d840cdf403f389ac2bd00a395960e0be31e6312d53bbd09e0fa7ccc"
+    },
+    "tests/sim_board_G1c2.js": {
+      "size": 1640,
+      "sha256": "fe9116495150663de20aef3148f3f219f92793ff407e5d3a5218e88930c30535"
+    },
+    "tests/sim_combat_F.js": {
+      "size": 4115,
+      "sha256": "6d5127faeb2101a8feb86e956ff6de43a5a995e6f7f9dec8718ebf1fd47cb4a1"
+    },
+    "tests/sim_economy_F.js": {
+      "size": 3556,
+      "sha256": "2800cf7449be782857f5ca3d8e6903b5ee006e9e238b78249b11eae63540d46f"
+    },
+    "tests/sim_mail_G1c1.js": {
+      "size": 1403,
+      "sha256": "74460b196460acd5a26488731ddb3a68c18abc3d97207806a9c649593c169ad6"
+    },
+    "tests/test_adaptive_A.js": {
+      "size": 1764,
+      "sha256": "6db613343a1d51c2477e1a5e71ac338c75ee536ee28e6ea1e634c6adcdc5da25"
+    },
+    "tests/test_adaptive_A.py": {
+      "size": 1234,
+      "sha256": "489659b7dfbed076ce1f5567514dde560c6a79bc7377e7256fc4fd0ed2dd3adf"
+    },
+    "tests/test_ai_engine.py": {
+      "size": 2138,
+      "sha256": "eb5abb9e232ca2773ebc48a7be892e391dd8e50b85fa32d882ff6229543c8f28"
+    },
+    "tests/test_ap.js": {
+      "size": 448,
+      "sha256": "d1862905ba333969b470a85804068711cacb8cfd72f21cbcfdf49472cb1ee90e"
+    },
+    "tests/test_art_H4.js": {
+      "size": 2683,
+      "sha256": "10c374f1889da86c8fe10dc41f3dc8c94b2b016c908f9249c51c0ada522b8c26"
+    },
+    "tests/test_balance_F.js": {
+      "size": 1260,
+      "sha256": "65ea4e25a8c5a9a061aa25f1e34df633d5d67efe05bb85ad3a51007752ff6ad0"
+    },
+    "tests/test_bank_B1.py": {
+      "size": 1551,
+      "sha256": "e7982b82ee69091a8651650ef5a72cbce803b52144195cbc1893fbe3d6432aa7"
+    },
+    "tests/test_bkt.py": {
+      "size": 721,
+      "sha256": "9a1aaf17459fc8b1e1ca5428171f8a1ffbdacf0b84ded6839c63f5894654dc0f"
+    },
+    "tests/test_board_G1c2.js": {
+      "size": 4568,
+      "sha256": "ea2648cb5d8be4903ec2074809dec637dfc80a434d26be882182a7c45a471982"
+    },
+    "tests/test_board_panel_G1c2.js": {
+      "size": 2326,
+      "sha256": "7c384ec322a99af831fd94a53a35dbc8eea49ecca76501f0ebbf2f24ec3c49fd"
+    },
+    "tests/test_books.js": {
+      "size": 632,
+      "sha256": "cd7c62a5a1a5a6c1fdd0519f60df65c27ae2c59f42cfa0dfa9184ce216f429a6"
+    },
+    "tests/test_boss.js": {
+      "size": 226,
+      "sha256": "1354886e1083df53545631f1ee1223d701705dff83bdfb7df3dd1b9c8ce284cd"
+    },
+    "tests/test_boss_D1.js": {
+      "size": 3904,
+      "sha256": "7da4a1b27386656f859d1f04e961c3b4925d07e0688a16fa8a1c4aae1bce62a5"
+    },
+    "tests/test_boss_D1.py": {
+      "size": 836,
+      "sha256": "a66bbcf8936f90f2fa1c32090a95f21d29ecf3157045763f5e8e47d9ffd31a06"
+    },
+    "tests/test_boss_D2.js": {
+      "size": 3522,
+      "sha256": "9e014f179b60ec7fb106e559547bf7420971f1af7f99ddfa0261846f60abfd0d"
+    },
+    "tests/test_boss_D2.py": {
+      "size": 850,
+      "sha256": "40cffa58f7012afd726effd999aa20cecbdcf8e91464866d046eaa452c3cf5d2"
+    },
+    "tests/test_boss_E.js": {
+      "size": 3782,
+      "sha256": "d69c3693f9dcf46ca4a04ef58a89cbbb7e69c19daba2afe9d0b8013ee6d04d6b"
+    },
+    "tests/test_boss_E.py": {
+      "size": 928,
+      "sha256": "aa2b2ef06f10e263231896b311769400ac0b4e0322ba00ca37cd5509e57c052d"
+    },
+    "tests/test_challenges_B2.py": {
+      "size": 2504,
+      "sha256": "7ccfa9a1f4a8daea18eaaa77c2bd86e6d3f7307c6e66bce8f04d56b29bb9d1b3"
+    },
+    "tests/test_cinema_H5a1.js": {
+      "size": 3279,
+      "sha256": "764bb3504a16781172fa06b861409583a148821b4928da99412144bfa7020b77"
+    },
+    "tests/test_cinema_H5a2.js": {
+      "size": 3287,
+      "sha256": "ca11f60b8553b3eefe88c37fdf36768af6ae3fb374c28a8b8bd92ac55a63abe9"
+    },
+    "tests/test_combat.js": {
+      "size": 197,
+      "sha256": "67d80d399dca501c93350cc61e5630846a5eb42244bfe6c17081ce0364c800de"
+    },
+    "tests/test_combat_C.js": {
+      "size": 6934,
+      "sha256": "4f5d9e41952996ce067c2c806053cace3aeb582b3426b50d39fd0f7b060b6f30"
+    },
+    "tests/test_creator.js": {
+      "size": 414,
+      "sha256": "2b4532a6c4ec5b8e387584bcd27672dd5919f49007583afdeecb7207cc435ebe"
+    },
+    "tests/test_elias_ending_E.js": {
+      "size": 4089,
+      "sha256": "7e7f95ceca3b9ae19fa3e5aad7f886c42b59e6fdef4cd809b5b35a066acf95fb"
+    },
+    "tests/test_ending_art_H5b1.js": {
+      "size": 3878,
+      "sha256": "c4319221761c511c01d8db5c1a5977de6c167a5930389f7aea4d130967578886"
+    },
+    "tests/test_equipment.js": {
+      "size": 554,
+      "sha256": "8a2ba8cd2c46249011eaa46a6d57c7cde42d83dc9bc211bb2969bd7aa5c08faa"
+    },
+    "tests/test_finale.js": {
+      "size": 232,
+      "sha256": "bf1ec3a209411b0028c3a7301291632ab6edbb2afc1ec80fb63f179b822a1e97"
+    },
+    "tests/test_gear_gate_H6b2.js": {
+      "size": 3017,
+      "sha256": "e33ef8e20c9e46f4d89bec9b349fa1eb9c584163a148c28ca58aa020e729d168"
+    },
+    "tests/test_growth.js": {
+      "size": 527,
+      "sha256": "c0830463ba2ac1397c980fc92e98676bee368cda7ee4a8eed40718742630eaf5"
+    },
+    "tests/test_jobs.js": {
+      "size": 725,
+      "sha256": "693651e6a6167e91bd9df59c19a7f6bd03ce183f937b6eb838f027ba3351a2d7"
+    },
+    "tests/test_learning_engine.py": {
+      "size": 854,
+      "sha256": "bc72eb466c45a97bb4a9d3a278734ae02299c05b51f9b9c35a42b53f56b4c8aa"
+    },
+    "tests/test_live.js": {
+      "size": 526,
+      "sha256": "ccd6e433f9edc26691d79a9d978abe578f4a470a846bc00031bb0dd683c20013"
+    },
+    "tests/test_mail.js": {
+      "size": 618,
+      "sha256": "338bdfc9793c30d5858cf3d9df4bbba27d668ad992b09a11850e16b01ecd9e92"
+    },
+    "tests/test_mail_G1c1.js": {
+      "size": 3313,
+      "sha256": "37b24180e2249c20ac3293967720867f60eb1f7f28f9d6703b28c94eca067739"
+    },
+    "tests/test_mail_panel_G1c1.js": {
+      "size": 2101,
+      "sha256": "a7a103fdf77d517c4dcfc3d24e4609cfaaff79a0cdaff1b3a5df1ed4332f4dbc"
+    },
+    "tests/test_mainline_G2b.js": {
+      "size": 6665,
+      "sha256": "60b3b3bd378a4317b2b07f1ab09d45c9fb00d0209a021780a5412f6bf46c7879"
+    },
+    "tests/test_map.js": {
+      "size": 521,
+      "sha256": "fcb7f0e07b9c331aedb0c15396e7fccc89fdd4bef468eb8d3d231d44e15491ad"
+    },
+    "tests/test_narrative_G1a.js": {
+      "size": 6603,
+      "sha256": "78fe238eab5f6f5bbb9fb246bdca4d04a7fd0a2d7c2c08a3d28763ed14369e60"
+    },
+    "tests/test_narrative_G1b1.js": {
+      "size": 9993,
+      "sha256": "c2a814dc1bd2eca6d7ad555e48ab5c7272d46ac385c8cb64b00fb0440dbe11f3"
+    },
+    "tests/test_narrative_G1b2.js": {
+      "size": 4061,
+      "sha256": "9c1a1124d0d7a4b52f2e896531056d151afce41918da11c3722ce9e1f783ba42"
+    },
+    "tests/test_night_travel_H6b2.js": {
+      "size": 4629,
+      "sha256": "98d4d1be4073b25b7a4db2f07f9b6d1a4f316b6e98891f49e980e7b48eb5b74a"
+    },
+    "tests/test_npc.js": {
+      "size": 385,
+      "sha256": "5b95f4a33414bd188c329a97d6b0bfe5fa5860644825bb134337e72bdbe59e72"
+    },
+    "tests/test_npc_life.js": {
+      "size": 419,
+      "sha256": "b9fa010f57d6d29e097ab0bcf4a376aa46268e1736be715330c38f4812bf560b"
+    },
+    "tests/test_offline_release.py": {
+      "size": 1610,
+      "sha256": "0f5d87f5e5e136625505e199050961d9cb296a11cc3dfc8876d671d4de9d8986"
+    },
+    "tests/test_quality_G2a.js": {
+      "size": 1475,
+      "sha256": "f9b82a21566bfd97df97ef2da1dccead4747955284b82325178bb59f33d0dfc2"
+    },
+    "tests/test_quality_G2a.py": {
+      "size": 1996,
+      "sha256": "809a29ef076399b93ff187ec8f0bf63155049fbc0d1d7976f9c9ddf65d24bbfe"
+    },
+    "tests/test_question_order_H6b2.js": {
+      "size": 4583,
+      "sha256": "22b24800fc79c425349c15f53a7943d05d9984a567936282e09bc4bff29cdba6"
+    },
+    "tests/test_report.js": {
+      "size": 689,
+      "sha256": "977d14c1ec04fd34329e558217c66d2a5036f3b99c706030f1f5d686f581ba3a"
+    },
+    "tests/test_schedule.js": {
+      "size": 600,
+      "sha256": "7149619e6443b7db35c81a08f474f8f2118a5cf72f28071441e28d926787e44f"
+    },
+    "tests/test_shop.js": {
+      "size": 740,
+      "sha256": "a5a6ff891989fd5e5cdd02eb6e883acf4f0060c122cab53e97f3cba8756b5129"
+    },
+    "tests/test_sprite.js": {
+      "size": 512,
+      "sha256": "d864ccbd3cb1a20a596b48c45576bf17154a7ae4b9f4827602784a4ae50b2fee"
+    },
+    "tests/test_story.js": {
+      "size": 1519,
+      "sha256": "80dadefc081c7536f1e7df7185986906b2178d10886156a54d3a9dec59857df3"
+    },
+    "tests/test_subskills.py": {
+      "size": 1505,
+      "sha256": "d9d1ad7603bf2c3c0020795114f9e1543ae0e976d703a776498b82937cb6d695"
+    },
+    "tests/test_traits.js": {
+      "size": 1082,
+      "sha256": "012fac4ada1a133be6117e51887a2a9f1c11640de068bdc3121de75929b94521"
+    },
+    "tests/test_trial_engine.py": {
+      "size": 863,
+      "sha256": "c37d97d6b632f3d3591b133f07002854e4b4eae7947d6587e50227008cc0ee5a"
+    },
+    "tests/test_ui_H2.js": {
+      "size": 1219,
+      "sha256": "c24e7ccad329424f5c278fc7e91842294657d1f7e18dc8d9ef3efdb0471aa0fb"
+    },
+    "tests/test_ui_H6b.js": {
+      "size": 4915,
+      "sha256": "003188f907a4ebf875eb399c7e7f59cd05d6f274ff2c6918d8b080bf5f03020b"
+    },
+    "tests/test_ui_H6b1.js": {
+      "size": 3039,
+      "sha256": "659d2567528cf857510e86cd66473d071d92c05737ed37b7c76012878e8fae7f"
+    },
+    "tests/test_wardrobe_H3.js": {
+      "size": 1365,
+      "sha256": "e8ee05c9bb06eb520e751e9c21c9a2f48c06c62e742b9dd221ef79c8b2a563db"
+    },
+    "tests/test_work_A.js": {
+      "size": 775,
+      "sha256": "06466e31ef052a9cf310dbe25216a79441218cfb9d3cad9f3a8b0744c510b20e"
+    },
+    "tests/test_work_B1.js": {
+      "size": 2004,
+      "sha256": "015af70195d5338d4470f6bd29b314e0415bd7b51e1939d020779846db8256b5"
+    },
+    "tests/test_work_B2.js": {
+      "size": 1881,
+      "sha256": "1b10cdaa0a74bc890f2a919af2de4b01bfff31c5fb71833cd03862e2a82e96b7"
+    },
+    "tests/test_world.js": {
+      "size": 1329,
+      "sha256": "977bab5042de00e3d21a12a988afa16086700e976ae0622c984c9b2c71c9f3af"
+    },
+    "tests/test_world_art_H6a.js": {
+      "size": 3090,
+      "sha256": "6b98b1b7761d59188d1597df0712aff3bd18f5be645d28bca0dac237d24535cb"
+    },
+    "tools/build_wardrobe_h3.py": {
+      "size": 8427,
+      "sha256": "4aae4f455042c91e321797cff368203aba1196c2e50288f5c9e395e3e1072aaa"
+    },
+    "trial_engine.py": {
+      "size": 3770,
+      "sha256": "e71a7117b4acfb44f02c10210f622f2a00dfc6084dbc635e74852a0300ab69f0"
+    }
+  }
+}
