@@ -1,0 +1,1 @@
+10c.9.1 overlay on 10c.9. Existing six ending CGs retained; confrontation.svg is a temporary illustration. Five dialogue answers, all correct unlock name ending without combat. Other paths require victory. Existing battle flags derive fragment inventory. Syntax checked; browser integration not tested.

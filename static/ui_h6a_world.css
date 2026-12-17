@@ -1,0 +1,68 @@
+/* H6a: cosmetic world skin. Original time, place, route and save logic untouched.
+   Secondary opaque background is the original fallback if the new artwork fails.
+   H4 inline boss art, H5 cinema/ending art and other panels are not overridden. */
+@media screen {
+  .scene[data-place="森林深處"] {
+    background-image: url('assets/backgrounds/deep_forest.webp'), url('assets/backgrounds/forest.webp');
+    background-color: #213a38;
+  }
+  .scene[data-place="訓練場"] {
+    background-image: url('assets/backgrounds/training_ground.webp'), url('assets/backgrounds/plaza.webp');
+    background-color: #876d48;
+  }
+  .scene[data-place="古代遺跡"] {
+    background-image: url('assets/backgrounds/ancient_ruins.webp'), url('assets/backgrounds/library.webp');
+    background-color: #3f4848;
+  }
+  .scene[data-place="沉默高塔"] {
+    background-image: url('assets/backgrounds/silent_tower.webp'), url('assets/backgrounds/forest.webp');
+    background-color: #272737;
+  }
+
+  /* The game already supplies day / dusk / night via data-light. No new timers,
+     world flags, or progression changes. Gradients are unobtrusive and passive.
+     The bright cutouts in indoor night colors preserve existing lamp/fire light. */
+  #game #scene[data-place="旅館"] {
+    --h6-dusk: linear-gradient(180deg, rgba(100, 53, 52, .12), rgba(175, 96, 35, .08));
+    --h6-night: radial-gradient(ellipse at 18% 55%, rgba(255, 177, 74, .04) 0%, rgba(53, 44, 74, .12) 44%, rgba(16, 23, 44, .29) 100%);
+  }
+  #game #scene[data-place="村莊"] {
+    --h6-dusk: linear-gradient(180deg, rgba(191, 94, 65, .26), rgba(128, 74, 65, .12) 48%, rgba(51, 48, 76, .14));
+    --h6-night: linear-gradient(180deg, rgba(12, 26, 65, .46), rgba(26, 48, 88, .35) 53%, rgba(17, 28, 55, .4));
+  }
+  #game #scene[data-place="森林"] {
+    --h6-dusk: linear-gradient(180deg, rgba(152, 82, 43, .17), rgba(61, 77, 56, .08) 45%, rgba(21, 51, 61, .16));
+    --h6-night: radial-gradient(ellipse at 66% 48%, rgba(23, 88, 107, .15) 0%, rgba(14, 39, 70, .35) 61%, rgba(12, 24, 52, .43) 100%);
+  }
+  #game #scene[data-place="圖書館"] {
+    --h6-dusk: linear-gradient(180deg, rgba(142, 78, 61, .12), rgba(186, 111, 53, .08) 60%, rgba(56, 44, 69, .13));
+    --h6-night: radial-gradient(ellipse at 50% 57%, rgba(240, 164, 73, .035) 0%, rgba(54, 45, 67, .15) 43%, rgba(15, 24, 52, .28) 100%);
+  }
+  #game #scene[data-place="森林深處"] {
+    --h6-dusk: linear-gradient(180deg, rgba(109, 78, 100, .12), rgba(19, 62, 56, .16) 65%, rgba(19, 36, 53, .25));
+    --h6-night: radial-gradient(ellipse at 52% 56%, rgba(21, 105, 111, .12) 0%, rgba(19, 36, 67, .26) 56%, rgba(11, 18, 42, .4) 100%);
+  }
+  #game #scene[data-place="訓練場"] {
+    --h6-dusk: linear-gradient(180deg, rgba(199, 110, 66, .27), rgba(133, 75, 49, .12) 55%, rgba(48, 42, 65, .14));
+    --h6-night: linear-gradient(180deg, rgba(18, 35, 76, .43), rgba(27, 47, 86, .3) 55%, rgba(19, 26, 51, .36));
+  }
+  #game #scene[data-place="古代遺跡"] {
+    --h6-dusk: radial-gradient(ellipse at center, rgba(166, 99, 48, .045) 0%, rgba(53, 55, 77, .15) 67%, rgba(28, 31, 48, .22) 100%);
+    --h6-night: radial-gradient(ellipse at center, rgba(118, 86, 65, .06) 0%, rgba(39, 50, 76, .2) 57%, rgba(13, 20, 43, .34) 100%);
+  }
+  #game #scene[data-place="沉默高塔"] {
+    --h6-dusk: radial-gradient(ellipse at center, rgba(86, 69, 108, .09) 0%, rgba(32, 29, 56, .17) 64%, rgba(14, 16, 35, .24) 100%);
+    --h6-night: radial-gradient(ellipse at 51% 44%, rgba(68, 58, 105, .1) 0%, rgba(24, 22, 55, .23) 58%, rgba(7, 10, 25, .36) 100%);
+  }
+  #game #scene[data-light="day"]::after { background: transparent; }
+  #game #scene[data-light="dusk"]::after {
+    background: var(--h6-dusk, rgba(122, 64, 29, .16));
+  }
+  #game #scene[data-light="night"]::after {
+    background: var(--h6-night, rgba(14, 25, 70, .42));
+  }
+  #game #scene::after { pointer-events: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #game #scene::after { transition: none; }
+}

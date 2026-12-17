@@ -1,0 +1,1 @@
+Overlay 10c.8c. Internal dragon IDs intentionally retained for save compatibility. New story, three boss explanations, day 5, Noctis and Mira. Book uses existing adaptive 10 seals; 220 HP/20 ATK/8 DEF/8 MDEF provisional. No browser playthrough; existing completed scenes not replayed automatically. No new art.

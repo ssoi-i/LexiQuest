@@ -1,0 +1,237 @@
+{
+  "log": [
+    {
+      "day": 1,
+      "ids": [
+        "welcome"
+      ]
+    },
+    {
+      "day": 2,
+      "ids": [
+        "pudding",
+        "thanks"
+      ]
+    },
+    {
+      "day": 3,
+      "ids": [
+        "finnApology",
+        "row_training"
+      ]
+    },
+    {
+      "day": 4,
+      "ids": [
+        "bram_tools"
+      ]
+    },
+    {
+      "day": 5,
+      "ids": [
+        "luc_notes"
+      ]
+    },
+    {
+      "day": 6,
+      "ids": [
+        "mira_bread"
+      ]
+    },
+    {
+      "day": 7,
+      "ids": [
+        "el_tax"
+      ]
+    },
+    {
+      "day": 8,
+      "ids": [
+        "el_tax_follow"
+      ]
+    },
+    {
+      "day": 9,
+      "ids": [
+        "finn_tracks"
+      ]
+    },
+    {
+      "day": 10,
+      "ids": [
+        "ald_map"
+      ]
+    },
+    {
+      "day": 11,
+      "ids": [
+        "sel_lamp"
+      ]
+    },
+    {
+      "day": 12,
+      "ids": [
+        "noct_names"
+      ]
+    },
+    {
+      "day": 13,
+      "ids": [
+        "ald_notice"
+      ]
+    },
+    {
+      "day": 14,
+      "ids": [
+        "el_bird"
+      ]
+    },
+    {
+      "day": 15,
+      "ids": [
+        "mira_room"
+      ]
+    },
+    {
+      "day": 16,
+      "ids": [
+        "odd_route"
+      ]
+    },
+    {
+      "day": 17,
+      "ids": [
+        "luc_blank"
+      ]
+    },
+    {
+      "day": 18,
+      "ids": [
+        "el_repair"
+      ]
+    },
+    {
+      "day": 19,
+      "ids": [
+        "row_king"
+      ]
+    },
+    {
+      "day": 20,
+      "ids": [
+        "sel_gold"
+      ]
+    },
+    {
+      "day": 21,
+      "ids": [
+        "bram_deer"
+      ]
+    },
+    {
+      "day": 22,
+      "ids": [
+        "noct_mark"
+      ]
+    },
+    {
+      "day": 23,
+      "ids": [
+        "ald_record"
+      ]
+    },
+    {
+      "day": 24,
+      "ids": [
+        "mira_bird"
+      ]
+    },
+    {
+      "day": 25,
+      "ids": [
+        "row_road"
+      ]
+    },
+    {
+      "day": 26,
+      "ids": [
+        "el_handover"
+      ]
+    },
+    {
+      "day": 27,
+      "ids": [
+        "odd_index"
+      ]
+    },
+    {
+      "day": 28,
+      "ids": [
+        "finn_vision"
+      ]
+    },
+    {
+      "day": 29,
+      "ids": [
+        "sel_sample"
+      ]
+    },
+    {
+      "day": 30,
+      "ids": [
+        "mira_after"
+      ]
+    },
+    {
+      "day": 31,
+      "ids": [
+        "bram_parts"
+      ]
+    },
+    {
+      "day": 32,
+      "ids": [
+        "el_seats"
+      ]
+    },
+    {
+      "day": 33,
+      "ids": [
+        "el_last"
+      ]
+    },
+    {
+      "day": 34,
+      "ids": [
+        "noct_archive"
+      ]
+    },
+    {
+      "day": 35,
+      "ids": [
+        "ald_tower"
+      ]
+    },
+    {
+      "day": 36,
+      "ids": [
+        "luc_test"
+      ]
+    }
+  ],
+  "total": 38,
+  "bonus": {
+    "Rowan": 3,
+    "Bram": 3,
+    "Lucien": 3,
+    "Mira": 3,
+    "Elias": 3,
+    "Finn": 2,
+    "Aldric": 3,
+    "Selene": 3,
+    "Noctis": 3
+  },
+  "gold": 25,
+  "herbs": 0,
+  "ap": 3
+}

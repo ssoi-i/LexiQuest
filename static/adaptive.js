@@ -1,0 +1,17 @@
+/* LexiQuest A: persistent per-knowledge-point difficulty; independent evidence only. */
+const Adaptive=(()=>{
+const names=['easy','medium','hard','expert'], labels=['初級','普通','進階','專家'];
+const points=['third_person','animal_words','place_words','context_words','reading_detail','reading_inference'];
+const valid=v=>Number.isFinite(v)&&v>=0&&v<=1;
+const initial=p=>p<.4?0:p<.75?1:2; // no untested Expert placement
+const levelOf=q=>Number.isInteger(q.level)&&q.level>=0&&q.level<=3?q.level:Math.max(0,names.indexOf(q.difficulty==='normal'?'medium':q.difficulty));
+function init(s){s.mastery??={};s.history??=[];s.adaptive??={};for(const p of points){if(!valid(s.mastery[p]))s.mastery[p]=.3;const a=s.adaptive[p];if(!a||!Number.isInteger(a.level)||a.level<0||a.level>3)s.adaptive[p]={level:initial(s.mastery[p]),right:0,wrong:0};else{a.right=Number.isInteger(a.right)&&a.right>=0&&a.right<3?a.right:0;a.wrong=Number.isInteger(a.wrong)&&a.wrong>=0&&a.wrong<2?a.wrong:0;}}return s.adaptive;}
+function levels(s){return Object.fromEntries(Object.entries(init(s)).filter(([k])=>points.includes(k)).map(([k,a])=>[k,a.level]));}
+function itemKey(q){if(!Array.isArray(q.options)||typeof(q.question??q.prompt)!=='string')return null;const norm=x=>String(x).toLowerCase().trim().replace(/\s+/g,' ');return JSON.stringify([norm(q.question??q.prompt),q.options.map(norm).sort()]);}
+function recent(s,q){const key=itemKey(q);return s.history.slice(-12).some(h=>(h.id===q.id||(key!==null&&h.itemKey===key))&&!h.timeout&&typeof h.correct==='boolean');}
+function bkt(p,ok){const a=p*(ok?.9:.1),b=(1-p)*(ok?.2:.8);return a/(a+b)+(1-a/(a+b))*.1;}
+function record(s,q,ok,{assisted=false,timeout=false,source='fixed',activity='practice'}={}){init(s);const a=s.adaptive[q.point];if(!a)throw Error('Unknown knowledge point '+q.point);const before=a.level,actual=levelOf(q),repeat=recent(s,q),eligible=!assisted&&!timeout&&!repeat;let m=s.mastery[q.point];if(eligible){m=bkt(m,ok);s.mastery[q.point]=m;if(ok){a.wrong=0;if(actual>=before&&++a.right>=3){a.level=Math.min(3,before+1);a.right=0;}else if(actual<before)a.right=0;}else{a.right=0;if(actual<=before&&++a.wrong>=2){a.level=Math.max(0,before-1);a.wrong=0;}else if(actual>before)a.wrong=0;}}else if(assisted||timeout||repeat){a.right=0;a.wrong=0;}
+const row={id:q.id,itemKey:itemKey(q),point:q.point,subskill:q.subskill||q.point,correct:timeout?null:!!ok,assisted,timeout,repeat,evidence:eligible,mastery:m,source,difficulty:names[actual],activity,levelBefore:before,levelAfter:a.level};s.history.push(row);return {correct:!!ok,mastery:m,change:a.level-before,row};}
+function pick(s,rows,{floor=0,ceiling=3,exclude=[]}={}){init(s);const eligible=rows.filter(q=>!exclude.includes(q.id));if(!eligible.length)return null;const last=new Map(s.history.map((h,i)=>[h.id,i]));const legal=eligible.filter(q=>levelOf(q)>=floor&&levelOf(q)<=ceiling);if(!legal.length)return null;const fresh=legal.filter(q=>!recent(s,q));const pool=fresh.length?fresh:legal;const recentPoints=s.history.slice(-6).map(h=>h.point);const score=q=>{const target=Math.max(floor,Math.min(ceiling,s.adaptive[q.point].level));return [Math.abs(levelOf(q)-target),recentPoints.filter(p=>p===q.point).length,s.mastery[q.point],last.get(q.id)??-1];};const cmp=(a,b)=>{const x=score(a),y=score(b);for(let i=0;i<x.length;i++)if(x[i]!==y[i])return x[i]-y[i];return 0;};return [...pool].sort(cmp)[0];}
+return {names,labels,points,init,levels,record,pick,levelOf,recent,itemKey,bkt};})();
+if(typeof module!=='undefined')module.exports=Adaptive;

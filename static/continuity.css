@@ -1,1 +1,10 @@
 .bag-tabs6{display:flex;gap:8px;grid-column:1/-1}.bag-tabs6 button{flex:1}.bag-tabs6 .selected{background:#735638;color:#fff0ce}.bag-pane6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;grid-column:1/-1}.bag-pane6 p{grid-column:1/-1}.sp-help{font-size:.9em;line-height:1.6}#guideClose{display:none!important}
+#toolWindow #choices.bag-layout8c{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:14px!important;width:100%;}
+#toolWindow .bag-tabs6{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;}
+#toolWindow .bag-tabs6 button{min-height:44px;height:auto!important;width:100%;padding:10px 6px;white-space:normal;margin:0!important;}
+#toolWindow .bag-pane6{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;min-height:80px;align-items:start;}
+#toolWindow .bag-pane6 button{width:100%;height:auto!important;min-height:48px;margin:0!important;white-space:normal;overflow-wrap:anywhere;}
+#toolWindow .bag-return8c{align-self:flex-end;width:auto!important;min-width:100px;height:auto!important;margin:0!important;}
+#floatingGuide .free-explore8c{padding:8px 10px;border:1px solid #829b76;border-radius:6px;color:#d4e4c7;}
+#floatingGuide #roadGuide details p{line-height:1.65;margin:6px 0 8px 20px;overflow-wrap:anywhere;}
+@media(max-width:480px){#toolWindow .bag-pane6{grid-template-columns:1fr;}}

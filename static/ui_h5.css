@@ -1,0 +1,23 @@
+/* Full-viewport visual novel stage. No game layout/hidden state mutation. */
+@media screen {
+ dialog.h5-cinema[open],dialog.home-ending[open]{position:fixed!important;inset:0!important;margin:0!important;width:100vw!important;max-width:none!important;height:100vh!important;height:100dvh!important;max-height:none!important;box-sizing:border-box!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;background:#151310!important;color:#f8e7c6!important;overflow:hidden!important;display:flex!important;flex-direction:column;justify-content:flex-end;isolation:isolate;}
+ dialog.h5-cinema::backdrop,dialog.home-ending::backdrop{background:#151310!important;}
+ dialog.h5-cinema::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--h5-art) center center/contain no-repeat;}
+ dialog.h5-cinema::after,dialog.home-ending::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,#151310e8,transparent 44%);}
+ .home-ending .home-art{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;z-index:-2;background:#151310;}
+ dialog.h5-cinema .h5-caption,dialog.home-ending .home-copy{position:relative;box-sizing:border-box;flex:0 1 auto;width:min(1100px,94vw);margin:0 auto clamp(10px,3vh,28px);padding:clamp(12px,2vw,22px);max-height:58vh;max-height:58dvh;overflow:auto;overscroll-behavior:contain;border:3px solid #9a693e;border-radius:7px;box-shadow:0 0 0 2px #48301f,inset 0 0 0 1px #e0b97e,0 4px 15px #0008;background:#f5e3c7f2;color:#3f2b20;line-height:1.65;}
+ .h5-caption h3,.home-ending .home-copy h2{margin:0 0 6px;color:#754724;font-size:clamp(15px,2vw,21px);line-height:1.35;}
+ .h5-caption p,.home-ending .home-copy p{margin:6px 0 12px;min-height:0;white-space:pre-wrap;line-height:1.65;font-size:clamp(15px,1.5vw,20px);overflow-wrap:anywhere;}
+ .h5-caption .master-line{display:block;background:none;border:0;min-height:0;padding:0;color:inherit;}
+ .h5-caption .master-line img{display:none;}
+ .h5-caption button,.home-ending .home-copy button{margin:3px 5px 3px 0;min-height:40px;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+ .home-ending .home-copy nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;}
+ .h5-ending-log{max-height:30vh;overflow:auto;border-top:1px solid #bc936b;padding-top:6px;}
+ .h5-ending-log[hidden]{display:none!important;}
+ .h5-ending-log p{font-size:14px!important;}
+ @media(max-width:600px){dialog.h5-cinema::before{background-position:center 18%;} .home-ending .home-art{object-position:center 18%;}dialog.h5-cinema .h5-caption,dialog.home-ending .home-copy{width:94vw;max-height:64dvh;margin-bottom:12px;} }
+ @media(prefers-reduced-motion:reduce){dialog.h5-cinema,dialog.home-ending{animation:none!important;}}
+}
+
+/* H5a.2: the main illustration replaces the legacy scene banner, not the text or controls. */
+@media screen { dialog.h5-cinema .h5-caption .master-bg{display:none!important;} dialog.h5-cinema .h5-caption strong{color:#754724!important;} dialog.h5-cinema .h5-caption .master-controls{display:flex;flex-wrap:wrap;gap:6px;} }

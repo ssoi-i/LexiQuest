@@ -1,0 +1,24 @@
+/* H4: art layer is separate from the question/choice UI. */
+#novelStage.h4-in-battle>.scene{display:none}
+#novelStage.h4-in-battle #dialogueBox{display:none!important}
+.h4-battle-art{margin:0;position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#69566b 0,#2c2d35 57%,#181b20 100%);min-height:190px;max-height:470px;border:3px solid #805b40;border-radius:3px;}
+.h4-battle-art img{display:block;height:clamp(190px,39vh,410px);width:100%;object-fit:contain;filter:drop-shadow(0 6px 12px #15101c80);}
+.h4-battle-art figcaption{position:relative;width:100%;text-align:center;background:#27202be8;color:#f9e1b8;border-top:2px solid #a17b55;padding:8px;font-weight:700;letter-spacing:.05em;}
+.h4-battle-art[data-enemy=elias][data-phase="2"]{background:radial-gradient(ellipse,#70515e,#18131a 75%);}
+.h4-battle-art[data-enemy=elias][data-phase="3"]{background:radial-gradient(ellipse,#3d2035,#08070b 80%);box-shadow:inset 0 0 40px #0b070d;}
+.h4-battle-art[data-enemy=elias][data-phase="4"]{background:radial-gradient(ellipse,#5d4947,#252029 85%);}
+.h4-battle-art[data-enemy=dragon][data-phase="2"] img{filter:drop-shadow(0 0 14px #ad5d9570) saturate(.85);}
+.h4-battle-art[data-enemy=dragon][data-phase="3"] img{filter:drop-shadow(0 0 18px #b4367270) saturate(.65);}
+.master-dialog.h4-scene .master-bg.h4-scene-art{height:clamp(190px,37vh,400px);background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;background-color:#261f29;}
+.master-dialog.h4-scene[data-h4-phase="2"]{background-color:#29212b;}
+.master-dialog.h4-scene[data-h4-phase="3"]{background-color:#151119;box-shadow:0 0 50px #13080e;}
+.master-dialog.h4-scene[data-h4-phase="3"]::backdrop{background:#0c080fee;}
+.master-dialog.h4-scene[data-h4-phase="4"]{background-color:#332b31;}
+.master-line img,.personal-portrait,#dialogueBox #npcPortrait{border:2px solid #af895c;background:#e9d7b8;border-radius:4px;image-rendering:auto;object-fit:contain;}
+@keyframes h4Unease{0%,100%{transform:translateX(0);filter:brightness(1)}28%{transform:translateX(-3px);filter:brightness(.78)}60%{transform:translateX(2px);filter:brightness(.88)}}
+@keyframes h4Rupture{0%,100%{transform:translate(0);filter:brightness(1)}15%{transform:translate(-5px,2px);filter:brightness(.62)}43%{transform:translate(4px,-2px);filter:brightness(.77)}72%{transform:translate(-3px,1px);filter:brightness(.88)}}
+/* one finite entry effect; no flashing or repeated shake during an English question */
+.h4-pulse-1 .h4-scene-art,.h4-battle-art.h4-pulse-1 img{animation:h4Unease .55s ease-out 1;}
+.h4-pulse-2 .h4-scene-art,.h4-battle-art.h4-pulse-2 img{animation:h4Rupture .68s ease-out 1;}
+@media(prefers-reduced-motion:reduce){.h4-pulse-1 .h4-scene-art,.h4-pulse-2 .h4-scene-art,.h4-battle-art img,.only-shake .master-dialog{animation:none!important;}}
+@media(max-width:700px){.h4-battle-art img{height:clamp(180px,34vh,300px)}.master-dialog.h4-scene .master-bg.h4-scene-art{height:clamp(170px,30vh,300px)}}

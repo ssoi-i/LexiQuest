@@ -1,0 +1,167 @@
+/* H6b.1 — four distinct time palettes. Scene lighting is separate from the
+   portraits, CG, boss artwork and text. The original days/AP system is unchanged. */
+@media screen {
+  /* Invitation paper: local Traditional Chinese calligraphic fonts first;
+     readable serif fallback, no network dependency or baked-in text. */
+  .invitation-body, .master-paper.letter-back {
+    font-family:"DFKai-SB","BiauKai","Kaiti TC","KaiTi","Noto Serif TC","PMingLiU",serif;
+    font-size:clamp(16px,1.85vw,20px);letter-spacing:.035em;
+    font-weight:400;color:#4a3324;line-height:1.95;
+  }
+  .invitation-body p {line-height:1.95;margin:0 0 .98em;white-space:pre-line;overflow-wrap:anywhere;}
+  .invitation-body p:first-child {font-weight:600;text-indent:0;margin-bottom:1.15em;}
+  .invitation-body p:not(:first-child):not(:last-child) {text-indent:1.1em;}
+  .invitation-body p:last-child {text-indent:0;text-align:right;line-height:1.75;}
+  .master-paper.letter-back {font-style:normal;line-height:2.25;}
+  .invitation-letterhead {font-family:Georgia,"DFKai-SB","KaiTi",serif;}
+  .invitation-spread[hidden] {display:none!important;}
+  /* Clear, bounded folded guide. On narrow screens it stays a normal button. */
+  #floatingGuide #guideFold {
+    display:flex;align-items:center;justify-content:center;white-space:nowrap;
+    min-width:0!important;width:auto;min-height:36px;height:auto;line-height:1.35;padding:8px 12px;
+    overflow:hidden;align-self:flex-end;box-sizing:border-box;
+  }
+  @media(min-width:1100px) {
+    body:has(#game:not([hidden])):has(#floatingGuide.folded) {grid-template-columns:minmax(0,1fr) 54px;}
+    #floatingGuide.folded {width:100%!important;max-width:54px;min-width:0;padding:2px;}
+    #floatingGuide.folded #guideFold {
+      width:44px!important;max-width:100%;height:116px;min-height:116px;
+      writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;
+      padding:8px 6px;align-self:center;white-space:nowrap;
+    }
+  }
+  /* H6b.2: restore the H6b book/wood palette on BOTH sidebars, header and
+     page background. Time of day only changes the central article and the
+     regular scene. No phase selector restyles the guide or character panel. */
+  body[data-h6-phase="morning"] {
+    --h6-panel:#e8f0d9;--h6-panel-d:#cbded2;--h6-accent:#72968b;
+    --h6-button:#708e77;--h6-button-d:#496b57;--h6-ink-phase:#2f4a40;
+    --h6-scene:linear-gradient(165deg,#b5dfed72 0%,#bce2d33b 35%,#4c789077 100%);
+    --h6-dialog:#eef1df;
+  }
+  body[data-h6-phase="noon"] {
+    --h6-panel:#fff6d9;--h6-panel-d:#f2dfad;--h6-accent:#b99a5b;
+    --h6-button:#a3844f;--h6-button-d:#71532c;--h6-ink-phase:#4b3924;
+    --h6-scene:linear-gradient(180deg,#fff3be42 0%,#fff9dd12 47%,#d3a94b28 100%);
+    --h6-dialog:#fff3d4;
+  }
+  body[data-h6-phase="afternoon"] {
+    --h6-panel:#f7dfc1;--h6-panel-d:#e1b591;--h6-accent:#b87450;
+    --h6-button:#aa6d47;--h6-button-d:#774936;--h6-ink-phase:#53372b;
+    --h6-scene:linear-gradient(133deg,#ffad5499 0%,#d47d4260 39%,#713d647f 100%);
+    --h6-dialog:#f6e0c5;
+  }
+  body[data-h6-phase="night"] {
+    --h6-panel:#dce5f1;--h6-panel-d:#b9c8df;--h6-accent:#718aaf;
+    --h6-button:#526987;--h6-button-d:#354764;--h6-ink-phase:#2d3d55;
+    --h6-scene:linear-gradient(165deg,#0b1c4bcc 0%,#182b6199 40%,#0b1538d9 100%);
+    --h6-dialog:#e1e8f1;
+  }
+  body[data-h6-phase] #game>article {
+    background:linear-gradient(145deg,var(--h6-panel),var(--h6-panel-d));
+    border-color:var(--h6-accent);color:var(--h6-ink-phase);
+  }
+  body[data-h6-phase] #game article .game-tools button:not(#reportOpen) {
+    background:linear-gradient(var(--h6-button),var(--h6-button-d));
+    border-color:var(--h6-accent);color:#fff3db;
+  }
+  body[data-h6-phase] #game article #place {color:var(--h6-ink-phase);border-color:var(--h6-accent);}
+  body[data-h6-phase] #game article #story {color:var(--h6-ink-phase);}
+  body[data-h6-phase] #game article #novelStage {border-color:var(--h6-accent);}
+  body[data-h6-phase] #game article #novelStage[data-mode=line] #dialogueBox {
+    background:var(--h6-dialog);border-color:var(--h6-accent);color:var(--h6-ink-phase);
+  }
+  body[data-h6-phase] #game article .novel-copy p {color:var(--h6-ink-phase);}
+  body[data-h6-phase] #game article #choiceHome #choices button:not(:disabled) {
+    background:linear-gradient(var(--h6-dialog),var(--h6-panel-d));border-color:var(--h6-accent);color:var(--h6-ink-phase);
+  }
+  body[data-h6-phase] #game article #choiceHome #choices button:not(:disabled):hover {filter:brightness(1.06);}
+  body[data-h6-phase="night"] #game article #comment {background:#d7e0e8;color:#304258;border-color:#8097b0;}
+  /* Fixed gold clock accents; icon changes without repainting the sidebar. */
+  #game #clock::before {margin-right:6px;font-size:1.2em;color:#f2d08d;}
+  body[data-h6-phase="morning"] #game #clock::before {content:"◒";}
+  body[data-h6-phase="noon"] #game #clock::before {content:"☀";}
+  body[data-h6-phase="afternoon"] #game #clock::before {content:"◓";}
+  body[data-h6-phase="night"] #game #clock::before {content:"☾";}
+  /* Two clipped atmospheric layers, NOT a filter over the whole UI.
+     Pseudo-elements stay inside the fixed scene, under the dialogue/choices.
+     Existing H4 battle art hides #scene; cinematic CG never uses this id. */
+  body[data-h6-phase] #game #scene {isolation:isolate;}
+  body[data-h6-phase] #game #scene::after {background:var(--h6-scene);pointer-events:none;z-index:0;}
+  body[data-h6-phase] #game #scene::before {
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background-repeat:no-repeat;
+  }
+  /* Morning: cool mist crossing the lower picture and pale slanted rays. */
+  body[data-h6-phase="morning"] #game #scene::before {
+    background:
+      radial-gradient(ellipse at 8% 94%,#dbf6f387,transparent 61%),
+      radial-gradient(ellipse at 75% 93%,#ccf2e156,transparent 56%),
+      linear-gradient(118deg,transparent 14%,#e9ffe52f 28%,transparent 43%,#f7ffde29 49%,transparent 63%);
+    animation:h6MorningMist 17s ease-in-out infinite alternate;
+  }
+  @keyframes h6MorningMist {0%{opacity:.48;transform:translateX(-3%) scale(1.08)}100%{opacity:.9;transform:translateX(3%) scale(1.08)}}
+  /* Midday: high, bright sun and very gentle drifting light/shade. */
+  body[data-h6-phase="noon"] #game #scene::before {
+    background:
+      radial-gradient(ellipse at 52% -15%,#fff8c78c,transparent 65%),
+      radial-gradient(ellipse at 22% 92%,#fff1a62c,transparent 44%),
+      linear-gradient(155deg,transparent 55%,#946b322e 92%);
+    animation:h6NoonLight 13s ease-in-out infinite alternate;
+  }
+  @keyframes h6NoonLight {0%{opacity:.58;transform:translateX(-2%) scale(1.05)}100%{opacity:.95;transform:translateX(2%) scale(1.05)}}
+  /* Afternoon: oblique golden rays, longer and cooler shadows. */
+  body[data-h6-phase="afternoon"] #game #scene::before {
+    background:
+      radial-gradient(ellipse at -4% 14%,#ffd27bba,transparent 61%),
+      linear-gradient(130deg,transparent 12%,#ffe1aa3d 24%,transparent 36%,#ffe0a735 45%,transparent 58%,#64374c42 80%,#3a244747);
+    animation:h6EveningRays 16s ease-in-out infinite alternate;
+  }
+  @keyframes h6EveningRays {0%{opacity:.68;transform:translateX(-2%) scale(1.06)}100%{opacity:1;transform:translateX(2%) scale(1.06)}}
+  /* Night: moonlit cool shadows, with separate warm light for inhabited areas.
+     Local gradients keep lamplight from becoming a uniform blue wash. */
+  body[data-h6-phase="night"] #game #scene::before {
+    background:radial-gradient(ellipse at 82% 8%,#b1ceff65,transparent 54%);
+    animation:h6MoonLight 19s ease-in-out infinite alternate;
+  }
+  body[data-h6-phase="night"] #game #scene[data-place="旅館"]::after,
+  body[data-h6-phase="night"] #game #scene[data-place="圖書館"]::after {
+    background:radial-gradient(ellipse at 43% 55%,#4a33274c 0%,#172b628a 60%,#091c4bcc 100%);
+  }
+  body[data-h6-phase="night"] #game #scene[data-place="旅館"]::before,
+  body[data-h6-phase="night"] #game #scene[data-place="圖書館"]::before {
+    background:radial-gradient(ellipse at 28% 53%,#ffc26a65,transparent 45%),radial-gradient(ellipse at 76% 46%,#f5b15b40,transparent 32%);
+    animation:h6LanternGlow 9s ease-in-out infinite alternate;
+  }
+  body[data-h6-phase="night"] #game #scene[data-place="村莊"]::before {
+    background:radial-gradient(ellipse at 31% 32%,#ffc06b74,transparent 17%),radial-gradient(ellipse at 87% 45%,#ffcf785a,transparent 19%),radial-gradient(ellipse at 8% 30%,#ffd58f40,transparent 17%),radial-gradient(ellipse at 75% 0%,#b8d1ff4a,transparent 38%);
+    animation:h6LanternGlow 10s ease-in-out infinite alternate;
+  }
+  body[data-h6-phase="night"] #game #scene[data-place="森林"]::before,
+  body[data-h6-phase="night"] #game #scene[data-place="森林深處"]::before {
+    background:radial-gradient(ellipse at 68% 5%,#b0ccff63,transparent 56%),radial-gradient(circle at 18% 68%,#d6ffadbc 0 1px,transparent 3px),radial-gradient(circle at 51% 78%,#d9ffb1b5 0 1px,transparent 3px),radial-gradient(circle at 75% 58%,#d2ffb3b5 0 1px,transparent 3px),radial-gradient(circle at 88% 82%,#e5ffc7ac 0 1px,transparent 3px);
+    animation:h6MoonLight 16s ease-in-out infinite alternate;
+  }
+  @keyframes h6MoonLight {0%{opacity:.47;transform:translateX(-1%) scale(1.03)}100%{opacity:.86;transform:translateX(1%) scale(1.03)}}
+  @keyframes h6LanternGlow {0%{opacity:.57}35%{opacity:.8}62%{opacity:.65}100%{opacity:.94}}
+  /* Reward notice stays readable on a modal as well as the regular game shell. */
+  .h6-reward-toast {
+    position:fixed;z-index:2147483646;top:clamp(18px,5vh,52px);left:50%;
+    transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:12px;
+    padding:10px 24px;color:#fff1ae;background:linear-gradient(#554429,#30291d);
+    border:2px solid #e1ba62;border-radius:7px;box-shadow:0 4px 14px #1c150c80,inset 0 0 0 1px #f0d89b50;
+    font:700 22px/1.4 Georgia,serif;white-space:nowrap;pointer-events:none;
+    animation:h6Reward 2.1s ease both;
+  }
+  .h6-reward-coin {display:inline-grid;place-items:center;width:31px;height:31px;color:#6e4b1b;background:#ebc66a;border:2px solid #ffebb0;border-radius:50%;box-shadow:inset 0 0 0 2px #b38a36;font-size:21px;}
+  @keyframes h6Reward {0%{opacity:0;transform:translate(-50%,-12px) scale(.9)}14%,75%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,-10px)}}
+  @media(prefers-reduced-motion:reduce){.h6-reward-toast,#game #gold.loot-gold {animation:none!important;} #game #scene::after{transition:none!important;}body[data-h6-phase] #game #scene::before{animation:none!important;opacity:.78;transform:none;}}
+}
+
+/* H6b.2: equipment parchment remains legible at every phase. */
+dialog.master-dialog.h3-gear-dialog,dialog.h3-gear-dialog .h3-detail{color:#39291f!important;}
+dialog.h3-gear-dialog .h3-detail strong{color:#39291f!important;font-weight:800;}
+dialog.h3-gear-dialog .h3-detail small,dialog.h3-gear-dialog p.muted{color:#594021!important;opacity:1!important;}
+dialog.h3-gear-dialog .h3-gear-effect{font-weight:600;color:#315837!important;}
+#game:has(#vitals.h6-hud-replaced) #stats .h6-duplicate-vitals{display:none;}
+#choices button.h6-gated{white-space:normal;text-align:left;line-height:1.5;border-style:dashed;opacity:.9;}

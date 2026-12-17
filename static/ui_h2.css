@@ -1,0 +1,51 @@
+/* H2: original pixel art for practical inventory, mail and notices. */
+@media screen{
+.h2-icon{position:relative;display:inline-flex;align-items:center;gap:9px;text-align:left;min-width:0;white-space:normal;overflow-wrap:anywhere;}
+.h2-icon::before{content:'';display:block;flex:0 0 34px;width:34px;height:34px;background:var(--h2-icon) center/contain no-repeat;image-rendering:pixelated;filter:drop-shadow(0 1px 0 #50382755);}
+#toolWindow{width:min(820px,calc(100vw - 30px));max-height:88vh;padding:18px 22px;}
+#toolWindow #place{font-size:clamp(20px,3vw,28px);color:#5c3822;border-bottom:2px solid #bc965d;padding-bottom:8px;margin:12px 0;}
+#toolWindow #story{color:#513a29;line-height:1.8;overflow-wrap:anywhere;}
+#toolWindow #status:not(:empty){white-space:pre-line;overflow-wrap:anywhere;padding:10px 12px;background:#fff2d3;border:1px solid #c2a06c;border-left:4px solid #a57b45;border-radius:3px;color:#493323;}
+#toolWindow .tool-close{background:#825438;border-color:#4c3021;color:#fff0ce;position:sticky;top:0;z-index:2;}
+#toolWindow #choices[data-h2-view=bag]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;}
+#toolWindow #choices[data-h2-view=bag] button{margin:0;min-width:0;padding:9px 8px;}
+#toolWindow #choices[data-h2-view=bag] .inventory-item{min-height:78px;flex:none;display:flex;align-items:center;gap:8px;color:#4d3826;background:#f9eac6;border:2px solid #af8656;box-shadow:inset 0 0 0 1px #fff5d9,0 2px #8d673c;font-size:14px;line-height:1.45;}
+#toolWindow #choices[data-h2-view=bag] .inventory-item::before{width:42px;height:42px;flex-basis:42px;background-color:#d9c29a;border:2px solid #a78556;border-radius:3px;box-shadow:inset 0 1px #fff0c1;background-size:36px;}
+#toolWindow #choices[data-h2-view=bag] [data-h2-group=gear]{border-color:#8b9690;background:#e8e5cf;}
+#toolWindow #choices[data-h2-view=bag] [data-h2-group=book]{border-color:#9583a5;background:#eee1d7;}
+#toolWindow #choices[data-h2-view=bag] [data-h2-group=story]{border-color:#be9b57;background:#f7e1ae;}
+#toolWindow #choices[data-h2-view=bag] button:hover:not(:disabled){background:#e2e6bb;color:#3c3524;}
+#toolWindow #choices[data-h2-view=bag] button:not(.inventory-item){grid-column:1/-1;justify-content:center;}
+#toolWindow[data-h2-view=mail]{background:#e0c39a url('assets/ui_h1/paper.png');}
+#toolWindow[data-h2-view=mail] #place::before{content:'';display:inline-block;vertical-align:middle;width:36px;height:36px;margin-right:10px;background:url('assets/ui_h2/letter.png') center/contain no-repeat;image-rendering:pixelated;}
+#toolWindow #story[data-h2-view=mail]{background:#fff0ce url('assets/ui_h1/paper.png');border:2px solid #b78e5f;border-left:5px solid #aa7650;border-radius:3px;padding:16px 20px;min-height:80px;box-shadow:2px 3px #b18a5f66;}
+#toolWindow #choices[data-h2-view=mail]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+#toolWindow #choices[data-h2-view=mail] button{margin:0;min-width:0;white-space:normal;}
+#toolWindow #choices[data-h2-view=mail] button[data-h2-sender]{grid-column:1/-1;background:#f8e9c5;color:#503927;border:2px solid #b18c5b;text-align:left;min-height:54px;border-left:5px solid #82936c;}
+#toolWindow #choices[data-h2-view=mail] button[data-h2-sender=Mira]{border-left-color:#719caf;}#toolWindow #choices[data-h2-view=mail] button[data-h2-sender=Elias]{border-left-color:#9a789e;}#toolWindow #choices[data-h2-view=mail] button[data-h2-sender=Rowan]{border-left-color:#a5694e;}
+#toolWindow #choices[data-h2-view=mail] button.h2-unread{background:#fff3d2;font-weight:800;border-left-color:#bd5845;}
+#toolWindow #choices[data-h2-view=mail] button[data-h2-sender]:hover{background:#e5e5bd;}
+#toolWindow[data-h2-view=board]{background:#af7d4d url('assets/ui_h2/cork.png');border-color:#81522f;}
+#toolWindow[data-h2-view=board] #place{background:#67442b url('assets/ui_h1/wood.png');color:#ffedc0;border:2px solid #bd925b;border-radius:4px;padding:8px 14px;}
+#toolWindow[data-h2-view=board] #story{background:#fae9bf url('assets/ui_h1/paper.png');padding:12px 16px;border:2px solid #7f5837;box-shadow:2px 3px #6e492e88;white-space:pre-line;}
+#toolWindow #choices[data-h2-view=board]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+#toolWindow #choices[data-h2-view=board] button{margin:0;min-width:0;white-space:normal;}
+#toolWindow #choices[data-h2-view=board] button.h2-icon{min-height:76px;background:#f6e3b8;border:2px solid #8b6541;color:#4a3525;box-shadow:2px 3px #68472f88;padding:12px 10px;}
+#toolWindow #choices[data-h2-view=board] button.h2-icon:hover{background:#e5e7b9;}
+#toolWindow #choices[data-h2-view=board] button.h2-icon::after{content:'';position:absolute;width:7px;height:7px;background:#a84c3c;border:1px solid #6f332a;border-radius:2px;top:4px;left:50%;box-shadow:1px 1px #d58c65;pointer-events:none;}
+#toolWindow #choices[data-h2-view=books],#toolWindow #choices[data-h2-view=jobs]{display:grid;grid-template-columns:minmax(0,1fr);}
+#toolWindow #choices[data-h2-view=books] button,#toolWindow #choices[data-h2-view=jobs] button{margin:0;}
+#choices[data-h2-view=shop] .h2-icon,#choices[data-h2-view=wardrobe] .h2-icon{width:100%;}
+#choices button[hidden]{display:none!important;}
+.clue-journal{background:#f4e0b5 url('assets/ui_h1/paper.png');color:#4d3826;border:4px solid #a47648;width:min(730px,calc(100vw - 30px));padding:20px;}
+.clue-journal h3{background:#695039 url('assets/ui_h1/wood.png');border:2px solid #ba945b;color:#ffedc4;padding:10px 14px;border-radius:4px;margin:0 0 12px;}
+.clue-journal section{background:#fff0cd;border:1px solid #bf9b68;border-left:4px solid #8b986b;margin:10px 0;padding:10px 14px;box-shadow:1px 2px #bca07366;}
+.clue-journal section h4{color:#4d3826;}.clue-journal h4.h2-icon::before{width:26px;height:26px;flex-basis:26px;}
+.clue-journal section p:last-child{background:#e5e2b9;color:#45513a;padding:6px 9px;border-left:3px solid #8b986b;}
+.loot-dialog .h2-icon{width:100%;display:flex;}
+#toolWindow #choices[data-h2-view=mail] button.h2-icon,#choices[data-h2-view=shop] .h2-icon,#choices[data-h2-view=wardrobe] .h2-icon,#toolWindow #choices[data-h2-view=books] .h2-icon,#toolWindow #choices[data-h2-view=jobs] .h2-icon{display:flex;}
+.h2-loot-result{display:flex;align-items:center;gap:12px;padding:14px;background:#36533b;border:2px solid #b38d59;border-radius:4px;color:#fff0cd;}
+.h2-loot-result img,.loot-fly img{width:48px;height:48px;image-rendering:pixelated;}
+@media(max-width:620px){#toolWindow{padding:13px;}#toolWindow #choices[data-h2-view=bag]{grid-template-columns:repeat(2,minmax(0,1fr));}#toolWindow #choices[data-h2-view=board]{grid-template-columns:1fr;}#toolWindow #choices[data-h2-view=bag] .inventory-item{flex-direction:column;text-align:center;font-size:13px;}#toolWindow #story[data-h2-view=mail]{padding:12px;}}
+@media(max-width:360px){#toolWindow #choices[data-h2-view=bag]{grid-template-columns:1fr;}}
+}

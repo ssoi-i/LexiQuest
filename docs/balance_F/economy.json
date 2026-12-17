@@ -1,0 +1,402 @@
+[
+  {
+    "role": "knight",
+    "accuracy": 0.4,
+    "runs": 10,
+    "pass": 2,
+    "meanAP": 97,
+    "meanWork": 62,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 475,
+    "meanXP": 646,
+    "minGoldAfterGear": 425,
+    "minLevel": 4,
+    "stagePass": [
+      10,
+      10,
+      10,
+      2
+    ]
+  },
+  {
+    "role": "knight",
+    "accuracy": 0.6,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 543,
+    "meanXP": 882,
+    "minGoldAfterGear": 446,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "knight",
+    "accuracy": 0.75,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 800,
+    "meanXP": 1114,
+    "minGoldAfterGear": 714,
+    "minLevel": 6,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "knight",
+    "accuracy": 0.9,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 967,
+    "meanXP": 965,
+    "minGoldAfterGear": 944,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "knight",
+    "accuracy": 1,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 1039,
+    "meanXP": 908,
+    "minGoldAfterGear": 1039,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "ranger",
+    "accuracy": 0.4,
+    "runs": 10,
+    "pass": 4,
+    "meanAP": 94,
+    "meanWork": 59,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 485,
+    "meanXP": 654,
+    "minGoldAfterGear": 465,
+    "minLevel": 4,
+    "stagePass": [
+      10,
+      10,
+      10,
+      4
+    ]
+  },
+  {
+    "role": "ranger",
+    "accuracy": 0.6,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 588,
+    "meanXP": 950,
+    "minGoldAfterGear": 481,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "ranger",
+    "accuracy": 0.75,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 838,
+    "meanXP": 1261,
+    "minGoldAfterGear": 751,
+    "minLevel": 6,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "ranger",
+    "accuracy": 0.9,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 1013,
+    "meanXP": 1155,
+    "minGoldAfterGear": 980,
+    "minLevel": 6,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "ranger",
+    "accuracy": 1,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 81,
+    "meanWork": 46,
+    "meanTrain": 18,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 1084,
+    "meanXP": 1108,
+    "minGoldAfterGear": 1084,
+    "minLevel": 6,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "arcanist",
+    "accuracy": 0.4,
+    "runs": 10,
+    "pass": 0,
+    "meanAP": 97,
+    "meanWork": 57,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 401,
+    "meanXP": 621,
+    "minGoldAfterGear": 372,
+    "minLevel": 4,
+    "stagePass": [
+      10,
+      10,
+      8,
+      0
+    ]
+  },
+  {
+    "role": "arcanist",
+    "accuracy": 0.6,
+    "runs": 10,
+    "pass": 9,
+    "meanAP": 77,
+    "meanWork": 37,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 348,
+    "meanXP": 710,
+    "minGoldAfterGear": 309,
+    "minLevel": 4,
+    "stagePass": [
+      10,
+      10,
+      10,
+      9
+    ]
+  },
+  {
+    "role": "arcanist",
+    "accuracy": 0.75,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 72,
+    "meanWork": 32,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 439,
+    "meanXP": 765,
+    "minGoldAfterGear": 411,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "arcanist",
+    "accuracy": 0.9,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 73,
+    "meanWork": 33,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 577,
+    "meanXP": 719,
+    "minGoldAfterGear": 538,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "arcanist",
+    "accuracy": 1,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 74,
+    "meanWork": 34,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 628,
+    "meanXP": 702,
+    "minGoldAfterGear": 628,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "elementalist",
+    "accuracy": 0.4,
+    "runs": 10,
+    "pass": 1,
+    "meanAP": 96,
+    "meanWork": 56,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 391,
+    "meanXP": 618,
+    "minGoldAfterGear": 353,
+    "minLevel": 4,
+    "stagePass": [
+      10,
+      10,
+      8,
+      1
+    ]
+  },
+  {
+    "role": "elementalist",
+    "accuracy": 0.6,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 76,
+    "meanWork": 36,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 357,
+    "meanXP": 717,
+    "minGoldAfterGear": 329,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "elementalist",
+    "accuracy": 0.75,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 71,
+    "meanWork": 31,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 461,
+    "meanXP": 802,
+    "minGoldAfterGear": 427,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "elementalist",
+    "accuracy": 0.9,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 71,
+    "meanWork": 31,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 573,
+    "meanXP": 752,
+    "minGoldAfterGear": 555,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  {
+    "role": "elementalist",
+    "accuracy": 1,
+    "runs": 10,
+    "pass": 10,
+    "meanAP": 71,
+    "meanWork": 31,
+    "meanTrain": 23,
+    "meanReserved": 17,
+    "meanGoldAfterGear": 616,
+    "meanXP": 738,
+    "minGoldAfterGear": 616,
+    "minLevel": 5,
+    "stagePass": [
+      10,
+      10,
+      10,
+      10
+    ]
+  }
+]

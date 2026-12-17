@@ -24,7 +24,7 @@ def seen(d):
 def invalid(e): return jsonify(error='Invalid request'),400
 @app.post('/api/question')
 def question():
-    d=data(); return jsonify(select_question(d.get('skill'),d.get('mastery',{}),seen(d)))
+    d=data(); return jsonify(select_question(d.get('skill'),d.get('mastery',{}),seen(d),d.get('levels'),d.get('floor',0),d.get('ceiling',3),d.get('context'),d.get('exclude')))
 @app.post('/api/review')
 def review():
     from trial_engine import public
@@ -42,8 +42,9 @@ def answer():
 @app.post('/api/cast')
 def cast():
     from trial_engine import model, valid_mastery
+    from learning_engine import evaluate
     d=data(); q=lookup(d.get('id')); c=d.get('choice'); m=d.get('mastery')
-    if not q or type(c) is not int or not 0<=c<len(q['options']) or not valid_mastery(m): raise ValueError('Invalid cast')
-    correct=c==q['answer']
-    return jsonify(correct=correct, mastery=model.update(m,correct,False))
+    if not q or not valid_mastery(m): raise ValueError('Invalid cast')
+    correct,explanation=evaluate(q,c)
+    return jsonify(correct=correct, mastery=model.update(m,correct,False),explanation=explanation)
 if __name__=='__main__': app.run(host='127.0.0.1',debug=False)

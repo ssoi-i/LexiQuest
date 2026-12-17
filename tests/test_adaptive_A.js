@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),A=require('../static/adaptive');
+const q=(i,level=0,point='third_person')=>({id:'test-'+i,level,point});
+const s={mastery:{third_person:.3}};A.init(s);assert.equal(s.adaptive.third_person.level,0);
+for(let i=0;i<3;i++)A.record(s,q(i),true);assert.equal(s.adaptive.third_person.level,1);
+for(let i=3;i<6;i++)A.record(s,q(i,1),true);assert.equal(s.adaptive.third_person.level,2);
+for(let i=6;i<9;i++)A.record(s,q(i,2),true);assert.equal(s.adaptive.third_person.level,3);
+let save=JSON.parse(JSON.stringify(s));A.init(save);assert.equal(save.adaptive.third_person.level,3);
+A.record(save,q(9,3),false);A.record(save,q(10,3),false);assert.equal(save.adaptive.third_person.level,2);assert.equal(save.adaptive.animal_words.level,0);
+let before=save.mastery.third_person;A.record(save,q(11,2),true,{assisted:true});A.record(save,q(12,2),false,{timeout:true});assert.equal(save.mastery.third_person,before);assert.equal(save.history.at(-1).correct,null);
+A.record(save,q(10,3),true);assert.equal(save.mastery.third_person,before);assert.equal(save.history.at(-1).evidence,false);
+for(let i=20;i<23;i++)A.record(save,q(i,1),true);assert.equal(save.adaptive.third_person.level,2,'fallback below target must not promote');
+let p=A.pick(save,[q(40,0),q(41,2),q(42,3)]);assert.equal(p.id,'test-41');assert.equal(A.pick(save,[q(40,0),q(42,3)],{floor:2}).id,'test-42');assert.equal(A.pick(save,[q(40,0)],{floor:2}),null);
+assert.equal(A.pick(save,[q(41,2)],{exclude:['test-41']}),null);
+const old={mastery:{third_person:.8},history:[]};A.init(old);assert.equal(old.adaptive.third_person.level,2);assert.equal(old.mastery.third_person,.8);
+console.log('A: 19 assertions passed (streak, isolation, save, fallback, evidence, migration)');

@@ -1,0 +1,4 @@
+LexiQuest H5a.4 — Invitation & Portrait Refinement
+Base: H5a.3. Overwrite relative paths, restart Flask, Ctrl+F5.
+Restore H5a.2 portrait compositions; only original blank side bands recolored, no zoom. Original H5a.2 boss phase portrait crops restored byte-for-byte; battle illustrations unchanged. All ordinary dialogue frames contain full images. Front letter rebuilt as flowing HTML, with a separate letterhead, bottom padding, and illustrated route/badge attachments on right (below on narrow screens). Same renderer in prologue and bag; rear letter/sealed envelope unchanged. No new unlocks, text changes, AP or stats.
+Validation: Chromium static template with real prologue function at 1440, 1024 and 390 widths, full text and flip; selected JS regression (H4 art, H5a.1/2, map, NPC, G2b) passed. No complete Flask session or inventory click-through.

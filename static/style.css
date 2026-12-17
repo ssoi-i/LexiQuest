@@ -54,3 +54,174 @@
 #sideCollapse,#sideExpand{display:none!important}.xp-link{padding:2px 4px;font-size:.8rem;width:100%;text-align:left}#learningXP progress{display:block;width:100%;height:6px;accent-color:#b89a60}#floatingGuide strong,.master-dialog strong{color:#ffe3a6;font-weight:700}
 .town-work{max-width:min(680px,92vw);max-height:85vh;overflow:auto}.town-work .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}.town-work small{display:block;margin:4px 0 12px}.town-work p{white-space:pre-wrap}.town-work button{margin:3px 0}
 .master-line strong,.master-line b,.master-line p strong,.novel-copy strong{color:#694322!important;font-weight:700}.days-dialog .day-note strong{color:#ffe3a6}.days-dialog .day-note{padding:4px 8px}.days-dialog .master-line{margin:8px 0}
+
+/* H5b1: portrait fit fix, map panel refresh, prologue letter repaint */
+#dialogueBox #npcPortrait,
+#novelStage #npcPortrait,
+.master-line img,
+.personal-portrait{
+  aspect-ratio:1 / 1;
+  object-fit:cover !important;
+  object-position:center 20%;
+  background:#ead8b7;
+  border:2px solid #af895c;
+  box-shadow:inset 0 0 0 1px #f6ebd3, 0 2px 8px #00000014;
+  overflow:hidden;
+}
+#dialogueBox #npcPortrait{width:clamp(112px,28%,220px);border-radius:8px;padding:0}
+#novelStage #npcPortrait{width:clamp(96px,26%,190px);border-radius:8px}
+.master-line img{width:min(178px,30%);border-radius:8px}
+.personal-portrait{width:clamp(100px,25%,176px);border-radius:8px}
+
+#atlasPanel{
+  min-height:520px;
+  height:auto;
+  background:#e8d9b5;
+  background-image:none;
+  padding:16px;
+}
+#atlasPanel .atlas-map{
+  position:relative;
+  min-height:430px;
+  border:2px solid #9b8050;
+  border-radius:14px;
+  overflow:hidden;
+  background:url('assets/ui/edemir_map.png') center/cover no-repeat;
+  box-shadow:inset 0 0 0 1px #f5e6c3;
+}
+#atlasPanel .map-poi{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+#atlasPanel .map-poi::before{
+  content:"";
+  display:block;
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  border:2px solid #5a412a;
+  background:#d9bb7f;
+  margin:0 auto 6px;
+  box-shadow:0 1px 3px #0003;
+}
+#atlasPanel .map-poi span{
+  display:block;
+  min-width:84px;
+  max-width:140px;
+  padding:5px 8px;
+  text-align:center;
+  font-size:12px;
+  line-height:1.35;
+  color:#4c3624;
+  background:#f4e8cded;
+  border:1px solid #a38458;
+  border-radius:999px;
+}
+#atlasPanel .map-poi[data-state="current"]::before{background:#82a86e}
+#atlasPanel .map-poi[data-state="current"] span{background:#edf5e8}
+#atlasPanel .map-poi[data-state="new"]::before{background:#d8c48d}
+#atlasPanel .map-poi[data-state="locked"]::before{background:#7e6d5d}
+#atlasPanel .map-poi[data-state="locked"] span{background:#d8d0c4;color:#5b5045}
+#atlasPanel .atlas-legend{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  margin-top:12px;
+  color:#493522;
+}
+#atlasPanel .atlas-legend strong{color:#5e4128}
+#atlasPanel .atlas-legend span{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 10px;
+  border:1px solid #ae8f62;
+  border-radius:999px;
+  background:#f4e8cd;
+}
+#atlasPanel .atlas-legend span::before{content:"";width:10px;height:10px;border-radius:50%;background:#d8c48d;border:1px solid #5a412a}
+#atlasPanel .atlas-legend .current::before{background:#82a86e}
+#atlasPanel .atlas-legend .locked::before{background:#7e6d5d}
+@media(max-width:700px){#atlasPanel{min-height:430px;padding:10px}#atlasPanel .atlas-map{min-height:340px}#atlasPanel .map-poi span{min-width:70px;font-size:11px;padding:4px 6px}}
+
+.master-envelope.letter-closed{
+  display:block;
+  margin:18px auto;
+  width:min(520px,100%);
+  min-height:260px;
+  padding:190px 18px 18px;
+  border:0;
+  border-radius:0;
+  background:url('assets/ui/letter_sealed.png') center/contain no-repeat;
+  color:#5a3d27;
+  font-size:1.1rem;
+  font-weight:700;
+  text-align:center;
+  text-shadow:0 1px 0 #fff6;
+  box-shadow:none;
+}
+.master-envelope.letter-closed:hover{filter:brightness(1.04)}
+.master-paper.letter-front,
+.master-paper.letter-back{
+  max-width:860px;
+  min-height:980px;
+  padding:160px 120px 120px;
+  border:0;
+  box-shadow:none;
+  color:#4a3726;
+  line-height:1.95;
+}
+.master-paper.letter-front{background:url('assets/ui/letter_front.png') center/100% 100% no-repeat}
+.master-paper.letter-back{background:url('assets/ui/letter_back.png') center/100% 100% no-repeat;padding-top:380px;padding-bottom:180px;text-align:center;font-size:1.2rem;line-height:2.3}
+#prologue .master-paper.letter-front,#prologue .master-paper.letter-back{margin:10px auto}
+@media(max-width:900px){
+  .master-paper.letter-front,.master-paper.letter-back{max-width:100%;min-height:auto;padding:18vw 11vw 11vw;font-size:clamp(.95rem,2.2vw,1rem);line-height:1.7}
+  .master-paper.letter-back{padding-top:33vw;padding-bottom:16vw;font-size:clamp(1rem,2.4vw,1.15rem);line-height:1.9}
+  .master-envelope.letter-closed{min-height:46vw;padding-top:34vw}
+}
+
+/* H5b1 final fit: maintain square portrait frames regardless of old fixed height. */
+#game article #novelStage #dialogueBox #npcPortrait:not([hidden]), .master-line img, .personal-portrait {height:auto !important;aspect-ratio:1 / 1;object-fit:cover !important;object-position:center;box-sizing:border-box;flex-shrink:0;padding:0;}
+#atlasPanel {min-height:0;}
+#atlasPanel .atlas-map {width:100%;height:auto;min-height:0;aspect-ratio:1200 / 780;background-size:100% 100%;}
+#atlasPanel .map-poi span {min-width:0;max-width:none;white-space:nowrap;}
+.master-envelope.letter-closed{aspect-ratio:720/460;min-height:0;padding:0 12px 10%;display:flex;align-items:flex-end;justify-content:center;}
+.master-paper.letter-front,.master-paper.letter-back{box-sizing:border-box;white-space:pre-wrap;overflow-wrap:anywhere;}
+@media(max-width:600px){#atlasPanel{padding:6px}#atlasPanel .map-poi span{font-size:9px;padding:2px 3px}#atlasPanel .map-poi::before{width:8px;height:8px;margin-bottom:2px}.master-envelope.letter-closed{min-height:0;padding:0 8px 9%;}}
+
+/* H5 portrait / atlas / letter final polish. */
+#npcPortrait:not([hidden]),#game article #novelStage #dialogueBox #npcPortrait:not([hidden]),.master-line img,.personal-portrait{height:auto!important;aspect-ratio:1!important;object-fit:cover!important;object-position:center!important;padding:0!important;flex-shrink:0;}
+#atlasPanel .atlas-map{aspect-ratio:600/390;background-size:100% 100%;}
+#atlasPanel .map-poi span{font-weight:600;box-shadow:0 1px 2px #593c2922;}
+#atlasPanel .map-poi[data-state="locked"] span{opacity:.82;}
+#prologueChoices .master-envelope.letter-closed{width:min(520px,100%);margin:14px auto;padding:0 8px 10%;align-items:flex-end;justify-content:center;text-align:center;}
+.master-paper.letter-front,.master-paper.letter-back{width:min(100%,700px);margin:12px auto;min-height:0;max-width:100%;border:0!important;border-radius:0!important;box-shadow:none;padding:clamp(55px,10vw,100px) clamp(20px,7vw,70px) clamp(28px,6vw,55px);background-size:100% 100%!important;font-size:clamp(.95rem,2vw,1.06rem);line-height:1.85;color:#4b3426;white-space:pre-wrap;}
+.master-paper.letter-back{min-height:clamp(270px,52vw,460px);display:grid;place-content:center;padding:clamp(35px,6vw,70px) clamp(20px,7vw,70px);font-style:italic;line-height:2.25;}
+.master-paper.letter-back[hidden],.master-paper.letter-front[hidden]{display:none!important;}
+@media(max-width:520px){#atlasPanel .map-poi span{display:none}#atlasPanel .map-poi[data-state="current"] span{display:block;font-size:10px}#atlasPanel .atlas-map{min-height:0}.atlas-location-list{display:grid;grid-template-columns:1fr 1fr;gap:4px;font-size:.78rem;color:#493522}}
+.atlas-location-list{display:flex;flex-wrap:wrap;gap:6px 12px;padding:8px 0;font-size:.83rem;color:#493522}.atlas-location-list span{display:inline-block;}
+
+/* H5a.4 — preserve full portrait framing and reflow the invitation, no image stretching. */
+#npcPortrait:not([hidden]),#game article #novelStage #dialogueBox #npcPortrait:not([hidden]),.master-line img,.personal-portrait{object-fit:contain!important;object-position:center center!important;aspect-ratio:1!important;height:auto!important;max-height:none;image-rendering:auto;box-sizing:border-box;background:#f2e3cb;}
+.master-line>div{min-width:0;flex:1;overflow-wrap:anywhere;}
+#prologue{max-width:1100px;} 
+.invitation-spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,185px);gap:18px;align-items:start;width:100%;max-width:990px;margin:18px auto 24px;min-width:0;}
+#prologue .invitation-spread .master-paper.invitation-front-v2,.master-dialog .invitation-spread .master-paper.invitation-front-v2{width:100%;max-width:none;min-width:0;margin:0;padding:22px clamp(22px,4vw,42px) 36px!important;border:3px double #9e774b!important;border-radius:3px!important;background:#f2dfb6 url('assets/ui_h1/paper.png') repeat!important;background-size:auto!important;box-shadow:inset 0 0 0 5px #e3c99b,0 5px 12px #21160f35;color:#4b3426;line-height:1.85;white-space:normal;font-size:clamp(.95rem,1.3vw,1.06rem);}
+.invitation-letterhead{display:flex;flex-direction:column;align-items:center;gap:2px;margin:0 0 20px;padding:0 0 13px;border-bottom:1px solid #bc9866;color:#815630;font-size:.82rem;letter-spacing:.22em;}
+.invitation-letterhead img{display:block;width:62px;height:50px;object-fit:contain;image-rendering:pixelated;}
+.invitation-body p{margin:0 0 1.12em;white-space:pre-line;line-height:1.85;overflow-wrap:anywhere;text-align:left;}
+.invitation-body p:last-child{margin-bottom:0;text-align:right;}
+.invitation-attachments{display:flex;flex-direction:column;gap:14px;min-width:0;padding:12px 10px;background:#d8bd8b;border:2px solid #9f7950;border-radius:5px;box-shadow:0 3px 9px #27190f35;color:#533b27;}
+.invitation-attachments h4{margin:0 0 1px;text-align:center;font-size:.9rem;letter-spacing:.09em;}
+.invitation-attachment{margin:0;padding:9px 7px;background:#f3e4c3;border:1px solid #b99a6b;box-shadow:1px 3px 4px #62482622;border-radius:2px;}
+.invitation-attachment img{display:block;width:100%;height:auto;object-fit:contain;image-rendering:pixelated;}
+.invitation-attachment:last-child img{max-width:120px;margin:auto;}
+.invitation-attachment figcaption{text-align:center;margin-top:7px;line-height:1.45;}
+.invitation-attachment figcaption strong{display:block;font-size:.87rem;color:#68482d;}
+.invitation-attachment figcaption small{display:block;font-size:.72rem;color:#775d43;letter-spacing:0;margin-top:4px;}
+@media(max-width:740px){.invitation-spread{grid-template-columns:minmax(0,1fr);gap:12px;}.invitation-attachments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;}.invitation-attachments h4{grid-column:1/-1;}.invitation-attachment img{max-height:142px;}.invitation-attachment:last-child img{max-height:100px;}}
+@media(max-width:420px){#prologue .invitation-spread .master-paper.invitation-front-v2,.master-dialog .invitation-spread .master-paper.invitation-front-v2{padding:18px 18px 28px!important;}.invitation-attachments{gap:7px;padding:8px 6px;}.invitation-attachment{padding:6px 4px;}}
+/* Reading the front is its own stationery view; do not waste a screen on the town banner. */
+#prologue:has(.invitation-spread)>.scene,#prologue:has(.invitation-spread)>#prologueText:empty{display:none;}

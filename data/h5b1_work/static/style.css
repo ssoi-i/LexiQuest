@@ -1,0 +1,183 @@
+*{box-sizing:border-box}body{margin:0;background:#182820;color:#e8d9b5;font:16px Georgia,'Microsoft JhengHei',serif}header{padding:18px 5%;border-bottom:1px solid #806c48;letter-spacing:3px}small{font-size:12px;letter-spacing:0;color:#a6b9a0}main{max-width:1100px;margin:35px auto;padding:0 18px}.panel{background:#22332a;border:1px solid #9b845b;border-radius:8px;padding:24px;box-shadow:0 8px 25px #101a16}.hero{text-align:center;padding:70px 20px}h1{font-size:clamp(40px,8vw,76px);letter-spacing:5px;margin:0}h2{font-weight:normal}button{background:#354b37;color:#f0dfb7;border:1px solid #b49a72;padding:12px 18px;border-radius:4px;cursor:pointer;margin:5px}button:hover{background:#50654a}#create,#game{display:grid;grid-template-columns:1fr 1fr;gap:18px}#game{grid-template-columns:320px 1fr}[hidden]{display:none!important}label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}input,select{width:58%;background:#182820;color:#e8d9b5;border:1px solid #806c48;padding:8px}svg{width:100%;height:auto;max-height:350px}.portraits{display:flex;align-items:center;gap:8px}.portraits svg:first-child{width:55%}.portraits svg:last-child{width:45%}.muted,small{color:#a6b9a0}.stat{margin:8px 0}.track{height:7px;background:#101e18;border-radius:4px}.fill{height:100%;background:#b49a72}.scene{background:linear-gradient(#647e76,#344c37);padding:65px 5px;text-align:center;font-size:32px;border:1px solid #806c48}blockquote{margin:15px 0;padding:15px;border-left:3px solid #b49a72;background:#302d24}#choices button{display:block;width:100%;text-align:left;margin:8px 0}@media(max-width:700px){#create,#game{grid-template-columns:1fr}}
+
+@media(min-width:701px){body:has(#game:not([hidden])) main{margin:12px auto}#game{height:calc(100dvh - 100px);min-height:0;align-items:stretch}#game>aside,#game>article{overflow-y:auto;min-height:0}#game .portraits svg{max-height:210px}}#answers button{display:block;width:100%;text-align:left}#mastery{font-size:13px;line-height:1.7}#trial{border-top:1px solid #806c48;margin-top:18px}button:disabled{opacity:.55;cursor:default}
+.scene[data-place="旅館"]{background:linear-gradient(#8c6c46,#4b3327)}.scene[data-place="村莊"]{background:linear-gradient(#788d83,#746344)}.scene[data-place="圖書館"]{background:linear-gradient(#796447,#342b24)}#clock,#resources,#quest{font-size:14px;color:#d6c29a}#status{white-space:pre-wrap;line-height:1.7}
+#atlasPanel{position:relative;height:340px;background:#e8d9b5;border:2px solid #9b8050;border-radius:12px;margin:12px 0;background-image:linear-gradient(90deg,transparent 49%,#aa9064 49%,#aa9064 51%,transparent 51%),linear-gradient(0deg,transparent 49%,#aa9064 49%,#aa9064 51%,transparent 51%);}
+#atlasPanel[hidden]{display:none}.map-node{position:absolute;transform:translate(-50%,-50%);max-width:30%;font-size:12px;white-space:normal}#thought{font-style:italic;border-left:2px solid #b89a60;padding-left:8px;font-size:.9rem}
+
+.trait{border:1px solid #9b845b;padding:8px;margin:6px 0;border-radius:4px}.trait.positive{color:#b5d7a5}.trait.negative{color:#f0a6a0}.trait.mixed{color:#e8cb83}#traitList{white-space:pre-line;font-size:13px;line-height:1.6}
+
+.sprite-art image{image-rendering:pixelated}.sprite-art svg{overflow:hidden}
+/* Character creator: compact parchment controls, sticky live preview. */
+#create{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}#create>.panel{background:#eee1c6;color:#493a2b;border-color:#b99b64}#create h2,#create h3{color:#64482e}#create .muted{color:#796449}#create input,#create select{background:#f9efd9;color:#493a2b;border-color:#ad9369}#create button{background:#765b3e;color:#fff0d4;border-color:#a98a59}#create button:hover{background:#8b6c49}#create .native-appearance{display:none}.appearance-control{width:58%;display:flex;align-items:center;justify-content:space-between;gap:4px}.appearance-control button{margin:0;padding:4px 12px;font-size:22px;line-height:1.2}.appearance-count{font-variant-numeric:tabular-nums;text-align:center;min-width:48px}.appearance-control .swatch{width:28px;height:28px;padding:0;border:2px solid #b59a72;border-radius:5px}.appearance-control .swatch[aria-pressed=true]{outline:2px solid #674a30;outline-offset:2px}#create .trait.positive{color:#365b36}#create .trait.negative{color:#983e36}#create .trait.mixed{color:#795b20}.companion-card{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid #a58b60;border-radius:6px}.companion-card p{font-size:13px;margin:5px 0}.companion-art{width:90px;height:100px;object-fit:contain;image-rendering:pixelated}.companion-placeholder{display:grid;place-items:center;width:90px;height:100px;font-size:42px;background:#b49a7220;border-radius:6px}.companion-section{margin:12px 0}.companion-section summary{cursor:pointer;margin-bottom:8px}@media(min-width:701px){.creator-preview{position:sticky;top:16px}}@media(max-width:700px){#create{grid-template-columns:1fr}.creator-preview{grid-row:1}}
+
+.art-gallery{margin:12px 0}.art-gallery summary{cursor:pointer;font-weight:bold}.art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.art-grid a{display:block;background:#d9c8a7;border:1px solid #ad9369;border-radius:6px;padding:4px}.art-grid img{display:block;width:100%;height:170px;object-fit:contain}
+
+.live-art image{image-rendering:auto}
+
+.companion-card [hidden]{display:none!important}#create .companion-art{width:160px;height:180px;flex-shrink:0}#game .companion-art{width:112px;height:128px;flex-shrink:0}@media(max-width:450px){#create .companion-art{width:105px;height:125px}}
+
+#npcPortrait{display:block;max-width:100%;width:220px;height:290px;object-fit:contain;margin:12px auto}#npcPortrait[hidden]{display:none}
+
+/* Scene art: independent backgrounds, no baked-in NPCs. */
+.scene{padding:0;aspect-ratio:3/2;position:relative;overflow:hidden;border-radius:8px;background-size:cover!important;background-position:center!important;box-shadow:0 4px 14px #0004}
+.scene[data-place="旅館"]{background-image:url('assets/backgrounds/inn.webp')}
+.scene[data-place="村莊"]{background-image:url('assets/backgrounds/plaza.webp')}
+.scene[data-place="森林"]{background-image:url('assets/backgrounds/forest.webp')}
+.scene[data-place="圖書館"]{background-image:url('assets/backgrounds/library.webp')}
+.scene::after{content:"";position:absolute;inset:0;pointer-events:none;transition:background .5s}
+.scene[data-light="dusk"]::after{background:rgba(122,64,29,.16)}
+.scene[data-light="night"]::after{background:rgba(14,25,70,.42)}
+.scene[data-place="旅館"][data-light="night"]::after,.scene[data-place="圖書館"][data-light="night"]::after{background:rgba(14,25,70,.16)}
+
+.scene[data-place="森林深處"]{background-image:linear-gradient(#10251d55,#10251d88),url("assets/backgrounds/forest.webp")}
+.scene[data-place="訓練場"]{background-image:url("assets/backgrounds/plaza.webp")}
+
+.local-group:not(:empty){border-top:1px solid #a28b61;padding:12px 0;margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}.local-group:not(:empty)::before{content:attr(aria-label);display:block;flex-basis:100%;font-weight:bold}.local-group:empty{display:none}
+
+.scene[data-place="古代遺跡"]{background-image:linear-gradient(#322a2755,#322a2799),url("assets/backgrounds/library.webp")}
+.scene[data-place="沉默高塔"]{background-image:linear-gradient(#11152a88,#11152acc),url("assets/backgrounds/forest.webp")}
+.report-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.report-grid>div{border:1px solid #9b845b;padding:12px;border-radius:6px}.report-grid h3{margin:8px 0}#report progress{width:100%;accent-color:#a9bd83}#report table{width:100%;border-collapse:collapse;overflow-wrap:anywhere}#report td{padding:8px;border-bottom:1px solid #9b845b;font-size:14px}#report tr:first-child{font-weight:bold}@media print{body{background:white;color:black}header,.report-actions{display:none}main{margin:0;padding:0;max-width:none}#report{background:white;color:black;box-shadow:none;border:0;padding:0}#report small{color:#333}#report svg{background:#22332a;color:white;print-color-adjust:exact}#report tr{break-inside:avoid}}
+
+#guideToast{position:fixed;top:55px;left:16px;z-index:100;max-width:min(480px,90vw);padding:14px;background:#354a3a;color:#f0e5ce;border:1px solid #b89a60;border-radius:8px;box-shadow:0 4px 20px #0005}#guideToast[hidden]{display:none}#guideToast button{margin-left:10px}#guideToast.odd{background:#30271e;border-color:#8f738f;animation:oddShift .5s ease-out}@keyframes oddShift{0%{transform:translateX(-4px);opacity:.65}50%{transform:translateX(4px)}100%{transform:none;opacity:1}}@media(prefers-reduced-motion:reduce){#guideToast.odd{animation:none}}
+#prologue{max-width:850px;margin:auto}#prologueText{line-height:2;min-height:6em;font-size:1.1rem}#prologueChoices button{display:block;margin:8px 0;width:100%;text-align:left}#dialogueBox{display:flex;align-items:flex-start;gap:18px}#dialogueBox:has(#npcPortrait:not([hidden])){background:#e9dcc0;color:#493a2c;border:2px solid #b89a60;border-radius:10px;padding:16px;margin:12px 0}#dialogueBox #npcPortrait{width:clamp(85px,22%,160px);height:auto;aspect-ratio:1;object-fit:cover;object-position:center top;margin:0;flex-shrink:0}#dialogueBox #status{flex:1;margin:0;line-height:1.9}#dialogueBox:has(#npcPortrait[hidden]):has(#status:empty){display:none}#game article .scene{aspect-ratio:16/9}body:has(#game:not([hidden])) main{max-width:1450px}#game details summary{cursor:pointer}
+
+#dialogueBox #npcPortrait{width:clamp(100px,28%,220px);object-fit:contain;background:#d9c9aa;border:1px solid #b89a60;border-radius:8px}#npcPortrait.portrait-enter{animation:portraitIn .24s ease-out}#npcPortrait[data-mood=annoyed]{filter:brightness(.92)}#npcPortrait[data-mood=sad]{filter:saturate(.72)}@keyframes portraitIn{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){#npcPortrait.portrait-enter{animation:none}}
+/* Novel scene overlay; original action handlers and DOM IDs remain intact. */
+#novelStage{position:relative;isolation:isolate;overflow:hidden;border-radius:9px;background:#182820}#novelStage .scene{min-height:360px}#novelStage #dialogueBox{display:none}#novelStage[data-mode=line] #dialogueBox{display:flex;position:absolute;bottom:0;left:0;right:0;z-index:3;margin:10px;padding:14px;max-height:90%;overflow:auto;box-shadow:0 4px 24px #0009;background:#eee0c9f5;animation:novelFade .22s ease-out}#novelStage #npcPortrait{width:clamp(90px,26%,220px);align-self:center} .novel-copy{flex:1;min-width:0;text-align:left}.novel-copy strong{color:#785131}.novel-copy p{white-space:pre-wrap;line-height:1.8;margin:8px 0}.novel-copy button{float:right;padding:7px 14px}#novelStage[data-mode=line] #choices{display:none}#novelStage[data-mode=choices] #choices{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:safe center;align-items:center;overflow:auto;padding:48px 12% 20px;background:#10191080;animation:novelFade .22s ease-out}#novelStage #choices button{width:min(100%,520px);flex-shrink:0;text-align:center;background:#26382feb;box-shadow:0 3px 9px #0005;margin:5px 0}#novelStage #choices button:hover{background:#50654a}#novelBack{position:absolute;top:5px;left:5px;z-index:4;padding:6px 10px}#novelStage[data-mode=line]~#status,#novelStage[data-mode=choices]~#status{display:none}#novelLogDialog{max-width:min(700px,90vw);max-height:80vh;background:#e9dcc0;color:#493a2c;border:2px solid #b89a60;border-radius:8px}#novelLogDialog::backdrop{background:#0009}#novelHistory p{line-height:1.8;border-bottom:1px solid #b89a60;padding:8px}@keyframes novelFade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@media(max-width:700px){#novelStage .scene{min-height:420px}#novelStage[data-mode=line] #dialogueBox{gap:9px;padding:9px}#novelStage #npcPortrait{width:85px}#novelStage[data-mode=choices] #choices{padding-inline:5%}}@media(prefers-reduced-motion:reduce){#novelStage *{animation:none!important}}
+.master-dialog{width:min(900px,94vw);max-height:90vh;background:#30271e;color:#f0e5ce;border:2px solid #b89a60;border-radius:12px;padding:18px;overflow:auto}.master-dialog::backdrop{background:#151810c9}.master-bg{height:220px;min-height:120px;border-radius:8px}.master-line{display:flex;gap:18px;align-items:center;background:#f0e5ce;color:#30271e;padding:16px;border-radius:8px;min-height:130px}.master-line img{width:min(190px,30%);aspect-ratio:1;object-fit:contain}.master-line p,#prologueText,.master-paper{white-space:pre-wrap;line-height:1.8}.master-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.master-envelope{display:block;margin:20px auto;width:min(360px,90%);min-height:150px;background:#d7bd89;color:#572d24;border:3px double #785131;white-space:pre-line;font-size:1.4rem}.master-paper{margin:16px auto;padding:32px;background:#f0e5ce;color:#493522;border:3px double #b89a60;max-width:540px;box-shadow:0 6px 20px #0005}#masterJournal{margin:8px}
+
+.goal-fold{margin:8px 0;padding:8px;border:1px solid #9b8358;border-radius:6px;font-size:.85rem}.goal-fold summary{cursor:pointer;font-weight:bold}.goal-fold #dailyGoal p{margin:6px 0;line-height:1.5}.goal-fold #dailyGoal button{font-size:.8rem;padding:5px}
+
+/* Independent floating guide and content-sized prologue */
+#floatingGuide{position:fixed;left:0;top:55px;z-index:100;display:flex;align-items:flex-start;max-width:calc(100vw - 12px);color:#f0e5ce}#guideContent{width:min(360px,calc(100vw - 65px));box-sizing:border-box;background:#354a3a;border:1px solid #b89a60;border-radius:0 8px 8px 0;padding:12px;box-shadow:0 4px 20px #0005;max-height:65vh;overflow:auto}#guideFold{flex:none;margin:0;padding:8px;min-width:32px;border-radius:0 6px 6px 0}#floatingGuide.folded #guideContent{display:none}#floatingGuide #guideToast{position:static;max-width:none;padding:8px 0;margin:6px 0;box-shadow:none;border:0;border-bottom:1px solid #b89a60;border-radius:0}#floatingGuide #guideToast[hidden]{display:none}#floatingGuide #guideToast button{margin:5px 0 0;padding:4px 8px;font-size:.8rem}#floatingGuide #dailyGoal p{margin:6px 0;line-height:1.5}#floatingGuide #dailyGoal button{padding:5px 8px;font-size:.85rem}.guide-heading{font-weight:bold;margin-bottom:8px}body:not(:has(#game:not([hidden]))) #floatingGuide{display:none}#prologue #prologueText{min-height:0;height:auto;margin:12px 0;line-height:1.7}#prologue #prologueText:empty{display:none}#prologue #prologueChoices{margin:8px 0 0;padding:0;min-height:0;height:auto}#prologue #prologueChoices .master-envelope{min-height:90px;height:auto;margin:12px auto;padding:16px;width:min(100%,420px);text-align:center}#prologue #prologueChoices button{margin:6px 0}#prologue .master-paper{margin:10px auto;padding:20px}
+#sideCollapse,#sideExpand{display:none!important}.xp-link{padding:2px 4px;font-size:.8rem;width:100%;text-align:left}#learningXP progress{display:block;width:100%;height:6px;accent-color:#b89a60}#floatingGuide strong,.master-dialog strong{color:#ffe3a6;font-weight:700}
+.town-work{max-width:min(680px,92vw);max-height:85vh;overflow:auto}.town-work .work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}.town-work small{display:block;margin:4px 0 12px}.town-work p{white-space:pre-wrap}.town-work button{margin:3px 0}
+.master-line strong,.master-line b,.master-line p strong,.novel-copy strong{color:#694322!important;font-weight:700}.days-dialog .day-note strong{color:#ffe3a6}.days-dialog .day-note{padding:4px 8px}.days-dialog .master-line{margin:8px 0}
+
+/* H5b1: portrait fit fix, map panel refresh, prologue letter repaint */
+#dialogueBox #npcPortrait,
+#novelStage #npcPortrait,
+.master-line img,
+.personal-portrait{
+  aspect-ratio:1 / 1;
+  object-fit:cover !important;
+  object-position:center 20%;
+  background:#ead8b7;
+  border:2px solid #af895c;
+  box-shadow:inset 0 0 0 1px #f6ebd3, 0 2px 8px #00000014;
+  overflow:hidden;
+}
+#dialogueBox #npcPortrait{width:clamp(112px,28%,220px);border-radius:8px;padding:0}
+#novelStage #npcPortrait{width:clamp(96px,26%,190px);border-radius:8px}
+.master-line img{width:min(178px,30%);border-radius:8px}
+.personal-portrait{width:clamp(100px,25%,176px);border-radius:8px}
+
+#atlasPanel{
+  min-height:520px;
+  height:auto;
+  background:#e8d9b5;
+  background-image:none;
+  padding:16px;
+}
+#atlasPanel .atlas-map{
+  position:relative;
+  min-height:430px;
+  border:2px solid #9b8050;
+  border-radius:14px;
+  overflow:hidden;
+  background:url('assets/ui/edemir_map.png') center/cover no-repeat;
+  box-shadow:inset 0 0 0 1px #f5e6c3;
+}
+#atlasPanel .map-poi{
+  position:absolute;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+#atlasPanel .map-poi::before{
+  content:"";
+  display:block;
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  border:2px solid #5a412a;
+  background:#d9bb7f;
+  margin:0 auto 6px;
+  box-shadow:0 1px 3px #0003;
+}
+#atlasPanel .map-poi span{
+  display:block;
+  min-width:84px;
+  max-width:140px;
+  padding:5px 8px;
+  text-align:center;
+  font-size:12px;
+  line-height:1.35;
+  color:#4c3624;
+  background:#f4e8cded;
+  border:1px solid #a38458;
+  border-radius:999px;
+}
+#atlasPanel .map-poi[data-state="current"]::before{background:#82a86e}
+#atlasPanel .map-poi[data-state="current"] span{background:#edf5e8}
+#atlasPanel .map-poi[data-state="new"]::before{background:#d8c48d}
+#atlasPanel .map-poi[data-state="locked"]::before{background:#7e6d5d}
+#atlasPanel .map-poi[data-state="locked"] span{background:#d8d0c4;color:#5b5045}
+#atlasPanel .atlas-legend{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  margin-top:12px;
+  color:#493522;
+}
+#atlasPanel .atlas-legend strong{color:#5e4128}
+#atlasPanel .atlas-legend span{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:4px 10px;
+  border:1px solid #ae8f62;
+  border-radius:999px;
+  background:#f4e8cd;
+}
+#atlasPanel .atlas-legend span::before{content:"";width:10px;height:10px;border-radius:50%;background:#d8c48d;border:1px solid #5a412a}
+#atlasPanel .atlas-legend .current::before{background:#82a86e}
+#atlasPanel .atlas-legend .locked::before{background:#7e6d5d}
+@media(max-width:700px){#atlasPanel{min-height:430px;padding:10px}#atlasPanel .atlas-map{min-height:340px}#atlasPanel .map-poi span{min-width:70px;font-size:11px;padding:4px 6px}}
+
+.master-envelope.letter-closed{
+  display:block;
+  margin:18px auto;
+  width:min(520px,100%);
+  min-height:260px;
+  padding:190px 18px 18px;
+  border:0;
+  border-radius:0;
+  background:url('assets/ui/letter_sealed.png') center/contain no-repeat;
+  color:#5a3d27;
+  font-size:1.1rem;
+  font-weight:700;
+  text-align:center;
+  text-shadow:0 1px 0 #fff6;
+  box-shadow:none;
+}
+.master-envelope.letter-closed:hover{filter:brightness(1.04)}
+.master-paper.letter-front,
+.master-paper.letter-back{
+  max-width:860px;
+  min-height:980px;
+  padding:160px 120px 120px;
+  border:0;
+  box-shadow:none;
+  color:#4a3726;
+  line-height:1.95;
+}
+.master-paper.letter-front{background:url('assets/ui/letter_front.png') center/100% 100% no-repeat}
+.master-paper.letter-back{background:url('assets/ui/letter_back.png') center/100% 100% no-repeat;padding-top:380px;padding-bottom:180px;text-align:center;font-size:1.2rem;line-height:2.3}
+#prologue .master-paper.letter-front,#prologue .master-paper.letter-back{margin:10px auto}
+@media(max-width:900px){
+  .master-paper.letter-front,.master-paper.letter-back{max-width:100%;min-height:auto;padding:18vw 11vw 11vw;font-size:clamp(.95rem,2.2vw,1rem);line-height:1.7}
+  .master-paper.letter-back{padding-top:33vw;padding-bottom:16vw;font-size:clamp(1rem,2.4vw,1.15rem);line-height:1.9}
+  .master-envelope.letter-closed{min-height:46vw;padding-top:34vw}
+}

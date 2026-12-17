@@ -1,1 +1,4 @@
-const assert=require('assert');global.World=require('../static/world');global.Shop=require('../static/shop');global.Jobs=require('../static/jobs');global.Growth=require('../static/growth');const C=require('../static/combat');const s={p:{outfit:'#53734e',pet:'守護犬'},place:'森林深處',bond:0};Shop.init(s);s.world.main={deep:true,archive:true,seal:true};s.jobs={current:'knight',unlocked:['knight'],points:0,skills:[],gear:[],earned:0};C.sync(s);assert(!C.eligible(s,'guardian'));let b=C.start(s,'king');assert(b);assert.equal(s.world.ap,3);C.round(s,b,false,()=>.5);assert.equal(b.hp,42);C.breakSeal(s,b,false,()=>.5);assert.equal(b.seals,2);C.breakSeal(s,b,true,()=>.5);C.breakSeal(s,b,true,()=>.5);assert.equal(b.seals,0);while(!b.done)C.round(s,b,false,()=>.5);assert(s.world.bossWins.king);assert.equal(C.round(s,b),'');assert(!C.eligible(s,'king'));s.place='古代遺跡';assert(C.eligible(s,'guardian'));assert.equal(C.stats(s).a,15);console.log('boss OK');
+// G2b: legacy direct-base assertions are archived in docs/legacy_tests_G2b.
+// The current browser uses the layered implementation; run its actual regression tests.
+require('./test_boss_D1.js');
+require('./test_boss_D2.js');

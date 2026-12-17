@@ -1,0 +1,289 @@
+{
+  "warning": "Idealized synthetic resources/evidence; not a real playthrough.",
+  "shown": 30,
+  "completed": 30,
+  "extraGold": 60,
+  "affinity": {
+    "Bram": 6,
+    "Rowan": 6,
+    "Selene": 6,
+    "Mira": 4,
+    "Finn": 6,
+    "Lucien": 6,
+    "Aldric": 6,
+    "Noctis": 6,
+    "Elias": 6
+  },
+  "log": [
+    {
+      "day": 3,
+      "id": "g1c_tools",
+      "phase": "小鎮的日常",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 4,
+      "id": "g1c_training",
+      "phase": "小鎮的日常",
+      "reward": {
+        "gold": 2,
+        "aff": 2
+      }
+    },
+    {
+      "day": 5,
+      "id": "g1c_lamp",
+      "phase": "小鎮的日常",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 6,
+      "id": "g1c_bread",
+      "phase": "小鎮的日常",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 7,
+      "id": "g1c_tracks",
+      "phase": "小鎮的日常",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 8,
+      "id": "g1c_library",
+      "phase": "小鎮的日常",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 12,
+      "id": "g1c_map",
+      "phase": "消失的文字",
+      "reward": {
+        "gold": 2,
+        "aff": 2
+      }
+    },
+    {
+      "day": 13,
+      "id": "g1c_blank",
+      "phase": "消失的文字",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 14,
+      "id": "g1c_names",
+      "phase": "消失的文字",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 15,
+      "id": "g1c_birdpost",
+      "phase": "消失的文字",
+      "reward": {
+        "gold": 2,
+        "aff": 2
+      }
+    },
+    {
+      "day": 16,
+      "id": "g1c_birdcount",
+      "phase": "森林異象",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 17,
+      "id": "g1c_route1",
+      "phase": "森林異象",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 18,
+      "id": "g1c_letters1",
+      "phase": "森林異象",
+      "reward": {
+        "gold": 2,
+        "aff": 2
+      }
+    },
+    {
+      "day": 19,
+      "id": "g1c_letters2",
+      "phase": "森林異象",
+      "reward": {
+        "gold": 2,
+        "aff": 2
+      }
+    },
+    {
+      "day": 20,
+      "id": "g1c_labels",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 21,
+      "id": "g1c_patrol2",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 4,
+        "aff": 2
+      }
+    },
+    {
+      "day": 22,
+      "id": "g1c_report",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 23,
+      "id": "g1c_wood",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 24,
+      "id": "g1c_rescue",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 25,
+      "id": "g1c_archive",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 27,
+      "id": "g1c_copies",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 3,
+        "aff": 2
+      }
+    },
+    {
+      "day": 28,
+      "id": "g1c_copies2",
+      "phase": "失落的紀錄",
+      "reward": {
+        "gold": 1,
+        "aff": 2
+      }
+    },
+    {
+      "day": 32,
+      "id": "g1c_breakfast",
+      "phase": "出征準備",
+      "reward": {
+        "gold": 0,
+        "aff": 2
+      }
+    },
+    {
+      "day": 33,
+      "id": "g1c_towerrecord",
+      "phase": "出征準備",
+      "reward": {
+        "gold": 0,
+        "aff": 2
+      }
+    },
+    {
+      "day": 34,
+      "id": "g1c_power",
+      "phase": "出征準備",
+      "reward": {
+        "gold": 0,
+        "aff": 0
+      }
+    },
+    {
+      "day": 35,
+      "id": "g1c_towerpath",
+      "phase": "出征準備",
+      "reward": {
+        "gold": 0,
+        "aff": 0
+      }
+    },
+    {
+      "day": 36,
+      "id": "g1c_chairs",
+      "phase": "出征準備",
+      "reward": {
+        "gold": 0,
+        "aff": 2
+      }
+    },
+    {
+      "day": 37,
+      "id": "g1c_finalrecords",
+      "phase": "最後的準備",
+      "reward": {
+        "gold": 0,
+        "aff": 2
+      }
+    },
+    {
+      "day": 38,
+      "id": "g1c_finalnotice",
+      "phase": "最後的準備",
+      "reward": {
+        "gold": 0,
+        "aff": 0
+      }
+    },
+    {
+      "day": 39,
+      "id": "g1c_supplies",
+      "phase": "最後的準備",
+      "reward": {
+        "gold": 0,
+        "aff": 0
+      }
+    }
+  ]
+}

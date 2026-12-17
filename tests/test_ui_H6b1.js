@@ -1,0 +1,27 @@
+const assert=require('node:assert/strict'),fs=require('fs'),path=require('path');
+const H=require('../static/ui_h6b1.js');
+for(const [t,v] of [['上午','morning'],['中午','noon'],['下午','afternoon'],['夜晚','night']])assert.equal(H.phaseFromClock('第 3 日 · '+t),v);
+assert.equal(H.phaseFromClock('第 3 日 · 08:00'),null);
+assert.equal(H.balanceFromText('◈ 25 G'),25);assert.equal(H.balanceFromText('◈ 0 G'),0);assert.equal(H.balanceFromText(''),null);
+const t=H.tracker(),a={},b={};
+assert.equal(t(a,20,true),0);assert.equal(t(a,30,true),10);assert.equal(t(a,30,true),0);assert.equal(t(a,22,true),0);assert.equal(t(a,25,true),3);assert.equal(t(b,120,true),0);assert.equal(t(b,130,false),0);assert.equal(t(b,130,true),0);
+function el(text=''){return {textContent:text,dataset:{},attrs:{},children:[],hidden:false,classList:{add(){},remove(){}},setAttribute(k,v){this.attrs[k]=v},append(...v){this.children.push(...v)},remove(){this.removed=true}};}
+const body=el(),modal=el(),gold=el('◈ 20 G'),clock=el('第 1 日 · 上午'),game=el();
+const doc={body,getElementById:id=>({game,clock,gold}[id]),querySelectorAll:()=>[modal],createElement:()=>el()};
+let owner={};const ui=H.mount(doc,()=>owner,null);assert.equal(body.dataset.h6Phase,'morning');
+clock.textContent='第 1 日 · 中午';gold.textContent='◈ 30 G';ui.refresh();assert.equal(body.dataset.h6Phase,'noon');assert.equal(modal.children.length,1);assert.equal(modal.children[0].children[1].textContent,'+10 G');
+ui.refresh();assert.equal(modal.children.length,1);
+owner={};gold.textContent='◈ 500 G';ui.refresh();assert.equal(modal.children.length,1);
+game.hidden=true;ui.refresh();assert.equal(body.dataset.h6Phase,undefined);assert(modal.children[0].removed);
+const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+const master=read('static/master_narrative.js'),cont=read('static/continuity.js'),clue=read('static/clue_journal.js'),css=read('static/ui_h6b1.css'),html=read('templates/index.html');
+const front=master.match(/const paper=make\('div','(致尚未抵達艾德米爾的旅人：.*?)'\);paper.className='master-paper letter-front'/)[1];
+assert(cont.includes(front));assert(!master.includes('也許只是巧合'));assert(!clue.includes('部分字母與自己的筆跡相似'));
+assert(master.includes('Come back when you are ready.'));
+assert(read('static/onboarding.js').includes('發生什麼事了'));
+assert(css.includes('DFKai-SB')&&css.includes('height:116px')&&css.includes('writing-mode:vertical-rl'));
+for(const v of ['morning','noon','afternoon','night'])assert(css.includes('data-h6-phase="'+v+'"'));
+assert(/ui_h6b1\.css\?v=H6b[12]/.test(html)&&html.includes('ui_h6b1.js?v=H6b1'));
+assert(read('static/game.js').includes("$('gold').textContent='◈ '+state.world.gold+' G';if(tracked.change)"));
+assert(read('static/work.js').includes("$('gold').textContent='◈ '+w.gold+' G';"));
+console.log('H6b.1: four phases, coins delta/repeat/save loading/hidden screens/modal, letter, rescue, guide and template checks passed');

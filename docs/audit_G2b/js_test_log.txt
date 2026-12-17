@@ -1,0 +1,152 @@
+==== test_adaptive_A.js
+A: 19 assertions passed (streak, isolation, save, fallback, evidence, migration)
+PASS
+==== test_ap.js
+AP tests passed
+PASS
+==== test_balance_F.js
+F AP, training access, repeat reward, daily XP cap passed
+PASS
+==== test_board_G1c2.js
+G1c.2 catalog, evidence, phase, chain, caps, cancellation, mail, final lock passed
+PASS
+==== test_board_panel_G1c2.js
+G1c.2 actual sidePanel mock DOM: accept, linked mail, wrong/correct, retry, completion, journal, cancel passed
+PASS
+==== test_books.js
+books ok
+PASS
+==== test_boss.js
+king passed in 14 turns; 6/6 core, 0 additional shield attempts
+guardian passed in 30 turns; 8/8 core, 2 additional shield attempts
+D1 invariant tests passed
+Book three phases, 12 core questions, unique one-time reward passed in 25 turns
+D2 erosion, repair cap, telegraph counterplay passed
+PASS
+==== test_boss_D1.js
+king passed in 14 turns; 6/6 core, 0 additional shield attempts
+guardian passed in 30 turns; 8/8 core, 2 additional shield attempts
+D1 invariant tests passed
+PASS
+==== test_boss_D2.js
+Book three phases, 12 core questions, unique one-time reward passed in 26 turns
+D2 erosion, repair cap, telegraph counterplay passed
+PASS
+==== test_boss_E.js
+E four phases, no skipping, 16 core questions, ending pending, one-time reward passed in 28 turns
+E failed core, counterplay, no book erosion, Noctis protection passed
+E duplicate question and bounded extra failure passed
+PASS
+==== test_combat.js
+C core assertions passed; prepared novice 12 HP, no level bonus, sword+vest: 200/200 wins
+knight vs wolf, base stats/full HP+MP/100% skill correctness: 100/100
+ranger vs wolf, base stats/full HP+MP/100% skill correctness: 100/100
+arcanist vs wolf, base stats/full HP+MP/100% skill correctness: 81/100
+elementalist vs wolf, base stats/full HP+MP/100% skill correctness: 100/100
+C equipment: all four sets, individual stats and no duplicate slot stacking passed
+PASS
+==== test_combat_C.js
+C core assertions passed; prepared novice 12 HP, no level bonus, sword+vest: 200/200 wins
+knight vs wolf, base stats/full HP+MP/100% skill correctness: 100/100
+ranger vs wolf, base stats/full HP+MP/100% skill correctness: 100/100
+arcanist vs wolf, base stats/full HP+MP/100% skill correctness: 81/100
+elementalist vs wolf, base stats/full HP+MP/100% skill correctness: 100/100
+C equipment: all four sets, individual stats and no duplicate slot stacking passed
+PASS
+==== test_creator.js
+Creator mastery display OK
+PASS
+==== test_elias_ending_E.js
+five correct choices => no combat => actual Name ending overlay
+all five post-battle branches, real CG overlays, phase cue gating and defeat isolation passed
+PASS
+==== test_equipment.js
+equipment OK
+PASS
+==== test_finale.js
+E four phases, no skipping, 16 core questions, ending pending, one-time reward passed in 28 turns
+E failed core, counterplay, no book erosion, Noctis protection passed
+E duplicate question and bounded extra failure passed
+five correct choices => no combat => actual Name ending overlay
+all five post-battle branches, real CG overlays, phase cue gating and defeat isolation passed
+PASS
+==== test_growth.js
+growth OK
+PASS
+==== test_jobs.js
+jobs OK
+PASS
+==== test_live.js
+60 live combinations OK
+PASS
+==== test_mail.js
+Mail tests passed
+PASS
+==== test_mail_G1c1.js
+G1c.1: 41 letters, 9 NPCs, story gating, next-day queue, caps, gifts, phase-specific replies, persistence and finale freeze passed
+PASS
+==== test_mail_panel_G1c1.js
+G1c.1 actual mailPanel function in mock DOM: read, reply, compose, sent log, delayed replies, pages and filter passed
+PASS
+==== test_mainline_G2b.js
+knight: 67 objectives, 30 mandatory events, chapter gates 1:1 2:2 3:3 4:5 5:8 6:11 7:16 8:20 9:24 10:27 11:32 12:35; ideal predicate-only day 38
+ranger: 67 objectives, 30 mandatory events, chapter gates 1:1 2:2 3:3 4:5 5:8 6:11 7:16 8:20 9:24 10:27 11:32 12:35; ideal predicate-only day 38
+arcanist: 67 objectives, 30 mandatory events, chapter gates 1:1 2:2 3:3 4:5 5:8 6:11 7:16 8:20 9:24 10:27 11:32 12:35; ideal predicate-only day 38
+elementalist: 67 objectives, 30 mandatory events, chapter gates 1:1 2:2 3:3 4:5 5:8 6:11 7:16 8:20 9:24 10:27 11:32 12:35; ideal predicate-only day 38
+G2b: ordered gates, four professions, same-day reunion restriction, parley vs battle requirements passed
+PASS
+==== test_map.js
+map tests OK
+PASS
+==== test_narrative_G1a.js
+G1a: chapter persistence, real tutorial review + first-run, ordered reveals, optional story gates, active text checks passed
+PASS
+==== test_narrative_G1b1.js
+G1a: chapter persistence, real tutorial review + first-run, ordered reveals, optional story gates, active text checks passed
+G1b.1: actual phase chat, cross-scene links, 90 private dialogue branches and unchanged rewards passed
+PASS
+==== test_narrative_G1b2.js
+G1b.2: 15 gated clues, 54 late NPC lines, four actual mandatory choices and original rewards passed
+PASS
+==== test_npc.js
+NPC tests passed
+PASS
+==== test_npc_life.js
+NPC life passed
+PASS
+==== test_quality_G2a.js
+G2a exact duplicate evidence, distinct options, work and board structure passed.
+G2a same item XP decay passed.
+PASS
+==== test_report.js
+report tests passed
+PASS
+==== test_schedule.js
+schedule OK
+PASS
+==== test_shop.js
+Shop tests passed
+PASS
+==== test_sprite.js
+Sprite tests OK
+PASS
+==== test_story.js
+Story and ordered map gates passed
+PASS
+==== test_traits.js
+traits OK
+reroll limits OK
+PASS
+==== test_work_A.js
+Work bank: 470 questions, all 5 locations have 4 level tags; IDs and answers valid.
+PASS
+==== test_work_B1.js
+B1 work: 282 new + 188 legacy; four levels x five sites, correct/incorrect, counts, multi-select and ordered answers passed.
+PASS
+==== test_work_B2.js
+B2 work: all five locations, 3/2 promotion, next-day persistence, serialized save, partial streak, old history migration, separate workplaces, timeout passed.
+PASS
+==== test_world.js
+World tests passed
+Harvest and settlement tests passed (3 AP/day)
+PASS
