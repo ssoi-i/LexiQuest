@@ -22,3 +22,38 @@
 .h4-pulse-2 .h4-scene-art,.h4-battle-art.h4-pulse-2 img{animation:h4Rupture .68s ease-out 1;}
 @media(prefers-reduced-motion:reduce){.h4-pulse-1 .h4-scene-art,.h4-pulse-2 .h4-scene-art,.h4-battle-art img,.only-shake .master-dialog{animation:none!important;}}
 @media(max-width:700px){.h4-battle-art img{height:clamp(180px,34vh,300px)}.master-dialog.h4-scene .master-bg.h4-scene-art{height:clamp(170px,30vh,300px)}}
+
+/* Boss portraits share the existing combat meter row. */
+dialog.loot-dialog.boss-duel{box-sizing:border-box;width:min(804px,96vw);max-width:96vw;max-height:94vh;max-height:94dvh;padding:16px;background:#192e29;color:#fff1d3;border:2px solid #d8ae69;box-shadow:0 14px 60px #040d0ec9;border-radius:12px;scrollbar-color:#c7a26b #192e29}
+.boss-duel .duel-head{--glow:#437e6e;display:grid;grid-template-columns:clamp(145px,24vw,210px) minmax(0,1fr);gap:3px 16px;align-items:center;padding:10px 16px 10px 6px;background:radial-gradient(ellipse 42% 160% at 14% 95%,var(--glow),transparent 78%),linear-gradient(105deg,#111c22,#233f38);border:1px solid #947956;border-radius:7px}
+.duel-head[data-enemy=guardian]{--glow:#91603c}
+.duel-head[data-enemy=dragon]{--glow:#694278}
+.duel-head[data-enemy=elias]{--glow:#754153}
+.duel-head[data-enemy=elias][data-phase="3"]{--glow:#8a1d33;background-color:#1c101c}
+.boss-duel .duel-head>img{grid-area:1/1/4/2;display:block;max-width:100%;width:100%;height:clamp(124px,18vh,168px);object-fit:contain;filter:drop-shadow(0 5px 4px #0007)}
+.boss-duel .duel-head>img[hidden]{display:none}
+.boss-duel .duel-head>span,.boss-duel .duel-head>h2,.boss-duel #teamBattleBars{grid-column:2}
+.boss-duel .duel-head>span{font:bold 13px/1.4 system-ui;color:#ffcf81;letter-spacing:1.2px}
+.boss-duel .duel-head[data-mode=weak]>span,.boss-duel .duel-head[data-mode=open]>span{color:#92ffda}
+.boss-duel .duel-head>h2{font-size:clamp(18px,2vw,24px);line-height:1.25;border:0;padding:0;margin:0;color:#fff0ce}
+.boss-duel #teamBattleBars{margin:0;border:0;background:none;padding:0;color:#f9e6c0;line-height:1.4;font-size:14px}
+.boss-duel #teamBattleBars progress{display:block;width:100%;height:9px;margin:3px 0 5px;accent-color:#83d7b2}
+.boss-duel #teamBattleBars>div:first-child progress{accent-color:#ff9c70}
+dialog.boss-duel #story,dialog.boss-duel #status{margin:10px 3px;padding:0;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
+dialog.boss-duel #story{color:#fff2d5}
+dialog.boss-duel #status{color:#f5cf8d}
+dialog.boss-duel #choices:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0}
+dialog.boss-duel #choices>*{grid-column:1/-1}
+dialog.boss-duel #choices>button{grid-column:auto;min-width:0;width:100%;height:auto;margin:0;min-height:44px;padding:9px 12px;font-size:15px;line-height:1.4;overflow-wrap:anywhere}
+dialog.boss-duel #choices>button:last-child:nth-child(odd){grid-column:1/-1}
+dialog.boss-duel #choices>button:focus-visible{outline:2px solid #ffe18d;outline-offset:1px}
+@media(max-width:600px){
+ dialog.loot-dialog.boss-duel{padding:10px}
+ .boss-duel .duel-head{grid-template-columns:28% minmax(0,1fr);gap:4px 8px;padding:8px}
+ .boss-duel .duel-head>img{height:110px}
+ .boss-duel .duel-head>span,.boss-duel #teamBattleBars{font-size:12px;letter-spacing:0}
+ dialog.boss-duel #choices:not([hidden]){grid-template-columns:minmax(0,1fr)}
+}
+dialog.boss-duel #choices>button.h2-icon{display:flex;align-items:center}
+dialog.boss-duel #choices>button.h2-icon::before{flex-basis:26px;width:26px;height:26px}
+dialog.boss-duel .duel-head>img{filter:drop-shadow(0 0 1px #ffc97c) drop-shadow(0 4px 4px #0008)}
