@@ -48,7 +48,9 @@ if(typeof module==='undefined' && typeof battleMenu==='function'){
   const label=bars.firstElementChild?.firstChild;
   if(label?.nodeType===3)label.nodeValue=label.nodeValue.replace(/^.*? HP /,'HP ');
   const story=document.getElementById('story');
-  if(story && / 血量 \d+\/\d+.*玩家血量 .* ｜ MP /.test(story.textContent)){
+  if(story && /^(封印 \d+ 層|戰況|灼燒 |冰霜削弱|壁壘|弱點標記 )/.test(story.textContent)){
+   story.textContent=story.textContent.split('｜').map(x=>x.trim()).filter(x=>x&&!/^(封印 \d+ 層|戰況|虛弱 \d+ 回合)$/.test(x)).join('  ｜  ');
+  }else if(story && / 血量 \d+\/\d+.*玩家血量 .* ｜ MP /.test(story.textContent)){
    const pieces=story.textContent.split('｜').map(x=>x.trim());
    story.textContent=pieces.filter((x,i)=>i&&!/^(封印 \d+ 層|玩家血量 |MP |虛弱 \d+ 回合)/.test(x)).join('  ｜  ');
   }
