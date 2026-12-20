@@ -21,3 +21,39 @@ else {
  const oldH4Render=render;render=function(...a){const ret=oldH4Render(...a);H4Art.battleView(battle);return ret;};
  const oldH4Finish=finishBattleTurn;finishBattleTurn=function(...a){const ret=oldH4Finish(...a);H4Art.battleView(battle);return ret;};
 }
+
+// The combat dialog is in the browser top layer, above the exploration stage.
+if(typeof module==='undefined' && typeof battleMenu==='function'){
+ const syncDuel=()=>{
+  const b=battle, bars=document.getElementById('teamBattleBars');
+  const box=bars?.closest?.('dialog.loot-dialog');
+  if(!box||!b||b.done||!['king','guardian','dragon','elias'].includes(b.id))return;
+  const art=H4Art.descriptor(b);
+  let head=box.querySelector('.duel-head');
+  if(!head){
+   box.classList.add('boss-duel');
+   const note=document.getElementById('status');
+   if(note&&b.turn===0&&!b.attempts)note.textContent=({king:'王冠下的字正慢慢倒轉。等護盾轉弱，再解開英文封印。',guardian:'石像舉起巨盾。留意重擊預告，在虛弱時破解指令。',dragon:'墨跡沿著頁邊攀上來。留意侵蝕值，逐頁解開封印。',elias:'紙鳥在桌邊盤旋。留意每一幕的招式，等封印鬆動。'})[b.id];
+   head=document.createElement('header');head.className='duel-head';
+   const pic=document.createElement('img');pic.alt='';pic.onerror=()=>{pic.hidden=true};
+   const tag=document.createElement('span'),title=box.querySelector('h2');
+   bars.before(head);head.append(pic,tag,title,bars);
+  }
+  const pic=head.querySelector('img');
+  if(pic.getAttribute('src')!==art.url){pic.hidden=false;pic.src=art.url;}
+  head.dataset.enemy=b.id;head.dataset.phase=art.phase;
+  head.dataset.mode=b.seals?(b.weak?'weak':'guard'):'open';
+  head.querySelector('span').textContent='BOSS  ◆  '+(b.seals?'封印 × '+b.seals+(b.weak?'　虛弱 '+b.weak+' 回合':''):'封印已破');
+  head.querySelector('h2').textContent=(['dragon','elias'].includes(b.id)?art.title:Combat.monsters[b.id].name)+(['dragon','elias'].includes(b.id)?' · '+art.subtitle:'');
+  const label=bars.firstElementChild?.firstChild;
+  if(label?.nodeType===3)label.nodeValue=label.nodeValue.replace(/^.*? HP /,'HP ');
+  const story=document.getElementById('story');
+  if(story && / 血量 \d+\/\d+.*玩家血量 .* ｜ MP /.test(story.textContent)){
+   const pieces=story.textContent.split('｜').map(x=>x.trim());
+   story.textContent=pieces.filter((x,i)=>i&&!/^(封印 \d+ 層|玩家血量 |MP |虛弱 \d+ 回合)/.test(x)).join('  ｜  ');
+  }
+ };
+ const oldDuelMenu=battleMenu,oldDuelStatus=battleStatus;
+ battleMenu=function(...args){const r=oldDuelMenu.apply(this,args);syncDuel();return r;};
+ battleStatus=function(...args){const r=oldDuelStatus.apply(this,args);syncDuel();return r;};
+}
